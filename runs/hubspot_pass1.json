@@ -1,0 +1,41 @@
+{
+ "api_calls": 497,
+ "deals": [
+  {
+   "already_there": 0,
+   "companies_added": 20,
+   "deal": "D1"
+  },
+  {
+   "already_there": 0,
+   "companies_added": 20,
+   "deal": "D2"
+  },
+  {
+   "already_there": 0,
+   "companies_added": 20,
+   "deal": "D3"
+  },
+  {
+   "already_there": 0,
+   "companies_added": 20,
+   "deal": "D4"
+  },
+  {
+   "already_there": 0,
+   "companies_added": 20,
+   "deal": "D5"
+  }
+ ],
+ "pass": 1,
+ "seconds": 182,
+ "started": "2026-12-23T08:23:12+00:00",
+ "write_total": 791,
+ "writes": {
+  "companies": 86,
+  "deals": 5,
+  "links": 500,
+  "notes": 100,
+  "tasks": 100
+ }
+}
