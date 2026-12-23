@@ -1,0 +1,29 @@
+name: read SEC EDGAR
+on:
+  workflow_dispatch:
+    inputs:
+      cmd: {description: "script in scripts/ to run", default: "fetch_sec"}
+      args: {description: "arguments", default: ""}
+permissions:
+  contents: write
+jobs:
+  sec:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python "scripts/${CMD}.py" ${ARGS}
+        env:
+          CMD: ${{ inputs.cmd }}
+          ARGS: ${{ inputs.args }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      - name: commit what it read
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add data
+          git commit -m "Record SEC data (${{ inputs.cmd }})" || echo "nothing new"
+          git pull --rebase && git push
