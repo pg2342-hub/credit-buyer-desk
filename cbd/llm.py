@@ -33,6 +33,17 @@ def params(model, effort, system, schema, content, max_tokens=16000):
     )
 
 
+def run_now(client, items):
+    """The same as run_batch at full price, for a handful of requests that should not wait in the queue."""
+    from concurrent.futures import ThreadPoolExecutor
+    from types import SimpleNamespace as N
+
+    with ThreadPoolExecutor(5) as ex:
+        msgs = list(ex.map(lambda x: client.messages.create(**x[1]), items))
+    out, usage, cost = collect(N(custom_id=i, result=N(type="succeeded", message=m)) for (i, _), m in zip(items, msgs))
+    return out, usage, round(cost / BATCH_DISCOUNT, 4)
+
+
 def run_batch(client, items, batch_id=None):
     """items: list of (custom_id, params). Returns (results by id, usage, cost in dollars).
 
@@ -50,8 +61,12 @@ def run_batch(client, items, batch_id=None):
         if b.processing_status == "ended":
             break
         time.sleep(20)
+    return collect(client.messages.batches.results(b.id))
+
+
+def collect(results):
     out, usage = {}, {k: 0 for k in USAGE_KEYS}
-    for r in client.messages.batches.results(b.id):
+    for r in results:
         if r.result.type != "succeeded":
             out[r.custom_id] = {"error": r.result.type}
             continue

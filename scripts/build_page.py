@@ -41,13 +41,14 @@ def draft_runs(rows):
 
 def findings(rows, n_all):
     answers, co = store.load("runs/filings.json", {}), store.by_company()
-    bad = [k for k, a in answers.items() if passages.check(a, co[k]["text"])]
+    bad = [passages.check(a, co[k]["text"]) for k, a in answers.items()]
+    no_quote, no_amount = (sum(bool(x[i]) for x in bad) for i in (0, 1))
     by = {s: sum(r["status"] == s for r in rows) for s in ("bought", "both", "sold", "mentions")}
     past, fed = by["bought"] + by["both"], sum(r["basis"] == "federal" for r in rows)
     got, share = calibration(rows)
     p1, p2 = store.load("runs/hubspot_pass1.json"), store.load("runs/hubspot_pass2.json")
     runs, spend = draft_runs(rows), store.load("out/spend.json", [])
-    out = [["Companies that disclosed buying", f"{past}", f"Claude read passages from {len(answers):,} companies' annual reports. {by['sold']} only sell their own credits and are left off every list; {by['mentions']} mention the market without a purchase. {len(bad)} answers failed the quote or amount check and count as no evidence."]]
+    out = [["Companies that disclosed buying", f"{past}", f"Claude read passages from {len(answers):,} companies' annual reports. {by['sold']} only sell their own credits and are left off every list; {by['mentions']} mention the market without a purchase. Code found every quote but {no_quote} in the filing, and dropped {no_amount} amounts that the quote did not contain."]]
     if got:
         med = statistics.median(r["amount"] for r in got)
         out.append(["Median amount bought", f"${med:,.0f}M", f"From the {len(got)} buyers that gave a figure; {sum(r['amount'] >= 100 for r in got)} bought $100 million or more. Where the purchase sits inside the tax a company reports ({len(share)} cases), it was {statistics.median(share) * 100:.0f}% of that tax at the median. The page's default lets one deal take {C.LIMIT_SHARE * C.ONE_DEAL_SHARE * 100:.1f}%."])

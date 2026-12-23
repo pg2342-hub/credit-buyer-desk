@@ -30,9 +30,9 @@ def test_a_buyer_whose_purchases_wiped_out_its_tax_stays_on_the_list():
 def test_quote_and_amount_checks():
     text = "In 2025, the Company purchased $120.5 million of transferable tax credits for cash."
     ok = {"status": "bought", "amount_musd": 120.5, "quote": "the Company purchased $120.5 million of transferable tax credits"}
-    assert passages.check(ok, text) == []
-    assert passages.check({**ok, "amount_musd": 12.5}, text)
-    assert passages.check({**ok, "quote": "the Company bought credits", "amount_musd": None}, text)
+    assert passages.check(ok, text) == (None, None)
+    assert passages.check({**ok, "amount_musd": 12.5}, text)[1]
+    assert passages.check({**ok, "quote": "the Company bought credits", "amount_musd": None}, text)[0]
 
 
 def test_draft_checks():

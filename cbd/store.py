@@ -50,15 +50,18 @@ def by_company():
 
 
 def evidence(answers=None):
-    """cik -> {status, amount, quote, url}. An answer that fails a check counts as no evidence."""
+    """cik -> {status, amount, quote, url}. An answer without a real quote counts as no evidence."""
     answers = answers if answers is not None else load("runs/filings.json", {})
     co, out = by_company(), {}
     for cik, a in answers.items():
-        if cik not in co or passages.check(a, co[cik]["text"]):
+        if cik not in co:
+            continue
+        no_quote, no_amount = passages.check(a, co[cik]["text"])
+        if no_quote:
             continue
         q = passages.norm(a["quote"]).strip(" .")
         url = next((d["url"] for d in co[cik]["docs"] if q in passages.norm(d["text"])), co[cik]["url"])
-        out[cik] = {"status": a["status"], "amount": a["amount_musd"], "quote": re.sub(r"\s+", " ", a["quote"]).strip(), "url": url}
+        out[cik] = {"status": a["status"], "amount": None if no_amount else a["amount_musd"], "quote": re.sub(r"\s+", " ", a["quote"]).strip(), "url": url}
     return out
 
 

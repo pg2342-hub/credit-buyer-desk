@@ -20,7 +20,9 @@ status:
 If it bought, give amount_musd when the passage states a dollar figure for the transferable credits it bought or committed to,
 in millions of US dollars. Use the most recent year stated. Use the credits' face amount if given, otherwise the cash paid
 for them. Many filings report in thousands or in millions: use the units the passage or its table shows. Null if no figure. Copy into quote one sentence, or part of one, word for word from the passages, under 60 words,
-that proves the status by itself and contains the amount if you give one. A purchase needs words like bought, purchased or acquired. For "mentions", quote is the most relevant sentence.
+that proves the status by itself and contains the amount if you give one.
+Saying it paid for transferable credits, or used credits transferred to it, to cover its own federal tax counts as bought.
+Investing in a project or fund that generates credits does not. For "mentions", quote is the most relevant sentence.
 Use only the passages. Return JSON matching the schema."""
 
 SCHEMA = {
@@ -52,12 +54,9 @@ def amount_in(quote, musd):
 
 
 def check(answer, text):
-    """Problems with one answer. Any problem and the company is treated as having no evidence."""
+    """(status problem, amount problem). Without a real quote there is no evidence; without a quoted amount, only the amount goes."""
     if "error" in answer:
-        return [answer["error"]]
-    out = []
-    if norm(answer["quote"]).strip(" .") not in norm(text):
-        out.append("quote is not in the filing")
-    if answer["amount_musd"] is not None and not amount_in(answer["quote"], answer["amount_musd"]):
-        out.append("amount is not in the quote")
-    return out
+        return answer["error"], None
+    status = None if norm(answer["quote"]).strip(" .") in norm(text) else "quote is not in the filing"
+    amount = answer["amount_musd"]
+    return status, None if amount is None or amount_in(answer["quote"], amount) else "amount is not in the quote"

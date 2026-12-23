@@ -26,7 +26,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("step", choices=["filings", "drafts"])
     ap.add_argument("--run", default="1")
-    ap.add_argument("--only", default="")
+    ap.add_argument("--only", default="", help="ids, or 'mentions' for the filings last read as only mentioning credits")
+    ap.add_argument("--now", action="store_true", help="skip the batch queue, at full price")
     a = ap.parse_args()
     import anthropic
 
@@ -37,8 +38,10 @@ def main():
     else:
         path = f"runs/drafts_run{a.run}.json"
         items = {k: (drafts, drafts.prompt(p)) for k, p in draft_inputs().items()}
+    if a.only == "mentions":
+        only = {k for k, x in store.load(path).items() if x.get("status") == "mentions"}
     reqs = [(k, llm.params(m.MODEL, m.EFFORT, m.SYSTEM, m.SCHEMA, text)) for k, (m, text) in items.items() if not only or k in only]
-    out, usage, cost = llm.run_batch(anthropic.Anthropic(), reqs)
+    out, usage, cost = (llm.run_now if a.now else llm.run_batch)(anthropic.Anthropic(), reqs)
     store.dump(path, {**(store.load(path, {}) if only else {}), **out})
     store.dump("out/spend.json", store.load("out/spend.json", []) + [{"step": a.step, "run": a.run, "requests": len(reqs), "usage": usage, "cost_usd": cost}])
     print(f"{a.step}: {len(reqs)} requests, ${cost}")
