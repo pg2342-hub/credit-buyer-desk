@@ -1,0 +1,72 @@
+{
+ "config": {
+  "LIMIT_SHARE": 0.75,
+  "MIN_TICKET": 5.0,
+  "ONE_DEAL_SHARE": 0.5,
+  "SHORTLIST": 20
+ },
+ "deals": [
+  {
+   "credit": "Investment tax credit",
+   "id": "D1",
+   "short": "Texas solar",
+   "size": 40.0,
+   "state": "Texas",
+   "tech": "utility-scale solar and storage",
+   "year": 2026
+  },
+  {
+   "credit": "Production tax credit",
+   "id": "D2",
+   "short": "Oklahoma wind",
+   "size": 120.0,
+   "state": "Oklahoma",
+   "tech": "onshore wind",
+   "year": 2026
+  },
+  {
+   "credit": "Advanced manufacturing credit",
+   "id": "D3",
+   "short": "Georgia factory",
+   "size": 250.0,
+   "state": "Georgia",
+   "tech": "solar module factory",
+   "year": 2026
+  },
+  {
+   "credit": "Investment tax credit",
+   "id": "D4",
+   "short": "Wisconsin biogas",
+   "size": 12.0,
+   "state": "Wisconsin",
+   "tech": "biogas",
+   "year": 2026
+  },
+  {
+   "credit": "Investment tax credit",
+   "id": "D5",
+   "short": "Illinois community solar",
+   "size": 25.0,
+   "state": "Illinois",
+   "tech": "community solar portfolio",
+   "year": 2026
+  }
+ ],
+ "drafts": {},
+ "findings": {
+  "note": "Claude (claude-opus-5-5, Message Batches API) cost $0.52 in total, development included.",
+  "point": "4,194 companies tagged the income taxes they paid for 2025, and 1,180 of them paid $10 million or more. 1,324 of the 1,556 companies kept here split out the federal part.",
+  "rows": [
+   [
+    "Companies that disclosed buying",
+    "109",
+    "Claude read passages from 190 companies' annual reports. 23 only sell their own credits and are left off every list; 28 mention the market without a purchase. 1 answers failed the quote or amount check and count as no evidence."
+   ],
+   [
+    "Median purchase, share of a year's room",
+    "57%",
+    "From the 57 buyers that gave an amount, median $50M. The largest single amount was $1,304M."
+   ]
+  ]
+ }
+}

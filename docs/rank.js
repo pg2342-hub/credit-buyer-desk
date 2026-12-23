@@ -1,10 +1,12 @@
 // The same ranking as cbd/rank.py. tests/test_js_parity.py checks that the two agree.
 const Rank = {
+  room: (r, C) => Math.max(C.LIMIT_SHARE * r.tax, (r.status === "bought" || r.status === "both") && r.amount || 0),
   shortlist(rows, size, C, n, share, ticket) {
     const out = [];
     for (const r of rows) {
-      if (r.status === "sold" || r.tax <= 0) continue;
-      const room = C.LIMIT_SHARE * r.tax, most = room * share, take = Math.min(size, most);
+      const room = Rank.room(r, C);
+      if (r.status === "sold" || room <= 0) continue;
+      const most = room * share, take = Math.min(size, most);
       if (take < Math.min(ticket, size)) continue;
       const bought = r.status === "bought" || r.status === "both";
       out.push({...r, room, take, group: (bought ? 0 : 2) + (most >= size ? 0 : 1), gap: Math.abs(Math.log(most / size))});

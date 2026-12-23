@@ -97,6 +97,13 @@ def year_long(x):
     return 340 <= days <= 385
 
 
+def latest(cik, tag):
+    """A company's latest full-year figure for one tag, from its annual reports since 2025."""
+    r = sec.get(f"https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:010d}/us-gaap/{tag}.json")
+    xs = [x for x in r.json()["units"].get("USD", []) if x["form"].startswith("10-K") and x["end"] >= "2025-06-01" and year_long(x)] if r else []
+    return max(xs, key=lambda x: (x["end"], x["filed"])) if xs else None
+
+
 def scale_error(r, assets):
     """Some filers tag thousands as dollars, which turns $42 million of tax into $42 billion.
 
@@ -123,6 +130,11 @@ def taxes(extra):
                         continue
                     before[x["cik"]] = old["total"]
                 rows[x["cik"]] = {"cik": x["cik"], "name": x["entityName"], "total": x["val"], "end": x["end"], "accn": x["accn"]}
+    for c in sorted(extra - set(rows)):  # mentions these credits, but not in the yearly tables: ask for the company itself
+        got = [x for x in (latest(c, t) for t in ("IncomeTaxesPaidNet", "IncomeTaxesPaid", FED)) if x]
+        if got:
+            x = max(got, key=lambda x: x["end"])
+            rows[c] = {"cik": c, "name": "", "total": x["val"], "end": x["end"], "accn": x["accn"]}
     assets = {}
     for q in ("CY2025Q2I", "CY2025Q3I", "CY2025Q4I", "CY2026Q1I", "CY2026Q2I", "CY2026Q3I"):
         assets.update({x["cik"]: x["val"] for x in sec.frame("Assets", q)})

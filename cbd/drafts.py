@@ -15,7 +15,8 @@ Rules:
 - Say what is for sale (credit, technology, state, size and tax year, as given), and why this company was picked, using only
   the facts in the input. If "past_purchase" is given, refer to it as something in their public annual report. If it is
   null, do not suggest they have bought credits before.
-- State the company's cash taxes figure at most once, rounded as given, and say it comes from their public filings.
+- State the company's cash taxes figure at most once, rounded as given, and say it comes from their public filings. If it is
+  null, leave taxes paid out.
 - End with one easy ask: a 20 minute call to hear whether they are looking at credits for that tax year.
 - Never promise or estimate savings, a discount, a price, a return or a tax result. Never give tax advice. Never say the
   credit is safe, guaranteed, certain or low risk. Do not say other buyers are interested. Do not invent names or numbers.
@@ -50,7 +51,7 @@ def payload(deal, row):
     return {
         "company": row["name"],
         "deal": {"credit": deal["credit"], "technology": deal["tech"], "state": deal["state"], "size": money(deal["size"]), "tax_year": deal["year"]},
-        "cash_taxes": {"figure": money(row["tax"]), "kind": "federal income taxes paid" if row["basis"] == "federal" else "income taxes paid, all jurisdictions", "for_the_year_ended": row["year_end"]},
+        "cash_taxes": None if row["tax"] < 1 else {"figure": money(row["tax"]), "kind": "federal income taxes paid" if row["basis"] == "federal" else "income taxes paid, all jurisdictions", "for_the_year_ended": row["year_end"]},
         "past_purchase": row["quote"] if row["status"] in ("bought", "both") else None,
     }
 

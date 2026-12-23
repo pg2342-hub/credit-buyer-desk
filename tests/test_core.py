@@ -21,6 +21,12 @@ def test_groups_and_order():
     assert got[1]["take"] == pytest.approx(30 * 0.75 * 0.5)
 
 
+def test_a_buyer_whose_purchases_wiped_out_its_tax_stays_on_the_list():
+    rows = [row(1, -89.0, "bought", amount=600.0), row(2, -5.0)]
+    got = rank.shortlist(rows, 40)
+    assert [r["cik"] for r in got] == [1] and got[0]["room"] == 600
+
+
 def test_quote_and_amount_checks():
     text = "In 2025, the Company purchased $120.5 million of transferable tax credits for cash."
     ok = {"status": "bought", "amount_musd": 120.5, "quote": "the Company purchased $120.5 million of transferable tax credits"}
@@ -78,7 +84,7 @@ def test_hubspot_second_pass_writes_nothing_and_drafts_wait():
 @pytest.mark.skipif(shutil.which("node") is None, reason="node not installed")
 def test_js_matches_python(tmp_path):
     rnd = random.Random(7)
-    rows = [row(i, round(rnd.lognormvariate(3, 2), 3), rnd.choice(["bought", "both", "sold", "mentions"]), rnd.choice(["federal", "total"])) for i in range(1, 1500)]
+    rows = [row(i, round(rnd.lognormvariate(3, 2), 3), rnd.choice(["bought", "both", "sold", "mentions"]), rnd.choice(["federal", "total"]), amount=rnd.choice([None, 3.0, 90.0, 700.0])) for i in range(1, 1500)]
     (tmp_path / "r.json").write_text(json.dumps(rows))
     js = "const R=require(process.argv[1]),r=require(process.argv[2]);console.log(JSON.stringify([5,40,250,1500].map(s=>R.shortlist(r,s,{LIMIT_SHARE:0.75},50,0.5,5).map(x=>x.cik))))"
     out = subprocess.run(["node", "-e", js, str((__import__("pathlib").Path("docs/rank.js")).resolve()), str(tmp_path / "r.json")], capture_output=True, text=True, check=True)

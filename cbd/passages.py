@@ -17,10 +17,10 @@ status:
 - "both": it states it did both.
 - "mentions": it only describes the law, a risk, a possibility, a tax equity fund investment, or state credits.
 
-If it bought, give amount_musd only when the passage states the amount of transferable credits bought (or committed to)
-as a dollar figure, in millions of US dollars: prefer the most recent full year, and the credits' face amount over the
-cash paid. Otherwise null. Copy into quote one sentence, or part of one, word for word from the passages, under 60 words,
-that proves the status and contains the amount if you give one. For "mentions", quote is the most relevant sentence.
+If it bought, give amount_musd when the passage states a dollar figure for the transferable credits it bought or committed to,
+in millions of US dollars. Use the most recent year stated. Use the credits' face amount if given, otherwise the cash paid
+for them. Many filings report in thousands or in millions: use the units the passage or its table shows. Null if no figure. Copy into quote one sentence, or part of one, word for word from the passages, under 60 words,
+that proves the status by itself and contains the amount if you give one. A purchase needs words like bought, purchased or acquired. For "mentions", quote is the most relevant sentence.
 Use only the passages. Return JSON matching the schema."""
 
 SCHEMA = {

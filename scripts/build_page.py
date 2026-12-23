@@ -4,6 +4,7 @@ Every number on the page is computed here from the recorded files.
 """
 
 import json
+import re
 import statistics
 import subprocess
 import sys
@@ -12,13 +13,13 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from cbd import config as C, drafts, passages, rank, store  # noqa: E402
 
-FIELDS = ["cik", "name", "ticker", "industry", "group_name", "tax", "basis", "year_end", "status", "quote", "url"]
+FIELDS = ["cik", "name", "ticker", "industry", "group_name", "tax", "amount", "basis", "year_end", "status", "quote", "url"]
 
 
 def calibration(rows):
-    """For companies that disclosed how much they bought: that amount as a share of the desk's estimate of a year's room."""
-    got = [r for r in rows if r["status"] in ("bought", "both") and r["amount"] and r["tax"] > 0]
-    share = [r["amount"] / rank.room(r["tax"] + r["amount"]) for r in got]  # tax before the credits is what the limit applies to
+    """How much buyers bought, and for those whose tax figure includes the purchase, what share of that tax it was."""
+    got = [r for r in rows if r["status"] in ("bought", "both") and r["amount"]]
+    share = [r["amount"] / r["tax"] for r in got if re.search(r"\binclud", r["quote"], re.I) and 0 < r["amount"] <= r["tax"]]
     return got, share
 
 
@@ -48,7 +49,8 @@ def findings(rows, n_all):
     runs, spend = draft_runs(rows), store.load("out/spend.json", [])
     out = [["Companies that disclosed buying", f"{past}", f"Claude read passages from {len(answers):,} companies' annual reports. {by['sold']} only sell their own credits and are left off every list; {by['mentions']} mention the market without a purchase. {len(bad)} answers failed the quote or amount check and count as no evidence."]]
     if got:
-        out.append(["Median purchase, share of a year's room", f"{statistics.median(share) * 100:.0f}%", f"From the {len(got)} buyers that gave an amount, median ${statistics.median(r['amount'] for r in got):,.0f}M. The largest single amount was ${max(r['amount'] for r in got):,.0f}M."])
+        med = statistics.median(r["amount"] for r in got)
+        out.append(["Median amount bought", f"${med:,.0f}M", f"From the {len(got)} buyers that gave a figure; {sum(r['amount'] >= 100 for r in got)} bought $100 million or more. Where the purchase sits inside the tax a company reports ({len(share)} cases), it was {statistics.median(share) * 100:.0f}% of that tax at the median. The page's default lets one deal take {C.LIMIT_SHARE * C.ONE_DEAL_SHARE * 100:.1f}%."])
     if p1 and p2:
         w = p1["writes"]
         out.append(["Written to HubSpot, five deals", f"{p1['write_total']:,}", f"{w.get('deals', 0)} deals, {w.get('companies', 0)} companies, {w.get('notes', 0)} notes, {w.get('tasks', 0)} approval tasks and {w.get('links', 0)} links, in {p1['seconds'] // 60 or 1} minutes. A second pass over the same deals wrote {p2['write_total']}."])
@@ -57,15 +59,14 @@ def findings(rows, n_all):
         n = sum(len(r) for r in runs)
         held = f" Held drafts become a write-by-hand task: {'; '.join(sorted({x.split(':')[0] for r in runs for v in r.values() for x in v}))}." if sum(ok) < n else ""
         out.append([f"Email drafts that passed every check, {len(runs)} runs", f"{sum(ok)} of {n}", f"{', '.join(map(str, ok))} of {len(runs[0])} a run. Code checks every number, the deal size, and that nothing promises a saving, a price or a safe credit.{held}"])
-    paid10 = sum(r["tax"] >= 10 for r in rows)
-    point = f"{n_all:,} companies tagged the income taxes they paid for 2025, and {paid10:,} of them paid $10 million or more. {fed:,} of the {len(rows):,} companies kept here split out the federal part."
+    point = f"{n_all:,} companies tagged the income taxes they paid in their latest year. The desk keeps {len(rows):,} listed ones that paid $10 million or more, or that mention these credits, and {fed:,} of those split out the federal part."
     note = f"Claude (claude-opus-5-5, Message Batches API) cost ${sum(s['cost_usd'] for s in spend):.2f} in total, development included." if spend else ""
     return {"point": point, "rows": out, "note": note}
 
 
 def main():
     rows, n_all = store.table(), store.load("data/taxes.json")["companies_with_taxes"]
-    keep = [r for r in rows if r["tax"] > 0]
+    keep = [r for r in rows if rank.room(r) > 0]
     slim = [[(r[f] if f != "quote" or r["status"] in ("bought", "both") else "") for f in FIELDS] for r in keep]
     Path("docs/companies.json").write_text(json.dumps({"fields": FIELDS, "rows": slim}, separators=(",", ":")))
     rec, shown = store.load("runs/drafts_final.json", {}), {}

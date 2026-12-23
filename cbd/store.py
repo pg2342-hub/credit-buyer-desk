@@ -17,7 +17,7 @@ def pretty(name):
 
     def word(w):
         bare = w.strip(",.")
-        if bare in UP or bare != bare.upper() or not (shout or len(bare) > 4):
+        if bare in UP or bare != bare.upper() or "&" in bare or not (shout or len(bare) >= 4) or not re.search("[AEIOUY]", bare):
             return w
         return "-".join(p[:1].upper() + p[1:].lower() for p in w.split("-"))
 

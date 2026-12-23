@@ -92,7 +92,7 @@ ul.lim li{margin-bottom:10px}
   <div class="exlist" id="exs"></div>
   <div class="fld"><label for="size">Credits for sale, $ million</label><input type="number" id="size" min="1" max="5000" step="1" inputmode="numeric"></div>
   <div class="knob"><label for="share">Most of a year's room in one deal <output id="sharev"></output></label>
-    <input type="range" id="share" min="10" max="100" step="5"><p>An assumption. Room is 75% of the income tax a company paid, the yearly limit on these credits.</p></div>
+    <input type="range" id="share" min="10" max="100" step="5"><p>An assumption. Room is 75% of the income tax a company paid, the yearly limit on these credits, or what it bought if that is more.</p></div>
   <div class="knob"><label for="ticket">Smallest purchase worth a call <output id="ticketv"></output></label>
     <input type="range" id="ticket" min="1" max="25" step="1"><p>An assumption. Below this, the legal and diligence work is hard to justify.</p></div>
   <div class="fld"><label for="ind">Industry</label><select id="ind"><option value="">All industries</option></select></div>
@@ -144,7 +144,7 @@ const R = /*RESULTS*/null, C = R.config;
 let ROWS = [], deal = null, view = [], open = null;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const usd = m => m >= 1000 ? `$${(m / 1000).toFixed(1)}B` : m >= 10 ? `$${Math.round(m)}M` : `$${m.toFixed(1)}M`;
+let usd = m => m < 0 ? "-" + usd(-m) : m >= 1000 ? `$${(m / 1000).toFixed(1)}B` : m >= 10 ? `$${Math.round(m)}M` : `$${m.toFixed(1)}M`;
 const fmt = n => n.toLocaleString("en-US");
 const BADGE = {bought: "BOUGHT BEFORE", both: "BUYS AND SELLS"};
 const vals = () => ({size: Math.min(5000, Math.max(1, +$("#size").value || 1)), share: +$("#share").value / 100, ticket: +$("#ticket").value});
@@ -171,7 +171,7 @@ function strip(v) {
   let s = "", bins = {};
   for (const t of narrow ? [1, 10, 100, 1000] : [1, 5, 10, 50, 100, 500, 1000, 5000]) s += `<text x="${x(t)}" y="${H - 7}" text-anchor="middle">${t >= 1000 ? "$" + t / 1000 + "B" : "$" + t + "M"}</text>`;
   const top = new Set(view.map(r => r.cik));
-  const pts = pool().filter(r => r.status !== "sold" && C.LIMIT_SHARE * r.tax * v.share >= 1).map(r => ({b: r.status === "bought" || r.status === "both", x: x(C.LIMIT_SHARE * r.tax * v.share), t: top.has(r.cik)}));
+  const pts = pool().filter(r => r.status !== "sold" && Rank.room(r, C) * v.share >= 1).map(r => ({b: r.status === "bought" || r.status === "both", x: x(Rank.room(r, C) * v.share), t: top.has(r.cik)}));
   pts.sort((a, b) => a.b - b.b);
   pts.forEach((p, i) => { const y = 22 + (i * 37 % 53); s += p.b ? `<circle cx="${p.x.toFixed(1)}" cy="${y}" r="${p.t ? 5 : 3.6}" fill="var(--green)" ${p.t ? 'stroke="var(--ink)" stroke-width="1.2"' : ""}/>` : `<circle cx="${p.x.toFixed(1)}" cy="${y}" r="2.2" fill="none" stroke="var(--ink-2)" stroke-opacity=".38"/>`; });
   const X = x(v.size), end = X > W * .7;
@@ -181,7 +181,8 @@ function strip(v) {
 
 function detail(r) {
   const v = vals(), d = deal && v.size === deal.size && R.drafts[`${deal.id}-${r.cik}`];
-  const room = `Paid ${usd(r.tax)} of ${r.basis === "federal" ? "federal income tax" : "income tax across all jurisdictions"} for the year ended ${r.year_end}. At 75% that is ${usd(r.room)} of credits a year, and ${Math.round(v.share * 100)}% of it in one deal is ${usd(r.room * v.share)}.`;
+  const over = r.room > C.LIMIT_SHARE * r.tax + 1e-9;
+  const room = over ? `Bought ${usd(r.amount)} of credits by its own account, more than 75% of the ${r.basis === "federal" ? "federal income tax" : "income tax"} it reported paying for the year ended ${r.year_end} (${usd(r.tax)}). The desk uses the purchase as its yearly room, and ${Math.round(v.share * 100)}% of it in one deal is ${usd(r.room * v.share)}.` : `Paid ${usd(r.tax)} of ${r.basis === "federal" ? "federal income tax" : "income tax across all jurisdictions"} for the year ended ${r.year_end}. At 75% that is ${usd(r.room)} of credits a year, and ${Math.round(v.share * 100)}% of it in one deal is ${usd(r.room * v.share)}.`;
   const ev = r.quote && r.status !== "mentions" ? `<h3>From its annual report</h3><blockquote>"${esc(r.quote)}"</blockquote><p><a href="${esc(r.url)}">Read the filing</a></p>` : `<h3>From its annual report</h3><p>${r.status === "mentions" ? "It mentions these credits but does not say it bought any." : "No purchase of transferable credits found."} <a href="${esc(r.url)}">Read the filing</a></p>`;
   const mail = d ? `<h3>First email, waiting for a banker</h3><div class="mail"><div class="mh"><span><b>Subject:</b> ${esc(d.subject)}</span><span class="chk ${d.problems.length ? "held" : ""}">${d.problems.length ? "HELD: " + esc(d.problems.join("; ")) : "PASSED CHECKS"}</span></div><pre>${esc(d.body)}</pre></div>` : `<h3>First email</h3><p>Claude drafted emails for the five test deals at their starting settings. Pick one on the left to read them.</p>`;
   return `<div class="det"><h3>Room for this deal</h3><p>${room}</p>${ev}${mail}</div>`;
