@@ -46,5 +46,17 @@
    "input_tokens": 22580,
    "output_tokens": 48161
   }
+ },
+ {
+  "cost_usd": 0.6385,
+  "requests": 190,
+  "run": "1",
+  "step": "filings",
+  "usage": {
+   "cache_creation_input_tokens": 1196,
+   "cache_read_input_tokens": 226044,
+   "input_tokens": 180185,
+   "output_tokens": 25258
+  }
  }
 ]
