@@ -9,6 +9,8 @@ ONE_DEAL_SHARE = 0.50
 
 MIN_TICKET = 5.0  # $M. Below this, one buyer's diligence and legal work is hard to justify.
 SHORTLIST = 20
+NEW_NAMES = 6  # places on each list for companies with no purchase found
+FINAL_RUN = 3  # the run of email drafts that goes to HubSpot and the page
 
 # Test deals. INVENTED: no real project, developer or mandate.
 DEALS = [
