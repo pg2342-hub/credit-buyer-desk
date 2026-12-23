@@ -4,7 +4,7 @@ import json
 import re
 from pathlib import Path
 
-from cbd import passages
+from cbd import industry, passages
 
 UP = {"USA", "US", "PLC", "LP", "LLC", "NV", "SA", "AG", "II", "III", "IV", "AES", "CBRE", "IBM", "PNC", "TJX", "CDW", "KLA", "EOG", "NRG", "ITT", "UGI", "UDR", "HCA", "CVS", "CSX", "CMS", "DTE", "PPL", "WEC", "RTX", "MSC", "MGM", "NVR", "GATX", "AMC", "BJ", "WESCO", "KKR", "TPG", "AON", "HP", "EMCOR", "MSCI", "FMC", "PPG", "RPM", "AGCO", "ITC", "CNO", "CNA", "AXIS", "RLI", "RGA", "SEI", "SLM", "TD", "UWM", "AMN", "ADT", "LPL", "PVH"}
 
@@ -56,7 +56,7 @@ def table():
         fed = r.get("federal")
         tax = (fed if fed is not None else r["total"]) / 1e6
         e = ev.get(str(r["cik"]), {"status": "none", "amount": None, "quote": "", "url": r["url"]})
-        row = {"cik": r["cik"], "name": pretty(r["name"]), "ticker": r["ticker"], "industry": r["industry"], "sic": r["sic"], "state": r["state"], "tax": round(tax, 3), "basis": "federal" if fed is not None else "total", "fy": int(r["end"][:4]) - (1 if int(r["end"][5:7]) <= 5 else 0), "end": r["end"], **e, "tax_url": r["url"]}
+        row = {"cik": r["cik"], "name": pretty(r["name"]), "ticker": r["ticker"], "industry": r["industry"], "group_name": industry.group(r["sic"]), "state": r["state"], "tax": round(tax, 3), "basis": "federal" if fed is not None else "total", "fy": int(r["end"][:4]) - (1 if int(r["end"][5:7]) <= 5 else 0), "end": r["end"], **e, "tax_url": r["url"]}
         # Parents and subsidiaries that share one filing pay tax as one group: keep the largest.
         k = r["accn"]
         if k in seen and rows[seen[k]]["tax"] >= row["tax"]:

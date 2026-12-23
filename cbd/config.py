@@ -12,9 +12,9 @@ SHORTLIST = 20
 
 # Test deals. INVENTED: no real project, developer or mandate.
 DEALS = [
-    {"id": "D1", "credit": "Investment tax credit", "tech": "utility-scale solar and storage", "state": "Texas", "size": 40.0, "year": 2026},
-    {"id": "D2", "credit": "Production tax credit", "tech": "onshore wind", "state": "Oklahoma", "size": 120.0, "year": 2026},
-    {"id": "D3", "credit": "Advanced manufacturing credit", "tech": "solar module factory", "state": "Georgia", "size": 250.0, "year": 2026},
-    {"id": "D4", "credit": "Investment tax credit", "tech": "biogas", "state": "Wisconsin", "size": 12.0, "year": 2026},
-    {"id": "D5", "credit": "Investment tax credit", "tech": "community solar portfolio", "state": "Illinois", "size": 25.0, "year": 2026},
+    {"id": "D1", "short": "Texas solar", "credit": "Investment tax credit", "tech": "utility-scale solar and storage", "state": "Texas", "size": 40.0, "year": 2026},
+    {"id": "D2", "short": "Oklahoma wind", "credit": "Production tax credit", "tech": "onshore wind", "state": "Oklahoma", "size": 120.0, "year": 2026},
+    {"id": "D3", "short": "Georgia factory", "credit": "Advanced manufacturing credit", "tech": "solar module factory", "state": "Georgia", "size": 250.0, "year": 2026},
+    {"id": "D4", "short": "Wisconsin biogas", "credit": "Investment tax credit", "tech": "biogas", "state": "Wisconsin", "size": 12.0, "year": 2026},
+    {"id": "D5", "short": "Illinois community solar", "credit": "Investment tax credit", "tech": "community solar portfolio", "state": "Illinois", "size": 25.0, "year": 2026},
 ]
