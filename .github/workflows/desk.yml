@@ -1,0 +1,30 @@
+name: Claude and HubSpot steps
+on:
+  workflow_dispatch:
+    inputs:
+      script: {description: "claude_step or desk", default: "desk"}
+      args: {description: "arguments", default: "ping"}
+permissions:
+  contents: write
+jobs:
+  step:
+    runs-on: ubuntu-latest
+    concurrency: desk
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python "scripts/${SCRIPT}.py" ${ARGS}
+        env:
+          SCRIPT: ${{ inputs.script }}
+          ARGS: ${{ inputs.args }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          HUBSPOT_TOKEN: ${{ secrets.HUBSPOT_TOKEN }}
+      - name: commit the record
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          mkdir -p runs out && git add runs out
+          git commit -m "Record ${{ inputs.script }} ${{ inputs.args }}" || echo "nothing new"
+          git pull --rebase && git push

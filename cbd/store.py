@@ -1,0 +1,69 @@
+"""Load what the scripts recorded, and join it into the one table the page and HubSpot both rank."""
+
+import json
+import re
+from pathlib import Path
+
+from cbd import passages
+
+UP = {"USA", "US", "PLC", "LP", "LLC", "NV", "SA", "AG", "II", "III", "IV", "AES", "CBRE", "IBM", "PNC", "TJX", "CDW", "KLA", "EOG", "NRG", "ITT", "UGI", "UDR", "HCA", "CVS", "CSX", "CMS", "DTE", "PPL", "WEC", "RTX", "MSC", "MGM", "NVR", "GATX", "AMC", "BJ", "WESCO", "KKR", "TPG", "AON", "HP", "EMCOR", "MSCI", "FMC", "PPG", "RPM", "AGCO", "ITC", "CNO", "CNA", "AXIS", "RLI", "RGA", "SEI", "SLM", "TD", "UWM", "AMN", "ADT", "LPL", "PVH"}
+
+
+def pretty(name):
+    """EDGAR names are often upper case with a state tag: "TRACTOR SUPPLY CO /DE/" -> "Tractor Supply Co"."""
+    name = re.sub(r"\s*/[A-Za-z]{2,}/?\s*$", "", name).strip()
+    if name != name.upper():
+        return name
+    return " ".join(w if w.strip(",.") in UP else "-".join(p[:1].upper() + p[1:].lower() for p in w.split("-")) for w in name.split())
+
+
+def load(path, default=None):
+    p = Path(path)
+    return json.loads(p.read_text()) if p.exists() else default
+
+
+def dump(path, obj):
+    Path(path).parent.mkdir(exist_ok=True)
+    Path(path).write_text(json.dumps(obj, indent=1, sort_keys=True) + "\n")
+
+
+def by_company():
+    """All passages for one company in one text, newest filing first, for one Claude call."""
+    out = {}
+    for d in sorted(load("data/passages.json", []), key=lambda d: d["filed"], reverse=True):
+        out.setdefault(str(d["cik"]), []).append(d)
+    return {k: {"name": v[0]["name"], "url": v[0]["url"], "docs": v, "text": "\n[...]\n".join(d["text"] for d in v)[:9000]} for k, v in out.items()}
+
+
+def evidence(answers=None):
+    """cik -> {status, amount, quote, url}. An answer that fails a check counts as no evidence."""
+    answers = answers if answers is not None else load("runs/filings.json", {})
+    co, out = by_company(), {}
+    for cik, a in answers.items():
+        if cik not in co or passages.check(a, co[cik]["text"]):
+            continue
+        q = passages.norm(a["quote"]).strip(" .")
+        url = next((d["url"] for d in co[cik]["docs"] if q in passages.norm(d["text"])), co[cik]["url"])
+        out[cik] = {"status": a["status"], "amount": a["amount_musd"], "quote": re.sub(r"\s+", " ", a["quote"]).strip(), "url": url}
+    return out
+
+
+def table():
+    """One row per company that paid cash income taxes, most recent fiscal year, $M."""
+    data, ev, rows = load("data/taxes.json"), evidence(), []
+    seen = {}
+    for r in data["rows"]:
+        fed = r.get("federal")
+        tax = (fed if fed is not None else r["total"]) / 1e6
+        e = ev.get(str(r["cik"]), {"status": "none", "amount": None, "quote": "", "url": r["url"]})
+        row = {"cik": r["cik"], "name": pretty(r["name"]), "ticker": r["ticker"], "industry": r["industry"], "sic": r["sic"], "state": r["state"], "tax": round(tax, 3), "basis": "federal" if fed is not None else "total", "fy": int(r["end"][:4]) - (1 if int(r["end"][5:7]) <= 5 else 0), "end": r["end"], **e, "tax_url": r["url"]}
+        # Parents and subsidiaries that share one filing pay tax as one group: keep the largest.
+        k = r["accn"]
+        if k in seen and rows[seen[k]]["tax"] >= row["tax"]:
+            continue
+        if k in seen:
+            rows[seen[k]] = row
+        else:
+            seen[k] = len(rows)
+            rows.append(row)
+    return rows
