@@ -47,7 +47,7 @@ def findings(rows, n_all):
     answers, co = store.load("runs/filings.json", {}), store.by_company()
     bad = [passages.check(a, co[k]["text"]) for k, a in answers.items()]
     no_quote, no_amount = (sum(bool(x[i]) for x in bad) for i in (0, 1))
-    found = "Code found every quote in the filing word for word," if not no_quote else f"Code could not find {no_quote} quotes in the filing and counts them as no evidence,"
+    found = "Code found every quote in the filing word for word," if not no_quote else f"Code found every quote in the filing word for word except {no_quote}, which counts as no evidence,"
     by = {s: sum(r["status"] == s for r in rows) for s in ("bought", "both", "sold", "mentions")}
     n_past, fed = by["bought"] + by["both"], sum(r["basis"] == "federal" for r in rows)
     got, share = calibration(rows)
@@ -68,7 +68,7 @@ def findings(rows, n_all):
         ok = [sum(not v for v in r.values()) for r in runs]
         n = sum(len(r) for r in runs)
         held = f" Held drafts become a write-by-hand task: {'; '.join(sorted({x.split(':')[0] for r in runs for v in r.values() for x in v}))}." if sum(ok) < n else ""
-        out.append([f"Email drafts that passed every check, {len(runs)} runs", f"{sum(ok)} of {n}", f"{', '.join(map(str, ok))} of {len(runs[0])} a run. Code checks every number, the deal size, and that nothing promises a saving, a price or a safe credit.{held}"])
+        out.append([f"Email drafts that passed every check, {len(runs)} run{'s' if len(runs) > 1 else ''}", f"{sum(ok)} of {n}", f"{', '.join(map(str, ok))} of {len(runs[0])} a run. Code checks every number, the deal size, and that nothing promises a saving, a price or a safe credit.{held}"])
     point = f"{n_all:,} companies tagged the income taxes they paid in their latest year. The desk keeps {len(rows):,} listed ones that paid $10 million or more, or that mention these credits, and {fed:,} of those split out the federal part."
     note = f"Claude (claude-opus-5-5, mostly through the Message Batches API) cost ${sum(s['cost_usd'] for s in spend):.2f} in total, development included." if spend else ""
     return {"point": point, "rows": out, "note": note}

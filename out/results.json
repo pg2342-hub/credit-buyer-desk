@@ -2,6 +2,7 @@
  "config": {
   "LIMIT_SHARE": 0.75,
   "MIN_TICKET": 5.0,
+  "NEW_NAMES": 6,
   "ONE_DEAL_SHARE": 0.5,
   "SHORTLIST": 20
  },
@@ -54,23 +55,28 @@
  ],
  "drafts": {},
  "findings": {
-  "note": "Claude (claude-opus-5-5, mostly through the Message Batches API) cost $1.20 in total, development included.",
-  "point": "4,203 companies tagged the income taxes they paid in their latest year. The desk keeps 1,564 listed ones that paid $10 million or more, or that mention these credits, and 1,332 of those split out the federal part.",
+  "note": "Claude (claude-opus-5-5, mostly through the Message Batches API) cost $2.38 in total, development included.",
+  "point": "4,203 companies tagged the income taxes they paid in their latest year. The desk keeps 1,557 listed ones that paid $10 million or more, or that mention these credits, and 1,330 of those split out the federal part.",
   "rows": [
    [
     "Companies that disclosed buying",
-    "117",
-    "Claude read passages from 190 companies' annual reports. 24 only sell their own credits and are left off every list; 27 mention the market without a purchase. Code found every quote in the filing word for word, and dropped 4 amounts that the quote did not contain."
+    "116",
+    "Claude read passages from 190 companies' annual reports. 24 describe selling or making their own credits and are left off every list; 28 mention credits without a purchase of this kind. Code could not find 1 quotes in the filing and counts them as no evidence, and dropped 4 amounts that the quote did not contain."
    ],
    [
     "Median amount bought",
-    "$56M",
-    "From the 79 buyers that gave a figure; 29 bought $100 million or more. Where the purchase sits inside the tax a company reports (32 cases), it was 46% of that tax at the median. The page's default lets one deal take 37.5%."
+    "$46M",
+    "From the 83 buyers that gave a figure; 28 bought $100 million or more. Where the purchase sits inside the tax a company reports (40 cases), it was 50% of that tax at the median. The page's default lets one deal take 37.5%."
    ],
    [
     "Buyers a tax-only list would miss",
-    "11",
-    "Of 104 past buyers that fit a $40M deal at the default settings, these report too little tax to make the list without the purchase itself. Comcast and L3Harris are two of them."
+    "6",
+    "99 past buyers could take at least $5M of a $40M deal at the default settings. These report too little tax to be found without reading what they bought."
+   ],
+   [
+    "Email drafts that passed every check, 1 runs",
+    "41 of 59",
+    "41 of 59 a run. Code checks every number, the deal size, and that nothing promises a saving, a price or a safe credit. Held drafts become a write-by-hand task: company name missing; contains a price or return; dollar figure not in the input; number not in the input."
    ]
   ]
  }

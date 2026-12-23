@@ -12,7 +12,10 @@ FEDERAL = {
     1156039: 1367.0,  # Elevance states its federal income taxes due in a sentence and does not tag it
 }
 # Union Pacific tags -$543 million after +$1,340 million, next to a cash flow note about taxes it paid. The sign cannot be trusted.
-UNUSABLE_TAX = {100885}
+# CVB Financial tags the credits it bought as its federal tax.
+UNUSABLE_TAX = {100885, 354647}
+# Elevance says "excludes" the credits only in the sense that it used them to pay the tax: the figure is the whole bill.
+WHOLE_BILL = {1156039}
 
 # Not buyers for a tax credit deal, whatever tax they pay.
 LEFT_OFF = {

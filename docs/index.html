@@ -31,14 +31,14 @@
 .list{list-style:none;margin:0;padding:0}
 .list>li{margin:0;border-bottom:1px solid var(--rule)}
 .list>li:last-child{border-bottom:0}
-.r{all:unset;box-sizing:border-box;display:grid;grid-template-columns:1.8em minmax(0,1fr) 7.4em 7.4em 8.6em;gap:4px 14px;align-items:baseline;width:100%;padding:11px 26px;cursor:pointer;font-size:14.5px}
+.r{all:unset;box-sizing:border-box;display:grid;grid-template-columns:26px minmax(0,1fr) 100px 100px 124px;gap:4px 14px;align-items:baseline;width:100%;padding:11px 26px;cursor:pointer;font-size:14.5px}
 .r:hover,.r[aria-expanded=true]{background:#f7f7f5}
 .r:focus-visible{outline:2px solid var(--green);outline-offset:-2px}
 .r .n,.r .m{font:13px var(--mono);font-variant-numeric:tabular-nums}
 .r .n{color:var(--ink-2)}.r .m{text-align:right}
 .r .nm{min-width:0;overflow-wrap:anywhere;font-weight:500}
 .r .nm small{display:block;font:12.5px/1.4 var(--sans);color:var(--ink-2)}
-.cols{display:grid;grid-template-columns:1.8em minmax(0,1fr) 7.4em 7.4em 8.6em;gap:14px;padding:12px 26px 8px;font-size:12px;color:var(--ink-2);border-bottom:1px solid var(--ink)}
+.cols{display:grid;grid-template-columns:26px minmax(0,1fr) 100px 100px 124px;gap:14px;padding:12px 26px 8px;font-size:12px;color:var(--ink-2);border-bottom:1px solid var(--ink)}
 .cols span:nth-child(3),.cols span:nth-child(4){text-align:right}
 .badge{justify-self:end;font:500 11px/1.7 var(--mono);padding:0 9px;border-radius:999px;border:1px solid var(--rule);color:var(--ink-2);white-space:nowrap}
 .badge.b{background:var(--green-wash);border-color:var(--green-wash);color:var(--green)}
@@ -93,7 +93,7 @@ ul.lim li{margin-bottom:10px}
   <div class="exlist" id="exs"></div>
   <div class="fld"><label for="size">Credits for sale, $ million</label><input type="number" id="size" min="1" max="5000" step="1" inputmode="numeric"></div>
   <div class="knob"><label for="share">Most of a year's room in one deal <output id="sharev"></output></label>
-    <input type="range" id="share" min="10" max="100" step="5"><p>An assumption. Room is 75% of the income tax a company paid, the yearly limit on these credits, or what it bought if that is more.</p></div>
+    <input type="range" id="share" min="10" max="100" step="5"><p>An assumption. Room is a rough yearly figure: 75% of the income tax a company paid, or what it just bought if that is more.</p></div>
   <div class="knob"><label for="ticket">Smallest purchase worth a call <output id="ticketv"></output></label>
     <input type="range" id="ticket" min="1" max="25" step="1"><p>An assumption. Below this, the legal and diligence work is hard to justify.</p></div>
   <div class="fld"><label for="ind">Industry</label><select id="ind"><option value="">All industries</option></select></div>
@@ -116,15 +116,15 @@ ul.lim li{margin-bottom:10px}
 <div class="steps">
   <div class="step"><h3><span>1</span>Read the taxes</h3><p>Income taxes paid come from the tagged figures in each company's annual report. New disclosure rules split out federal tax, so the desk uses that where it exists and marks the rest as all jurisdictions.</p></div>
   <div class="step"><h3><span>2</span>Find past buyers</h3><p>It searches a year of annual reports for the phrases companies use, and Claude reads each passage: bought, sold, both or only mentioned. Code keeps the answer only if the quote is in the filing word for word.</p></div>
-  <div class="step"><h3><span>3</span>Rank for this deal</h3><p>Plain arithmetic. Past buyers come first, then companies that could take the whole deal, then the closest fit in size. Companies that only sell credits are left off. No model touches the order.</p></div>
+  <div class="step"><h3><span>3</span>Rank for this deal</h3><p>Plain arithmetic. Past buyers come first, then room for the whole deal, then the closest fit in size. Six of the 20 places are kept for companies with no purchase found. Companies that make or sell their own credits are left off. No model touches the order.</p></div>
   <div class="step"><h3><span>4</span>Stop at the banker</h3><p>The deal, the companies and the reasons go into HubSpot on their own. Each first email is a drafted task that waits for a banker to read, edit and approve. There is no code that sends one.</p></div>
 </div></section>
 
 <section id="limits"><h2>What it does not do</h2>
 <ul class="lim">
-  <li>Taxes paid last year are a guide to next year, not a forecast. A company may have its own credits, or no wish to buy.</li>
-  <li>Many buyers count the credits they bought inside the taxes they report, and some leave them out. The desk uses the larger of the two guides, so room is an estimate to start a call with.</li>
-  <li>Where a company does not split out federal tax, the figure covers every jurisdiction, so its room is an upper bound. Those rows rank below the federal ones in the same group.</li>
+  <li>Room is a first guess, not a tax calculation. Section 38(c) limits these credits against a company's income tax before credits, which filings rarely give, so the desk starts from the tax it paid in cash. Research, housing and other credits use the same limit.</li>
+  <li>Buyers can also carry a credit back three years, which the desk does not model. A purchase its filing ties to other tax years is shown but not counted as room.</li>
+  <li>Where a company does not split out federal tax, the figure covers every jurisdiction and overstates its room. Those rows rank below the federal ones in the same group.</li>
   <li>Many buyers never say so in an annual report. "No purchase found" means exactly that. Private companies are not covered.</li>
   <li>The five test deals are invented, and the HubSpot account is a sandbox. No company here has been contacted. Nothing on this page is tax advice.</li>
 </ul></section>
@@ -132,7 +132,7 @@ ul.lim li{margin-bottom:10px}
 
 <aside class="side" aria-label="About this build">
   <nav aria-label="On this page"><a href="#tool">Try a deal</a><a href="#results">What it found</a><a href="#how">How it works</a><a href="#limits">What it does not do</a></nav>
-  <div><h3>Data</h3><p>Taxes and quotes: SEC EDGAR, each company's latest fiscal year, and annual reports filed from December 2025 to December 2026, read on December 23, 2026. The yearly limit is Internal Revenue Code section 38(c). The one-deal share and smallest purchase are assumptions. The deals are invented.</p></div>
+  <div><h3>Data</h3><p>Taxes and quotes: SEC EDGAR, each company's latest fiscal year, and annual reports filed from December 2025 to December 2026, read on December 23, 2026. The 75% follows Internal Revenue Code section 38(c). A few facts are fixed by hand, listed in <code>cbd/hand.py</code>. The one-deal share and smallest purchase are assumptions. The deals are invented.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12. The ranking, checks and page rebuild from the repo without keys.</p><pre>pip install -r requirements.txt
 python scripts/build_page.py
 python -m pytest -q tests</pre></div>
@@ -142,14 +142,14 @@ python -m pytest -q tests</pre></div>
 </main>
 <script src="rank.js"></script>
 <script>
-const R = {"config":{"LIMIT_SHARE":0.75,"ONE_DEAL_SHARE":0.5,"MIN_TICKET":5.0,"SHORTLIST":20},"deals":[{"id":"D1","short":"Texas solar","credit":"Investment tax credit","tech":"utility-scale solar and storage","state":"Texas","size":40.0,"year":2026},{"id":"D2","short":"Oklahoma wind","credit":"Production tax credit","tech":"onshore wind","state":"Oklahoma","size":120.0,"year":2026},{"id":"D3","short":"Georgia factory","credit":"Advanced manufacturing credit","tech":"solar module factory","state":"Georgia","size":250.0,"year":2026},{"id":"D4","short":"Wisconsin biogas","credit":"Investment tax credit","tech":"biogas","state":"Wisconsin","size":12.0,"year":2026},{"id":"D5","short":"Illinois community solar","credit":"Investment tax credit","tech":"community solar portfolio","state":"Illinois","size":25.0,"year":2026}],"drafts":{},"findings":{"point":"4,203 companies tagged the income taxes they paid in their latest year. The desk keeps 1,564 listed ones that paid $10 million or more, or that mention these credits, and 1,332 of those split out the federal part.","rows":[["Companies that disclosed buying","117","Claude read passages from 190 companies' annual reports. 24 only sell their own credits and are left off every list; 27 mention the market without a purchase. Code found every quote in the filing word for word, and dropped 4 amounts that the quote did not contain."],["Median amount bought","$56M","From the 79 buyers that gave a figure; 29 bought $100 million or more. Where the purchase sits inside the tax a company reports (32 cases), it was 46% of that tax at the median. The page's default lets one deal take 37.5%."],["Buyers a tax-only list would miss","11","Of 104 past buyers that fit a $40M deal at the default settings, these report too little tax to make the list without the purchase itself. Comcast and L3Harris are two of them."]],"note":"Claude (claude-opus-5-5, mostly through the Message Batches API) cost $1.20 in total, development included."}}, C = R.config;
+const R = {"config":{"LIMIT_SHARE":0.75,"ONE_DEAL_SHARE":0.5,"MIN_TICKET":5.0,"SHORTLIST":20,"NEW_NAMES":6},"deals":[{"id":"D1","short":"Texas solar","credit":"Investment tax credit","tech":"utility-scale solar and storage","state":"Texas","size":40.0,"year":2026},{"id":"D2","short":"Oklahoma wind","credit":"Production tax credit","tech":"onshore wind","state":"Oklahoma","size":120.0,"year":2026},{"id":"D3","short":"Georgia factory","credit":"Advanced manufacturing credit","tech":"solar module factory","state":"Georgia","size":250.0,"year":2026},{"id":"D4","short":"Wisconsin biogas","credit":"Investment tax credit","tech":"biogas","state":"Wisconsin","size":12.0,"year":2026},{"id":"D5","short":"Illinois community solar","credit":"Investment tax credit","tech":"community solar portfolio","state":"Illinois","size":25.0,"year":2026}],"drafts":{},"findings":{"point":"4,203 companies tagged the income taxes they paid in their latest year. The desk keeps 1,557 listed ones that paid $10 million or more, or that mention these credits, and 1,330 of those split out the federal part.","rows":[["Companies that disclosed buying","116","Claude read passages from 190 companies' annual reports. 24 describe selling or making their own credits and are left off every list; 28 mention credits without a purchase of this kind. Code could not find 1 quotes in the filing and counts them as no evidence, and dropped 4 amounts that the quote did not contain."],["Median amount bought","$46M","From the 83 buyers that gave a figure; 28 bought $100 million or more. Where the purchase sits inside the tax a company reports (40 cases), it was 50% of that tax at the median. The page's default lets one deal take 37.5%."],["Buyers a tax-only list would miss","6","99 past buyers could take at least $5M of a $40M deal at the default settings. These report too little tax to be found without reading what they bought."],["Email drafts that passed every check, 1 runs","41 of 59","41 of 59 a run. Code checks every number, the deal size, and that nothing promises a saving, a price or a safe credit. Held drafts become a write-by-hand task: company name missing; contains a price or return; dollar figure not in the input; number not in the input."]],"note":"Claude (claude-opus-5-5, mostly through the Message Batches API) cost $2.38 in total, development included."}}, C = R.config;
 let ROWS = [], deal = null, view = [], open = null;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const usd = m => m < 0 ? "-" + usd(-m) : m >= 1000 ? `$${(m / 1000).toFixed(1)}B` : m >= 10 ? `$${Math.round(m)}M` : `$${m.toFixed(1)}M`;
+const usd = m => m === null ? "n/a" : m < 0 ? "-" + usd(-m) : m >= 1000 ? `$${(m / 1000).toFixed(1)}B` : m >= 10 ? `$${Math.round(m)}M` : `$${m.toFixed(1)}M`;
 const fmt = n => n.toLocaleString("en-US");
 const BADGE = {bought: "BOUGHT BEFORE", both: "BUYS AND SELLS"};
-const vals = () => ({size: Math.min(5000, Math.max(1, +$("#size").value || 1)), share: +$("#share").value / 100, ticket: +$("#ticket").value});
+const vals = () => ({size: Math.min(5000, Math.max(1, +$("#size").value || 40)), share: +$("#share").value / 100, ticket: +$("#ticket").value});
 
 function pool() {
   const ind = $("#ind").value, who = $("#who").value;
@@ -157,13 +157,13 @@ function pool() {
 }
 
 function draw() {
-  const v = vals(), all = Rank.shortlist(pool(), v.size, C, 1e9, v.share, v.ticket);
-  view = all.slice(0, C.SHORTLIST);
+  const v = vals(), all = Rank.all(pool(), v.size, v.share, v.ticket);
+  view = Rank.mix(all, C.SHORTLIST, C.NEW_NAMES);
   if (!view.some(r => r.cik === open)) open = view.length ? view[0].cik : null;
   $("#sharev").textContent = `${Math.round(v.share * 100)}%`; $("#ticketv").textContent = `$${v.ticket}M`;
   const whole = all.filter(r => r.group % 2 === 0).length, past = all.filter(r => r.group < 2).length;
   $("#ttl").textContent = `$${fmt(v.size)}M ${deal ? deal.credit.toLowerCase() + ", " + deal.tech : "tax credit"}${deal ? ", " + deal.state : ""}`;
-  $("#sub").textContent = `${fmt(all.length)} companies could take part, ${fmt(whole)} of them the whole deal. ${fmt(past)} disclosed buying credits. Top ${view.length} below.`;
+  $("#sub").textContent = `${fmt(all.length)} companies could take part, ${fmt(whole)} of them the whole deal. ${fmt(past)} disclosed buying credits. The ${view.length} below keep ${view.filter(r => r.group > 1).length} places for companies with no purchase found.`;
   strip(v); list();
 }
 
@@ -173,7 +173,7 @@ function strip(v) {
   let s = "", bins = {};
   for (const t of narrow ? [1, 10, 100, 1000] : [1, 5, 10, 50, 100, 500, 1000, 5000]) s += `<text x="${x(t)}" y="${H - 7}" text-anchor="middle">${t >= 1000 ? "$" + t / 1000 + "B" : "$" + t + "M"}</text>`;
   const top = new Set(view.map(r => r.cik));
-  const pts = pool().filter(r => r.status !== "sold" && Rank.room(r, C) * v.share >= 1).map(r => ({b: r.status === "bought" || r.status === "both", x: x(Rank.room(r, C) * v.share), t: top.has(r.cik)}));
+  const pts = pool().filter(r => r.status !== "sold" && r.room * v.share >= 1).map(r => ({b: r.status === "bought" || r.status === "both", x: x(r.room * v.share), t: top.has(r.cik)}));
   pts.sort((a, b) => a.b - b.b);
   pts.forEach((p, i) => { const y = 22 + (i * 37 % 53); s += p.b ? `<circle cx="${p.x.toFixed(1)}" cy="${y}" r="${p.t ? 5 : 3.6}" fill="var(--green)" ${p.t ? 'stroke="var(--ink)" stroke-width="1.2"' : ""}/>` : `<circle cx="${p.x.toFixed(1)}" cy="${y}" r="2.2" fill="none" stroke="var(--ink-2)" stroke-opacity=".38"/>`; });
   const X = x(v.size), end = X > W * .7;
@@ -183,10 +183,11 @@ function strip(v) {
 
 function detail(r) {
   const v = vals(), d = deal && v.size === deal.size && R.drafts[`${deal.id}-${r.cik}`];
-  const over = r.room > C.LIMIT_SHARE * r.tax + 1e-9;
-  const room = over ? `Bought ${usd(r.amount)} of credits by its own account, more than 75% of the ${r.basis === "federal" ? "federal income tax" : "income tax"} it reported paying for the year ended ${r.year_end} (${usd(r.tax)}). The desk uses the purchase as its yearly room, and ${Math.round(v.share * 100)}% of it in one deal is ${usd(r.room * v.share)}.` : `Paid ${usd(r.tax)} of ${r.basis === "federal" ? "federal income tax" : "income tax across all jurisdictions"} for the year ended ${r.year_end}. At 75% that is ${usd(r.room)} of credits a year, and ${Math.round(v.share * 100)}% of it in one deal is ${usd(r.room * v.share)}.`;
+  const paid = r.tax === null ? "Its filing does not tag the taxes it paid" : `It paid ${usd(r.tax)} of ${r.basis === "federal" ? "federal income tax" : "income tax across all jurisdictions"} for the year ended ${r.year_end}`;
+  const why = r.tax === null || r.room > C.LIMIT_SHARE * r.tax + .01 ? `${paid}. Counting the credits it says it bought, the desk puts its rough room at ${usd(r.room)} a year` : `${paid}. At 75%, that is rough room for ${usd(r.room)} of credits a year`;
+  const room = `${why}, and ${Math.round(v.share * 100)}% of that in one deal is ${usd(r.room * v.share)}.`;
   const ev = r.quote && r.status !== "mentions" ? `<h3>From its annual report</h3><blockquote>"${esc(r.quote)}"</blockquote><p><a href="${esc(r.url)}">Read the filing</a></p>` : `<h3>From its annual report</h3><p>${r.status === "mentions" ? "It mentions these credits but does not say it bought any." : "No purchase of transferable credits found."} <a href="${esc(r.url)}">Read the filing</a></p>`;
-  const mail = d ? `<h3>First email, waiting for a banker</h3><div class="mail"><div class="mh"><span><b>Subject:</b> ${esc(d.subject)}</span><span class="chk ${d.problems.length ? "held" : ""}">${d.problems.length ? "HELD: " + esc(d.problems.join("; ")) : "PASSED CHECKS"}</span></div><pre>${esc(d.body)}</pre></div>` : `<h3>First email</h3><p>Claude drafted emails for the five test deals at their starting settings. Pick one on the left to read them.</p>`;
+  const mail = d ? `<h3>First email, waiting for a banker</h3><div class="mail"><div class="mh"><span><b>Subject:</b> ${esc(d.subject)}</span><span class="chk ${d.problems.length ? "held" : ""}">${d.problems.length ? "HELD: " + esc(d.problems.join("; ")) : "PASSED CHECKS"}</span></div><pre>${esc(d.body)}</pre></div>` : r.went_wrong ? `<h3>First email</h3><p>None drafted. A credit it bought before went wrong, so a banker should read the filing and call first.</p>` : `<h3>First email</h3><p>Claude drafted emails for the five test deals at their starting settings. Pick one on the left to read them.</p>`;
   return `<div class="det"><h3>Room for this deal</h3><p>${room}</p>${ev}${mail}</div>`;
 }
 
@@ -212,6 +213,7 @@ const mark = () => document.querySelectorAll(".ex").forEach(b => b.setAttribute(
 $("#exs").innerHTML = R.deals.map(d => `<button type="button" class="ex" data-id="${d.id}" aria-pressed="false">$${d.size}M ${esc(d.short)}</button>`).join("");
 $("#exs").addEventListener("click", e => { const b = e.target.closest(".ex"); if (b) pick(b.dataset.id); });
 $("#size").addEventListener("input", () => { if (deal && +$("#size").value !== deal.size) { deal = null; mark(); } draw(); });
+$("#size").addEventListener("change", () => { $("#size").value = vals().size; draw(); });
 for (const id of ["#share", "#ticket", "#ind", "#who"]) $(id).addEventListener("input", draw);
 $("#list").addEventListener("click", e => { const b = e.target.closest(".r"); if (!b) return; const c = +b.dataset.cik; open = open === c ? null : c; list(); const n = document.querySelector(`.r[data-cik="${c}"]`); if (n) n.focus(); });
 $("#csv").addEventListener("click", () => {

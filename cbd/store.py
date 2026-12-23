@@ -83,6 +83,8 @@ def table():
             tax = None
         end = dt.date.fromisoformat(r["end"])
         e = ev.get(str(c), {**dict.fromkeys(KEEP), "status": "none", "amount": None, "quote": "", "url": r["url"]})
+        if c in hand.WHOLE_BILL:
+            e = {**e, "taxes_paid_figure": "includes"}
         row = {"cik": c, "name": pretty(r["name"]), "ticker": ticker, "industry": r["industry"], "group_name": industry.group(r["sic"]), "tax": None if tax is None else round(tax, 3), "basis": "federal" if fed is not None else "total", "year_end": end.strftime("%B %Y"), **e, "tax_url": r["url"]}
         row["room"] = round(rank.room(row["tax"], e, end), 3)
         # Parents and subsidiaries that share one filing pay tax as one group: keep the largest.

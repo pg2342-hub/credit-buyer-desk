@@ -15,11 +15,13 @@ Rules:
 - Say what is for sale (credit, technology, state, size and tax year, as given), and why this company was picked, using only
   the facts in the input. If "past_purchase" is given, refer to it as something in their public annual report. Write its amount
   only as given, never from the quote, which may be in thousands. If it is null, do not suggest they have bought credits before.
+- Name the company once in the body.
 - State the company's cash taxes figure at most once, rounded as given, and say it comes from their public filings. If it is
   null, leave taxes paid out.
 - End with one easy ask: a 20 minute call to hear whether they are looking at credits for that tax year.
 - If the taxes paid are for all jurisdictions, do not call them federal.
-- Never promise or estimate savings, a discount, a price, a return or a tax result, or say what credits do to a tax bill. Never give tax advice. Never say the
+- Never promise or estimate savings, a discount, a price, a return or a tax result, or say what credits do to a tax bill. Do not use the words price, discount, save or
+  reduce, even when the quote does. Never give tax advice. Never say the
   credit is safe, guaranteed, certain or low risk. Do not say other buyers are interested. Do not invent names or numbers.
 
 Return JSON matching the schema."""
@@ -49,17 +51,22 @@ def money(m):
     return f"${m:.0f} million" if m >= 10 else f"${m:.1f} million".replace(".0 ", " ")
 
 
+def exact(m):
+    """A bought amount as the filing gives it: 341.4 -> $341.4 million."""
+    return f"${m / 1000:g} billion" if m >= 1000 else f"${m:g} million"
+
+
 def payload(deal, row):
     return {
         "company": row["name"],
         "deal": {"credit": deal["credit"], "technology": deal["tech"], "state": deal["state"], "size": money(deal["size"]), "tax_year": deal["year"]},
         "cash_taxes": None if (row["tax"] or 0) < 1 else {"figure": money(row["tax"]), "kind": "federal income taxes paid" if row["basis"] == "federal" else "income taxes paid, all jurisdictions", "for_the_year_ended": row["year_end"]},
-        "past_purchase": {"quote": row["quote"], "amount": money(row["amount"]) if row["amount"] else None, "year": row["amount_year"]} if row["status"] in ("bought", "both") else None,
+        "past_purchase": {"quote": row["quote"], "amount": exact(row["amount"]) if row["amount"] else None, "year": row["amount_year"]} if row["status"] in ("bought", "both") else None,
     }
 
 
 def prompt(p):
-    return "Draft the email.\n\nInput:\n" + json.dumps(p, indent=1)
+    return "Draft the email.\n\nInput:\n" + json.dumps(p, indent=1, ensure_ascii=False)
 
 
 def _money(s):
@@ -89,7 +96,7 @@ def check(p, d):
     if wrong:
         out.append("dollar figure not in the input: " + ", ".join(sorted(" ".join(x).strip() for x in wrong)))
     rest = re.sub(r"\b20([- ]minute)", r"\1", MONEY.sub(" ", text))
-    extra = _nums(rest) - _nums(json.dumps(p))
+    extra = _nums(rest) - _nums(json.dumps(p, ensure_ascii=False))
     if extra:
         out.append("number not in the input: " + ", ".join(sorted(extra)))
     for rx, what in BANNED:
