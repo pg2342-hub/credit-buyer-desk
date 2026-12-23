@@ -55,17 +55,17 @@
  "drafts": {},
  "findings": {
   "note": "Claude (claude-opus-5-5, Message Batches API) cost $0.52 in total, development included.",
-  "point": "4,194 companies tagged the income taxes they paid for 2025, and 1,180 of them paid $10 million or more. 1,324 of the 1,556 companies kept here split out the federal part.",
+  "point": "4,203 companies tagged the income taxes they paid in their latest year. The desk keeps 1,564 listed ones that paid $10 million or more, or that mention these credits, and 1,332 of those split out the federal part.",
   "rows": [
    [
     "Companies that disclosed buying",
-    "109",
-    "Claude read passages from 190 companies' annual reports. 23 only sell their own credits and are left off every list; 28 mention the market without a purchase. 1 answers failed the quote or amount check and count as no evidence."
+    "114",
+    "Claude read passages from 190 companies' annual reports. 24 only sell their own credits and are left off every list; 29 mention the market without a purchase. 1 answers failed the quote or amount check and count as no evidence."
    ],
    [
-    "Median purchase, share of a year's room",
-    "57%",
-    "From the 57 buyers that gave an amount, median $50M. The largest single amount was $1,304M."
+    "Median amount bought",
+    "$62M",
+    "From the 63 buyers that gave a figure; 24 bought $100 million or more. Where the purchase sits inside the tax a company reports (25 cases), it was 55% of that tax at the median. The page's default lets one deal take 37.5%."
    ]
   ]
  }
