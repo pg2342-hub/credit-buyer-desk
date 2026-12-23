@@ -1,3 +1,4 @@
+import importlib.util
 import json
 import random
 import shutil
@@ -82,3 +83,12 @@ def test_js_matches_python(tmp_path):
     js = "const R=require(process.argv[1]),r=require(process.argv[2]);console.log(JSON.stringify([5,40,250,1500].map(s=>R.shortlist(r,s,{LIMIT_SHARE:0.75},50,0.5,5).map(x=>x.cik))))"
     out = subprocess.run(["node", "-e", js, str((__import__("pathlib").Path("docs/rank.js")).resolve()), str(tmp_path / "r.json")], capture_output=True, text=True, check=True)
     assert json.loads(out.stdout) == [[x["cik"] for x in rank.shortlist(rows, s, 50)] for s in (5, 40, 250, 1500)]
+
+
+def test_thousands_tagged_as_dollars_are_dropped():
+    spec = importlib.util.spec_from_file_location("fetch_sec", "scripts/fetch_sec.py")
+    f = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(f)
+    assert f.scale_error({"cik": 1, "total": 42.4e9, "total_2024": 41e9}, {1: 1.6e9})  # both years wrong: assets catch it
+    assert f.scale_error({"cik": 2, "total": 30e9, "total_2024": 28e6}, {})
+    assert not f.scale_error({"cik": 3, "total": 19e9, "total_2024": 26e9}, {3: 360e9})

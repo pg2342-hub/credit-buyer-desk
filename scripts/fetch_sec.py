@@ -28,9 +28,13 @@ QUERIES = [
     '"purchase of federal tax credits"', '"purchased clean energy tax credits"', '"purchased renewable energy tax credits"',
     '"purchased energy tax credits"', '"purchased investment tax credits"', '"purchase transferable"', '"purchases of transferable"',
     '"tax credit transfer agreement"', '"tax credit purchase agreement"', '"purchased production tax credits"',
+    '"transferrable tax credits"', '"transferrable tax credit"', '"purchased transferrable"', '"purchased solar tax credits"',
+    '"purchase tax credits"', '"purchasing tax credits"', '"investment tax credits purchased"', '"transferable solar tax credits"',
+    '"purchase of clean energy tax credits"', '"purchase of renewable energy tax credits"', '"purchase of investment tax credits"',
+    '"purchase clean energy tax credits"', '"purchase of energy tax credits"', '"purchase of transferred"', '"transferable renewable"',
     '"tax credits purchased"', '"purchase of transferable"', '"purchasing transferable"', '"acquired transferable"',
 ]
-KEY = re.compile(r"transferable|purchas\w+[^.]{0,60}tax credit|tax credits? (?:purchase|transfer|acquired)|acquir\w+[^.]{0,40}tax credit|transferred[^.]{0,30}tax credit", re.I)
+KEY = re.compile(r"transferr?able|purchas\w+[^.]{0,60}tax credit|tax credits? (?:purchase|transfer|acquired)|acquir\w+[^.]{0,40}tax credit|transferred[^.]{0,30}tax credit", re.I)
 
 
 def hits(q):
@@ -93,19 +97,47 @@ def year_long(x):
     return 340 <= days <= 385
 
 
+def scale_error(r, assets):
+    """Some filers tag thousands as dollars, which turns $42 million of tax into $42 billion.
+
+    Tax above half of everything the company owns, or 200 times the year before, is a tagging error. It is dropped, not guessed at.
+    """
+    if r["cik"] in assets and r["total"] > 0.5 * assets[r["cik"]] and r["total"] >= FLOOR:
+        return True
+    before = r.get("total_2024")
+    return bool(before and before > 0 and r["total"] >= FLOOR and r["total"] > 200 * before)
+
+
 def taxes(extra):
-    rows = {}
-    for tag in ("IncomeTaxesPaid", "IncomeTaxesPaidNet"):  # the second wins where a company reports both
-        for x in sec.frame(tag, "CY2025"):
-            rows[x["cik"]] = {"cik": x["cik"], "name": x["entityName"], "total": x["val"], "end": x["end"], "accn": x["accn"]}
-    for tag in ("IncomeTaxesPaid", "IncomeTaxesPaidNet"):
-        for x in sec.frame(tag, "CY2024"):
-            if x["cik"] in rows:
-                rows[x["cik"]]["total_2024"] = x["val"]
-    print(f"{len(rows)} companies report cash income taxes for 2025; {sum(r['total'] >= FLOOR for r in rows.values())} paid $10M or more")
+    rows, before = {}, {}
+    for year in ("CY2024", "CY2025", "CY2026"):  # a later fiscal year replaces an earlier one
+        for tag in ("IncomeTaxesPaid", "IncomeTaxesPaidNet"):  # net of refunds wins where a company reports both
+            for x in sec.frame(tag, year):
+                if year == "CY2024":
+                    before[x["cik"]] = x["val"]
+                    continue
+                old = rows.get(x["cik"])
+                if old and old["end"] != x["end"]:
+                    before[x["cik"]] = old["total"]
+                rows[x["cik"]] = {"cik": x["cik"], "name": x["entityName"], "total": x["val"], "end": x["end"], "accn": x["accn"]}
+    assets = {}
+    for q in ("CY2025Q2I", "CY2025Q3I", "CY2025Q4I", "CY2026Q1I", "CY2026Q2I", "CY2026Q3I"):
+        assets.update({x["cik"]: x["val"] for x in sec.frame("Assets", q)})
+    for c, r in rows.items():
+        r["total_2024"] = before.get(c)
+    wrong = sorted(r["name"] for r in rows.values() if scale_error(r, assets))
+    print(f"{len(wrong)} dropped as tagging errors: {wrong}")
+    n = len(rows)
+    rows = {c: r for c, r in rows.items() if not scale_error(r, assets)}
+    print(f"{n} companies report cash income taxes for their latest year; {sum(r['total'] >= FLOOR for r in rows.values())} paid $10M or more")
     keep = [r for r in rows.values() if r["total"] >= FLOOR or r["cik"] in extra]
+    path = Path("data/taxes.json")
+    have = {r["cik"]: r for r in json.loads(path.read_text())["rows"]} if path.exists() else {}
 
     def more(r):
+        old = have.get(r["cik"])
+        if old and old["accn"] == r["accn"] and old["end"] == r["end"]:  # read on an earlier run, nothing new filed
+            return {**old, **r, **{k: old[k] for k in ("name",)}}
         c = sec.get(f"https://data.sec.gov/api/xbrl/companyconcept/CIK{r['cik']:010d}/us-gaap/{FED}.json")
         if c:
             f = [x for x in c.json()["units"].get("USD", []) if x["end"] == r["end"] and year_long(x)]
@@ -120,15 +152,15 @@ def taxes(extra):
     with ThreadPoolExecutor(6) as ex:
         keep = list(ex.map(more, keep))
     print(f"{sum('federal' in r for r in keep)} of {len(keep)} kept companies break out federal taxes")
-    return len(rows), sorted(keep, key=lambda r: r["cik"])
+    return n, len(wrong), sorted(keep, key=lambda r: r["cik"])
 
 
 def main():
     Path("data").mkdir(exist_ok=True)
     docs = passages()
     Path("data/passages.json").write_text(json.dumps(docs, indent=1) + "\n")
-    n, rows = taxes({d["cik"] for d in docs})
-    Path("data/taxes.json").write_text(json.dumps({"companies_with_taxes": n, "read_on": UNTIL, "rows": rows}, indent=1) + "\n")
+    n, wrong, rows = taxes({d["cik"] for d in docs})
+    Path("data/taxes.json").write_text(json.dumps({"companies_with_taxes": n, "tagging_errors": wrong, "read_on": UNTIL, "rows": rows}, indent=1) + "\n")
 
 
 if __name__ == "__main__":
