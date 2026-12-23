@@ -1,5 +1,5 @@
 {
- "companies_with_taxes": 4194,
+ "companies_with_taxes": 4203,
  "tagging_errors": 6,
  "read_on": "2026-12-22",
  "rows": [
@@ -2255,6 +2255,19 @@
    "prior": 1648000000
   },
   {
+   "cik": 61339,
+   "name": "MADISON GAS & ELECTRIC CO",
+   "total": -3970000,
+   "end": "2025-12-31",
+   "accn": "0001193125-26-083622",
+   "prior": null,
+   "federal": -3970000,
+   "sic": "4931",
+   "industry": "Electric & Other Services Combined",
+   "form": "10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/61339/000119312526083622/0001193125-26-083622-index.htm"
+  },
+  {
    "cik": 62709,
    "name": "MARSH & MCLENNAN COMPANIES, INC.",
    "total": 1292000000,
@@ -3849,6 +3862,19 @@
    "prior": -211000000
   },
   {
+   "cik": 100885,
+   "name": "UNION PACIFIC CORP",
+   "total": -543000000,
+   "end": "2025-12-31",
+   "accn": "0000100885-26-000037",
+   "prior": 1340000000,
+   "federal": -543000000,
+   "sic": "4011",
+   "industry": "Railroads, Line-Haul Operating",
+   "form": "10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/0000100885-26-000037-index.htm"
+  },
+  {
    "cik": 101199,
    "name": "UNITED FIRE GROUP INC",
    "total": 23551000,
@@ -4831,6 +4857,19 @@
    "state": "CA",
    "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/0000318154-26-000010-index.htm",
    "prior": 2900000000
+  },
+  {
+   "cik": 318300,
+   "name": "PEOPLES BANCORP INC",
+   "total": 19839000,
+   "end": "2025-12-31",
+   "accn": "0000318300-26-000099",
+   "prior": 28489000,
+   "federal": 19839000,
+   "sic": "6022",
+   "industry": "State Commercial Banks",
+   "form": "10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318300/000031830026000099/0000318300-26-000099-index.htm"
   },
   {
    "cik": 319201,
@@ -9669,6 +9708,19 @@
    "prior": 382000000
   },
   {
+   "cik": 916365,
+   "name": "TRACTOR SUPPLY CO /DE/",
+   "total": 198908000,
+   "end": "2025-12-27",
+   "accn": "0000916365-26-000014",
+   "prior": 351464000,
+   "federal": 198908000,
+   "sic": "5200",
+   "industry": "Retail-Building Materials, Hardware, Garden Supply",
+   "form": "10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/916365/000091636526000014/0000916365-26-000014-index.htm"
+  },
+  {
    "cik": 916540,
    "name": "DARLING INGREDIENTS INC.",
    "total": 58425000,
@@ -11790,6 +11842,19 @@
    "prior": 169000000
   },
   {
+   "cik": 1046311,
+   "name": "CHOICE HOTELS INTERNATIONAL INC /DE",
+   "total": 65295000,
+   "end": "2025-12-31",
+   "accn": "0001046311-26-000008",
+   "prior": 108173000,
+   "federal": 65295000,
+   "sic": "7011",
+   "industry": "Hotels & Motels",
+   "form": "10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046311/000104631126000008/0001046311-26-000008-index.htm"
+  },
+  {
    "cik": 1046568,
    "name": "PERDOCEO EDUCATION Corp",
    "total": 49347000,
@@ -13109,6 +13174,19 @@
    "prior": 177082000
   },
   {
+   "cik": 1098151,
+   "name": "FIDELITY D & D BANCORP INC",
+   "total": 4515000,
+   "end": "2025-12-31",
+   "accn": "0001437749-26-008215",
+   "prior": null,
+   "federal": 4515000,
+   "sic": "6021",
+   "industry": "National Commercial Banks",
+   "form": "10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1098151/000143774926008215/0001437749-26-008215-index.htm"
+  },
+  {
    "cik": 1099219,
    "name": "METLIFE INC",
    "total": 1564000000,
@@ -14025,6 +14103,19 @@
    "state": "",
    "url": "https://www.sec.gov/Archives/edgar/data/1159152/000115915226000045/0001159152-26-000045-index.htm",
    "prior": 128100000
+  },
+  {
+   "cik": 1161728,
+   "name": "MGE ENERGY INC",
+   "total": -3970000,
+   "end": "2025-12-31",
+   "accn": "0001193125-26-067036",
+   "prior": -13102000,
+   "federal": -3970000,
+   "sic": "4900",
+   "industry": "Electric, Gas & Sanitary Services",
+   "form": "10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1161728/000119312526067036/0001193125-26-067036-index.htm"
   },
   {
    "cik": 1163165,
@@ -17572,6 +17663,19 @@
    "prior": -1500000
   },
   {
+   "cik": 1473844,
+   "name": "Stellar Bancorp, Inc.",
+   "total": 18500000,
+   "end": "2025-12-31",
+   "accn": "0001473844-26-000006",
+   "prior": 27400000,
+   "federal": 18500000,
+   "sic": "6021",
+   "industry": "National Commercial Banks",
+   "form": "10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1473844/000147384426000006/0001473844-26-000006-index.htm"
+  },
+  {
    "cik": 1474432,
    "name": "Everpure, Inc.",
    "total": 32519000,
@@ -19845,6 +19949,19 @@
    "state": "NC",
    "url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/0001628280-26-032873-index.htm",
    "prior": 89212000
+  },
+  {
+   "cik": 1605301,
+   "name": "CB Financial Services, Inc.",
+   "total": 300000,
+   "end": "2025-12-31",
+   "accn": "0001605301-26-000009",
+   "prior": 6340000,
+   "federal": 300000,
+   "sic": "6022",
+   "industry": "State Commercial Banks",
+   "form": "10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1605301/000160530126000009/0001605301-26-000009-index.htm"
   },
   {
    "cik": 1606498,
