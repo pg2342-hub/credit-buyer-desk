@@ -114,13 +114,13 @@
    "total": 140300000,
    "end": "2026-10-02",
    "accn": "0000004127-26-000055",
-   "total_2024": 147100000,
+   "prior": 147100000,
    "sic": "3674",
    "industry": "Semiconductors & Related Devices",
+   "form": "10-K",
    "ticker": "SWKS",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/0000004127-26-000055-index.htm",
-   "prior": 147100000
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/0000004127-26-000055-index.htm"
   },
   {
    "cik": 4281,
@@ -188,13 +188,13 @@
    "total": 1165000000,
    "end": "2025-12-31",
    "accn": "0001628280-26-011402",
-   "total_2024": 1367000000,
+   "prior": 1367000000,
    "sic": "6321",
    "industry": "Accident & Health Insurance",
+   "form": "10-K",
    "ticker": "AFL",
    "state": "GA",
-   "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026011402/0001628280-26-011402-index.htm",
-   "prior": 1367000000
+   "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026011402/0001628280-26-011402-index.htm"
   },
   {
    "cik": 5272,
@@ -472,13 +472,13 @@
    "total": 407000000,
    "end": "2025-12-31",
    "accn": "0000011544-26-000005",
-   "total_2024": 410000000,
+   "prior": 410000000,
    "sic": "6331",
    "industry": "Fire, Marine & Casualty Insurance",
+   "form": "10-K",
    "ticker": "WRB",
    "state": "CT",
-   "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000005/0000011544-26-000005-index.htm",
-   "prior": 410000000
+   "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000005/0000011544-26-000005-index.htm"
   },
   {
    "cik": 12208,
@@ -621,13 +621,13 @@
    "total": 119900000,
    "end": "2026-05-30",
    "accn": "0001562762-26-000080",
-   "total_2024": 426200000,
+   "prior": 426200000,
    "sic": "0200",
    "industry": "Agricultural Prod-Livestock & Animal Specialties",
+   "form": "10-K",
    "ticker": "CALM",
    "state": "MS",
-   "url": "https://www.sec.gov/Archives/edgar/data/16160/000156276226000080/0001562762-26-000080-index.htm",
-   "prior": 426200000
+   "url": "https://www.sec.gov/Archives/edgar/data/16160/000156276226000080/0001562762-26-000080-index.htm"
   },
   {
    "cik": 16732,
@@ -635,13 +635,13 @@
    "total": 93000000,
    "end": "2026-08-02",
    "accn": "0000016732-26-000026",
-   "total_2024": 268000000,
+   "prior": 268000000,
    "sic": "2000",
    "industry": "Food and Kindred Products",
+   "form": "10-K",
    "ticker": "CPB",
    "state": "NJ",
-   "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000026/0000016732-26-000026-index.htm",
-   "prior": 268000000
+   "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000026/0000016732-26-000026-index.htm"
   },
   {
    "cik": 16918,
@@ -709,13 +709,13 @@
    "total": 18000000,
    "end": "2025-12-31",
    "accn": "0000018926-26-000014",
-   "total_2024": -242000000,
+   "prior": -242000000,
    "sic": "4813",
    "industry": "Telephone Communications (No Radiotelephone)",
+   "form": "10-K",
    "ticker": "LUMN",
    "state": "LA",
-   "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000014/0000018926-26-000014-index.htm",
-   "prior": -242000000
+   "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000014/0000018926-26-000014-index.htm"
   },
   {
    "cik": 19584,
@@ -723,13 +723,13 @@
    "total": 102704000,
    "end": "2025-12-31",
    "accn": "0001562762-26-000020",
-   "total_2024": 98728000,
+   "prior": 98728000,
    "sic": "8082",
    "industry": "Services-Home Health Care Services",
+   "form": "10-K",
    "ticker": "CHE",
    "state": "OH",
-   "url": "https://www.sec.gov/Archives/edgar/data/19584/000156276226000020/0001562762-26-000020-index.htm",
-   "prior": 98728000
+   "url": "https://www.sec.gov/Archives/edgar/data/19584/000156276226000020/0001562762-26-000020-index.htm"
   },
   {
    "cik": 19617,
@@ -797,13 +797,13 @@
    "total": 264000000,
    "end": "2025-06-30",
    "accn": "0000021076-25-000039",
-   "total_2024": 347000000,
+   "prior": 347000000,
    "sic": "2842",
    "industry": "Specialty Cleaning, Polishing and Sanitation Preparations",
+   "form": "10-K",
    "ticker": "CLX",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107625000039/0000021076-25-000039-index.htm",
-   "prior": 347000000
+   "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107625000039/0000021076-25-000039-index.htm"
   },
   {
    "cik": 21175,
@@ -961,13 +961,13 @@
    "total": 16754000,
    "end": "2025-12-31",
    "accn": "0001193125-26-067039",
-   "total_2024": 16599000,
+   "prior": 16599000,
    "sic": "3672",
    "industry": "Printed Circuit Boards",
+   "form": "10-K",
    "ticker": "CTS",
    "state": "IL",
-   "url": "https://www.sec.gov/Archives/edgar/data/26058/000119312526067039/0001193125-26-067039-index.htm",
-   "prior": 16599000
+   "url": "https://www.sec.gov/Archives/edgar/data/26058/000119312526067039/0001193125-26-067039-index.htm"
   },
   {
    "cik": 26172,
@@ -1440,13 +1440,13 @@
    "total": 92000000,
    "end": "2025-12-31",
    "accn": "0000038009-26-000010",
-   "total_2024": 166000000,
+   "prior": 166000000,
    "sic": "6159",
    "industry": "Miscellaneous Business Credit Institution",
+   "form": "10-K",
    "ticker": "",
    "state": "MI",
-   "url": "https://www.sec.gov/Archives/edgar/data/38009/000003800926000010/0000038009-26-000010-index.htm",
-   "prior": 166000000
+   "url": "https://www.sec.gov/Archives/edgar/data/38009/000003800926000010/0000038009-26-000010-index.htm"
   },
   {
    "cik": 38725,
@@ -1484,13 +1484,13 @@
    "total": 11650000,
    "end": "2025-12-31",
    "accn": "0000039311-26-000009",
-   "total_2024": 13900000,
+   "prior": 13900000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "IBCP",
    "state": "MI",
-   "url": "https://www.sec.gov/Archives/edgar/data/39311/000003931126000009/0000039311-26-000009-index.htm",
-   "prior": 13900000
+   "url": "https://www.sec.gov/Archives/edgar/data/39311/000003931126000009/0000039311-26-000009-index.htm"
   },
   {
    "cik": 39368,
@@ -1498,13 +1498,13 @@
    "total": 125272000,
    "end": "2025-11-29",
    "accn": "0001437749-26-001767",
-   "total_2024": 123091000,
+   "prior": 123091000,
    "sic": "2891",
    "industry": "Adhesives & Sealants",
+   "form": "10-K",
    "ticker": "FUL",
    "state": "MN",
-   "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926001767/0001437749-26-001767-index.htm",
-   "prior": 123091000
+   "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926001767/0001437749-26-001767-index.htm"
   },
   {
    "cik": 39899,
@@ -1917,13 +1917,13 @@
    "total": 27834726,
    "end": "2026-09-26",
    "accn": "0000050493-26-000023",
-   "total_2024": 11090974,
+   "prior": 11090974,
    "sic": "5411",
    "industry": "Retail-Grocery Stores",
+   "form": "10-K",
    "ticker": "IMKTA",
    "state": "NC",
-   "url": "https://www.sec.gov/Archives/edgar/data/50493/000005049326000023/0000050493-26-000023-index.htm",
-   "prior": 11090974
+   "url": "https://www.sec.gov/Archives/edgar/data/50493/000005049326000023/0000050493-26-000023-index.htm"
   },
   {
    "cik": 50725,
@@ -2201,13 +2201,13 @@
    "total": 84000000,
    "end": "2025-12-31",
    "accn": "0000059558-26-000016",
-   "total_2024": 0,
+   "prior": 0,
    "sic": "6311",
    "industry": "Life Insurance",
+   "form": "10-K",
    "ticker": "LNC",
    "state": "PA",
-   "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000016/0000059558-26-000016-index.htm",
-   "prior": 0
+   "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000016/0000059558-26-000016-index.htm"
   },
   {
    "cik": 60086,
@@ -2320,13 +2320,13 @@
    "total": 239600000,
    "end": "2025-11-30",
    "accn": "0000063754-26-000037",
-   "total_2024": 221000000,
+   "prior": 221000000,
    "sic": "2090",
    "industry": "Miscellaneous Food Preparations & Kindred Products",
+   "form": "10-K",
    "ticker": "MKC",
    "state": "MD",
-   "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/0000063754-26-000037-index.htm",
-   "prior": 221000000
+   "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/0000063754-26-000037-index.htm"
   },
   {
    "cik": 63908,
@@ -2379,13 +2379,13 @@
    "total": 97320000,
    "end": "2025-12-31",
    "accn": "0000064996-26-000005",
-   "total_2024": 94935000,
+   "prior": 94935000,
    "sic": "6331",
    "industry": "Fire, Marine & Casualty Insurance",
+   "form": "10-K",
    "ticker": "MCY",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499626000005/0000064996-26-000005-index.htm",
-   "prior": 94935000
+   "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499626000005/0000064996-26-000005-index.htm"
   },
   {
    "cik": 65270,
@@ -2738,13 +2738,13 @@
    "total": 167100000,
    "end": "2025-12-31",
    "accn": "0000074303-26-000027",
-   "total_2024": 105700000,
+   "prior": 105700000,
    "sic": "2800",
    "industry": "Chemicals & Allied Products",
+   "form": "10-K",
    "ticker": "OLN",
    "state": "MO",
-   "url": "https://www.sec.gov/Archives/edgar/data/74303/000007430326000027/0000074303-26-000027-index.htm",
-   "prior": 105700000
+   "url": "https://www.sec.gov/Archives/edgar/data/74303/000007430326000027/0000074303-26-000027-index.htm"
   },
   {
    "cik": 75252,
@@ -2782,13 +2782,13 @@
    "total": 646300000,
    "end": "2025-12-31",
    "accn": "0001193125-26-057025",
-   "total_2024": 1318700000,
+   "prior": 1318700000,
    "sic": "3711",
    "industry": "Motor Vehicles & Passenger Car Bodies",
+   "form": "10-K",
    "ticker": "PCAR",
    "state": "WA",
-   "url": "https://www.sec.gov/Archives/edgar/data/75362/000119312526057025/0001193125-26-057025-index.htm",
-   "prior": 1318700000
+   "url": "https://www.sec.gov/Archives/edgar/data/75362/000119312526057025/0001193125-26-057025-index.htm"
   },
   {
    "cik": 75677,
@@ -2856,13 +2856,13 @@
    "total": 86900000,
    "end": "2025-12-31",
    "accn": "0000077360-26-000007",
-   "total_2024": 121000000,
+   "prior": 121000000,
    "sic": "3550",
    "industry": "Special Industry Machinery (No Metalworking Machinery)",
+   "form": "10-K",
    "ticker": "PNR",
    "state": "X0",
-   "url": "https://www.sec.gov/Archives/edgar/data/77360/000007736026000007/0000077360-26-000007-index.htm",
-   "prior": 121000000
+   "url": "https://www.sec.gov/Archives/edgar/data/77360/000007736026000007/0000077360-26-000007-index.htm"
   },
   {
    "cik": 77476,
@@ -2870,13 +2870,13 @@
    "total": 3083000000,
    "end": "2025-12-27",
    "accn": "0000077476-26-000007",
-   "total_2024": 3064000000,
+   "prior": 3064000000,
    "sic": "2080",
    "industry": "Beverages",
+   "form": "10-K",
    "ticker": "PEP",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/0000077476-26-000007-index.htm",
-   "prior": 3064000000
+   "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/0000077476-26-000007-index.htm"
   },
   {
    "cik": 78003,
@@ -2959,13 +2959,13 @@
    "total": 371000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-046984",
-   "total_2024": 302000000,
+   "prior": 302000000,
    "sic": "6411",
    "industry": "Insurance Agents, Brokers & Service",
+   "form": "10-K",
    "ticker": "BRO",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/79282/000119312526046984/0001193125-26-046984-index.htm",
-   "prior": 302000000
+   "url": "https://www.sec.gov/Archives/edgar/data/79282/000119312526046984/0001193125-26-046984-index.htm"
   },
   {
    "cik": 79879,
@@ -3258,13 +3258,13 @@
    "total": 1198000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-021017",
-   "total_2024": 1140000000,
+   "prior": 1140000000,
    "sic": "1389",
    "industry": "Oil & Gas Field Services, NEC",
+   "form": "10-K",
    "ticker": "SLB",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526021017/0001193125-26-021017-index.htm",
-   "prior": 1140000000
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526021017/0001193125-26-021017-index.htm"
   },
   {
    "cik": 88121,
@@ -3602,13 +3602,13 @@
    "total": 159800000,
    "end": "2025-11-30",
    "accn": "0000094845-26-000008",
-   "total_2024": 102300000,
+   "prior": 102300000,
    "sic": "2300",
    "industry": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
+   "form": "10-K",
    "ticker": "LEVI",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/94845/000009484526000008/0000094845-26-000008-index.htm",
-   "prior": 102300000
+   "url": "https://www.sec.gov/Archives/edgar/data/94845/000009484526000008/0000094845-26-000008-index.htm"
   },
   {
    "cik": 96021,
@@ -3631,13 +3631,13 @@
    "total": 291970000,
    "end": "2025-11-30",
    "accn": "0000096223-26-000009",
-   "total_2024": 257503000,
+   "prior": 257503000,
    "sic": "6211",
    "industry": "Security Brokers, Dealers & Flotation Companies",
+   "form": "10-K",
    "ticker": "JEF",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/96223/000009622326000009/0000096223-26-000009-index.htm",
-   "prior": 257503000
+   "url": "https://www.sec.gov/Archives/edgar/data/96223/000009622326000009/0000096223-26-000009-index.htm"
   },
   {
    "cik": 96943,
@@ -3705,13 +3705,13 @@
    "total": 296000000,
    "end": "2025-12-31",
    "accn": "0000097476-26-000059",
-   "total_2024": 451000000,
+   "prior": 451000000,
    "sic": "3674",
    "industry": "Semiconductors & Related Devices",
+   "form": "10-K",
    "ticker": "TXN",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/0000097476-26-000059-index.htm",
-   "prior": 451000000
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/0000097476-26-000059-index.htm"
   },
   {
    "cik": 97745,
@@ -3899,13 +3899,13 @@
    "total": 43117000,
    "end": "2026-03-31",
    "accn": "0001628280-26-039511",
-   "total_2024": 38358000,
+   "prior": 38358000,
    "sic": "5150",
    "industry": "Wholesale-Farm Product Raw Materials",
+   "form": "10-K",
    "ticker": "UVV",
    "state": "VA",
-   "url": "https://www.sec.gov/Archives/edgar/data/102037/000162828026039511/0001628280-26-039511-index.htm",
-   "prior": 38358000
+   "url": "https://www.sec.gov/Archives/edgar/data/102037/000162828026039511/0001628280-26-039511-index.htm"
   },
   {
    "cik": 102212,
@@ -3988,13 +3988,13 @@
    "total": 100772000,
    "end": "2025-12-31",
    "accn": "0000103730-26-000019",
-   "total_2024": 136784000,
+   "prior": 136784000,
    "sic": "3670",
    "industry": "Electronic Components & Accessories",
+   "form": "10-K",
    "ticker": "VSH",
    "state": "PA",
-   "url": "https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/0000103730-26-000019-index.htm",
-   "prior": 136784000
+   "url": "https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/0000103730-26-000019-index.htm"
   },
   {
    "cik": 104169,
@@ -4107,13 +4107,13 @@
    "total": 125200000,
    "end": "2025-12-31",
    "accn": "0000105770-26-000010",
-   "total_2024": 71400000,
+   "prior": 71400000,
    "sic": "3841",
    "industry": "Surgical & Medical Instruments & Apparatus",
+   "form": "10-K",
    "ticker": "WST",
    "state": "PA",
-   "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000010/0000105770-26-000010-index.htm",
-   "prior": 71400000
+   "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000010/0000105770-26-000010-index.htm"
   },
   {
    "cik": 106040,
@@ -4406,13 +4406,13 @@
    "total": 134100000,
    "end": "2025-12-31",
    "accn": "0000205402-26-000015",
-   "total_2024": 131400000,
+   "prior": 131400000,
    "sic": "5063",
    "industry": "Wholesale-Electrical Apparatus & Equipment, Wiring Supplies ",
+   "form": "10-K",
    "ticker": "",
    "state": "MO",
-   "url": "https://www.sec.gov/Archives/edgar/data/205402/000020540226000015/0000205402-26-000015-index.htm",
-   "prior": 131400000
+   "url": "https://www.sec.gov/Archives/edgar/data/205402/000020540226000015/0000205402-26-000015-index.htm"
   },
   {
    "cik": 215466,
@@ -4570,13 +4570,13 @@
    "total": 48806000,
    "end": "2025-12-31",
    "accn": "0001140361-26-005311",
-   "total_2024": 56744000,
+   "prior": 56744000,
    "sic": "2860",
    "industry": "Industrial Organic Chemicals",
+   "form": "10-K",
    "ticker": "SXT",
    "state": "WI",
-   "url": "https://www.sec.gov/Archives/edgar/data/310142/000114036126005311/0001140361-26-005311-index.htm",
-   "prior": 56744000
+   "url": "https://www.sec.gov/Archives/edgar/data/310142/000114036126005311/0001140361-26-005311-index.htm"
   },
   {
    "cik": 310158,
@@ -4614,13 +4614,13 @@
    "total": 2425000000,
    "end": "2025-12-31",
    "accn": "0000310522-26-000015",
-   "total_2024": 2871000000,
+   "prior": 2871000000,
    "sic": "6111",
    "industry": "Federal & Federally-Sponsored Credit Agencies",
+   "form": "10-K",
    "ticker": "FNMA",
    "state": "DC",
-   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052226000015/0000310522-26-000015-index.htm",
-   "prior": 2871000000
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052226000015/0000310522-26-000015-index.htm"
   },
   {
    "cik": 310764,
@@ -4973,13 +4973,13 @@
    "total": 341000000,
    "end": "2025-12-31",
    "accn": "0001628280-26-008662",
-   "total_2024": 331000000,
+   "prior": 331000000,
    "sic": "6411",
    "industry": "Insurance Agents, Brokers & Service",
+   "form": "10-K",
    "ticker": "AJG",
    "state": "IL",
-   "url": "https://www.sec.gov/Archives/edgar/data/354190/000162828026008662/0001628280-26-008662-index.htm",
-   "prior": 331000000
+   "url": "https://www.sec.gov/Archives/edgar/data/354190/000162828026008662/0001628280-26-008662-index.htm"
   },
   {
    "cik": 354647,
@@ -5077,13 +5077,13 @@
    "total": 10866000,
    "end": "2026-10-31",
    "accn": "0001753926-26-002480",
-   "total_2024": 16033000,
+   "prior": 16033000,
    "sic": "1531",
    "industry": "Operative Builders",
+   "form": "10-K",
    "ticker": "HOV",
    "state": "NJ",
-   "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392626002480/0001753926-26-002480-index.htm",
-   "prior": 16033000
+   "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392626002480/0001753926-26-002480-index.htm"
   },
   {
    "cik": 357301,
@@ -5121,13 +5121,13 @@
    "total": 17964000,
    "end": "2025-12-31",
    "accn": "0001193125-26-080847",
-   "total_2024": -1524000,
+   "prior": -1524000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "FMBH",
    "state": "IL",
-   "url": "https://www.sec.gov/Archives/edgar/data/700565/000119312526080847/0001193125-26-080847-index.htm",
-   "prior": -1524000
+   "url": "https://www.sec.gov/Archives/edgar/data/700565/000119312526080847/0001193125-26-080847-index.htm"
   },
   {
    "cik": 700923,
@@ -5225,13 +5225,13 @@
    "total": 36039000,
    "end": "2026-01-03",
    "accn": "0001193125-26-066937",
-   "total_2024": 35505000,
+   "prior": 35505000,
    "sic": "3829",
    "industry": "Measuring & Controlling Devices, NEC",
+   "form": "10-K",
    "ticker": "ONTO",
    "state": "MA",
-   "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/0001193125-26-066937-index.htm",
-   "prior": 35505000
+   "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/0001193125-26-066937-index.htm"
   },
   {
    "cik": 705432,
@@ -5374,13 +5374,13 @@
    "total": 34662000,
    "end": "2025-12-31",
    "accn": "0000712537-26-000013",
-   "total_2024": 32201000,
+   "prior": 32201000,
    "sic": "6021",
    "industry": "National Commercial Banks",
+   "form": "10-K",
    "ticker": "FCF",
    "state": "PA",
-   "url": "https://www.sec.gov/Archives/edgar/data/712537/000071253726000013/0000712537-26-000013-index.htm",
-   "prior": 32201000
+   "url": "https://www.sec.gov/Archives/edgar/data/712537/000071253726000013/0000712537-26-000013-index.htm"
   },
   {
    "cik": 712771,
@@ -5388,13 +5388,13 @@
    "total": 43739000,
    "end": "2025-12-31",
    "accn": "0001437749-26-005320",
-   "total_2024": 24001000,
+   "prior": 24001000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "CNOB",
    "state": "NJ",
-   "url": "https://www.sec.gov/Archives/edgar/data/712771/000143774926005320/0001437749-26-005320-index.htm",
-   "prior": 24001000
+   "url": "https://www.sec.gov/Archives/edgar/data/712771/000143774926005320/0001437749-26-005320-index.htm"
   },
   {
    "cik": 713676,
@@ -5447,13 +5447,13 @@
    "total": 13130000,
    "end": "2025-12-31",
    "accn": "0000714562-26-000014",
-   "total_2024": 10480000,
+   "prior": 10480000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "THFF",
    "state": "IN",
-   "url": "https://www.sec.gov/Archives/edgar/data/714562/000071456226000014/0000714562-26-000014-index.htm",
-   "prior": 10480000
+   "url": "https://www.sec.gov/Archives/edgar/data/714562/000071456226000014/0000714562-26-000014-index.htm"
   },
   {
    "cik": 715072,
@@ -5686,13 +5686,13 @@
    "total": 12650000,
    "end": "2025-12-31",
    "accn": "0000726601-26-000007",
-   "total_2024": 3864000,
+   "prior": 3864000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "CCBG",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/726601/000072660126000007/0000726601-26-000007-index.htm",
-   "prior": 3864000
+   "url": "https://www.sec.gov/Archives/edgar/data/726601/000072660126000007/0000726601-26-000007-index.htm"
   },
   {
    "cik": 726728,
@@ -5730,13 +5730,13 @@
    "total": 22000000,
    "end": "2025-12-31",
    "accn": "0000726865-26-001103",
-   "total_2024": -352000000,
+   "prior": -352000000,
    "sic": "6311",
    "industry": "Life Insurance",
+   "form": "10-K/A",
    "ticker": "",
    "state": "IN",
-   "url": "https://www.sec.gov/Archives/edgar/data/726865/000072686526001103/0000726865-26-001103-index.htm",
-   "prior": -352000000
+   "url": "https://www.sec.gov/Archives/edgar/data/726865/000072686526001103/0000726865-26-001103-index.htm"
   },
   {
    "cik": 726958,
@@ -5759,13 +5759,13 @@
    "total": 36500000,
    "end": "2025-12-31",
    "accn": "0000728391-26-000007",
-   "total_2024": 0,
+   "prior": 0,
    "sic": "4911",
    "industry": "Electric Services",
+   "form": "10-K",
    "ticker": "",
    "state": "IN",
-   "url": "https://www.sec.gov/Archives/edgar/data/728391/000072839126000007/0000728391-26-000007-index.htm",
-   "prior": 0
+   "url": "https://www.sec.gov/Archives/edgar/data/728391/000072839126000007/0000728391-26-000007-index.htm"
   },
   {
    "cik": 728535,
@@ -5803,13 +5803,13 @@
    "total": 114463000,
    "end": "2025-12-31",
    "accn": "0001193125-26-081470",
-   "total_2024": 86221000,
+   "prior": 86221000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "UBSI",
    "state": "WV",
-   "url": "https://www.sec.gov/Archives/edgar/data/729986/000119312526081470/0001193125-26-081470-index.htm",
-   "prior": 86221000
+   "url": "https://www.sec.gov/Archives/edgar/data/729986/000119312526081470/0001193125-26-081470-index.htm"
   },
   {
    "cik": 730263,
@@ -5967,13 +5967,13 @@
    "total": -22285000,
    "end": "2025-12-31",
    "accn": "0001437749-26-008289",
-   "total_2024": 1814000,
+   "prior": 1814000,
    "sic": "2860",
    "industry": "Industrial Organic Chemicals",
+   "form": "10-K",
    "ticker": "AMTX",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926008289/0001437749-26-008289-index.htm",
-   "prior": 1814000
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926008289/0001437749-26-008289-index.htm"
   },
   {
    "cik": 744187,
@@ -5996,13 +5996,13 @@
    "total": 45670000,
    "end": "2025-12-31",
    "accn": "0001104659-26-019676",
-   "total_2024": 34144000,
+   "prior": 34144000,
    "sic": "6552",
    "industry": "Land Subdividers & Developers (No Cemeteries)",
+   "form": "10-K",
    "ticker": "JOE",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/745308/000110465926019676/0001104659-26-019676-index.htm",
-   "prior": 34144000
+   "url": "https://www.sec.gov/Archives/edgar/data/745308/000110465926019676/0001104659-26-019676-index.htm"
   },
   {
    "cik": 745732,
@@ -6100,13 +6100,13 @@
    "total": 118000000,
    "end": "2025-12-31",
    "accn": "0000750004-26-000012",
-   "total_2024": 164000000,
+   "prior": 164000000,
    "sic": "7373",
    "industry": "Services-Computer Integrated Systems Design",
+   "form": "10-K",
    "ticker": "LAWIL",
    "state": "NV",
-   "url": "https://www.sec.gov/Archives/edgar/data/750004/000075000426000012/0000750004-26-000012-index.htm",
-   "prior": 164000000
+   "url": "https://www.sec.gov/Archives/edgar/data/750004/000075000426000012/0000750004-26-000012-index.htm"
   },
   {
    "cik": 750577,
@@ -6189,13 +6189,13 @@
    "total": 204174000,
    "end": "2025-12-31",
    "accn": "0001193125-26-085756",
-   "total_2024": 186659000,
+   "prior": 186659000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "BPOP",
    "state": "PR",
-   "url": "https://www.sec.gov/Archives/edgar/data/763901/000119312526085756/0001193125-26-085756-index.htm",
-   "prior": 186659000
+   "url": "https://www.sec.gov/Archives/edgar/data/763901/000119312526085756/0001193125-26-085756-index.htm"
   },
   {
    "cik": 764038,
@@ -6203,13 +6203,13 @@
    "total": 170137000,
    "end": "2025-12-31",
    "accn": "0001104659-26-017884",
-   "total_2024": 111484000,
+   "prior": 111484000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "SSB",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/764038/000110465926017884/0001104659-26-017884-index.htm",
-   "prior": 111484000
+   "url": "https://www.sec.gov/Archives/edgar/data/764038/000110465926017884/0001104659-26-017884-index.htm"
   },
   {
    "cik": 764180,
@@ -6292,13 +6292,13 @@
    "total": 22762000,
    "end": "2025-12-31",
    "accn": "0000766704-26-000010",
-   "total_2024": 8415000,
+   "prior": 8415000,
    "sic": "6798",
    "industry": "Real Estate Investment Trusts",
+   "form": "10-K",
    "ticker": "WELL",
    "state": "OH",
-   "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000010/0000766704-26-000010-index.htm",
-   "prior": 8415000
+   "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000010/0000766704-26-000010-index.htm"
   },
   {
    "cik": 769397,
@@ -6381,13 +6381,13 @@
    "total": 1798000000,
    "end": "2025-12-31",
    "accn": "0000773840-26-000013",
-   "total_2024": 1689000000,
+   "prior": 1689000000,
    "sic": "3724",
    "industry": "Aircraft Engines & Engine Parts",
+   "form": "10-K",
    "ticker": "HON",
    "state": "NC",
-   "url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/0000773840-26-000013-index.htm",
-   "prior": 1689000000
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/0000773840-26-000013-index.htm"
   },
   {
    "cik": 775158,
@@ -6470,13 +6470,13 @@
    "total": 15000,
    "end": "2025-12-31",
    "accn": "0001213900-26-027687",
-   "total_2024": 627000,
+   "prior": 627000,
    "sic": "2860",
    "industry": "Industrial Organic Chemicals",
+   "form": "10-K",
    "ticker": "ALTO",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/778164/000121390026027687/0001213900-26-027687-index.htm",
-   "prior": 627000
+   "url": "https://www.sec.gov/Archives/edgar/data/778164/000121390026027687/0001213900-26-027687-index.htm"
   },
   {
    "cik": 779152,
@@ -6529,13 +6529,13 @@
    "total": -162000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-052750",
-   "total_2024": -90000000,
+   "prior": -90000000,
    "sic": "4911",
    "industry": "Electric Services",
+   "form": "10-K",
    "ticker": "POR",
    "state": "OR",
-   "url": "https://www.sec.gov/Archives/edgar/data/784977/000119312526052750/0001193125-26-052750-index.htm",
-   "prior": -90000000
+   "url": "https://www.sec.gov/Archives/edgar/data/784977/000119312526052750/0001193125-26-052750-index.htm"
   },
   {
    "cik": 785161,
@@ -6738,13 +6738,13 @@
    "total": 48000000,
    "end": "2025-12-31",
    "accn": "0000794323-26-000005",
-   "total_2024": 0,
+   "prior": 0,
    "sic": "4813",
    "industry": "Telephone Communications (No Radiotelephone)",
+   "form": "10-K",
    "ticker": "",
    "state": "CO",
-   "url": "https://www.sec.gov/Archives/edgar/data/794323/000079432326000005/0000794323-26-000005-index.htm",
-   "prior": 0
+   "url": "https://www.sec.gov/Archives/edgar/data/794323/000079432326000005/0000794323-26-000005-index.htm"
   },
   {
    "cik": 794367,
@@ -6767,13 +6767,13 @@
    "total": 115788000,
    "end": "2025-11-30",
    "accn": "0000795266-26-000017",
-   "total_2024": 196730000,
+   "prior": 196730000,
    "sic": "1531",
    "industry": "Operative Builders",
+   "form": "10-K",
    "ticker": "KBH",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000017/0000795266-26-000017-index.htm",
-   "prior": 196730000
+   "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000017/0000795266-26-000017-index.htm"
   },
   {
    "cik": 795403,
@@ -6796,13 +6796,13 @@
    "total": 2219000000,
    "end": "2025-11-28",
    "accn": "0000796343-26-000003",
-   "total_2024": 1727000000,
+   "prior": 1727000000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "10-K",
    "ticker": "ADBE",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/0000796343-26-000003-index.htm",
-   "prior": 1727000000
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/0000796343-26-000003-index.htm"
   },
   {
    "cik": 797468,
@@ -6945,13 +6945,13 @@
    "total": 7293000,
    "end": "2025-12-31",
    "accn": "0001193125-26-105046",
-   "total_2024": 6350000,
+   "prior": 6350000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "COFS",
    "state": "MI",
-   "url": "https://www.sec.gov/Archives/edgar/data/803164/000119312526105046/0001193125-26-105046-index.htm",
-   "prior": 6350000
+   "url": "https://www.sec.gov/Archives/edgar/data/803164/000119312526105046/0001193125-26-105046-index.htm"
   },
   {
    "cik": 804269,
@@ -6989,13 +6989,13 @@
    "total": 36043000,
    "end": "2025-12-31",
    "accn": "0000805676-26-000017",
-   "total_2024": 23260000,
+   "prior": 23260000,
    "sic": "6021",
    "industry": "National Commercial Banks",
+   "form": "10-K",
    "ticker": "PRK",
    "state": "OH",
-   "url": "https://www.sec.gov/Archives/edgar/data/805676/000080567626000017/0000805676-26-000017-index.htm",
-   "prior": 23260000
+   "url": "https://www.sec.gov/Archives/edgar/data/805676/000080567626000017/0000805676-26-000017-index.htm"
   },
   {
    "cik": 807863,
@@ -7078,13 +7078,13 @@
    "total": 117000000,
    "end": "2025-12-31",
    "accn": "0001104659-26-014319",
-   "total_2024": 161000000,
+   "prior": 161000000,
    "sic": "3221",
    "industry": "Glass Containers",
+   "form": "10-K",
    "ticker": "OI",
    "state": "OH",
-   "url": "https://www.sec.gov/Archives/edgar/data/812074/000110465926014319/0001104659-26-014319-index.htm",
-   "prior": 161000000
+   "url": "https://www.sec.gov/Archives/edgar/data/812074/000110465926014319/0001104659-26-014319-index.htm"
   },
   {
    "cik": 813672,
@@ -7152,13 +7152,13 @@
    "total": 41000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-105798",
-   "total_2024": 12000000,
+   "prior": 12000000,
    "sic": "6211",
    "industry": "Security Brokers, Dealers & Flotation Companies",
+   "form": "10-K",
    "ticker": "",
    "state": "MO",
-   "url": "https://www.sec.gov/Archives/edgar/data/815917/000119312526105798/0001193125-26-105798-index.htm",
-   "prior": 12000000
+   "url": "https://www.sec.gov/Archives/edgar/data/815917/000119312526105798/0001193125-26-105798-index.htm"
   },
   {
    "cik": 816761,
@@ -7511,13 +7511,13 @@
    "total": 77800000,
    "end": "2026-01-31",
    "accn": "0000832988-26-000055",
-   "total_2024": 115500000,
+   "prior": 115500000,
    "sic": "5944",
    "industry": "Retail-Jewelry Stores",
+   "form": "10-K",
    "ticker": "SIG",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000055/0000832988-26-000055-index.htm",
-   "prior": 115500000
+   "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000055/0000832988-26-000055-index.htm"
   },
   {
    "cik": 833079,
@@ -7570,13 +7570,13 @@
    "total": 21195000,
    "end": "2025-12-31",
    "accn": "0001437749-26-005830",
-   "total_2024": 19428000,
+   "prior": 19428000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "SYBT",
    "state": "KY",
-   "url": "https://www.sec.gov/Archives/edgar/data/835324/000143774926005830/0001437749-26-005830-index.htm",
-   "prior": 19428000
+   "url": "https://www.sec.gov/Archives/edgar/data/835324/000143774926005830/0001437749-26-005830-index.htm"
   },
   {
    "cik": 836157,
@@ -7599,13 +7599,13 @@
    "total": 69000000,
    "end": "2025-12-31",
    "accn": "0000837010-26-000003",
-   "total_2024": 57000000,
+   "prior": 57000000,
    "sic": "6311",
    "industry": "Life Insurance",
+   "form": "10-K",
    "ticker": "",
    "state": "CT",
-   "url": "https://www.sec.gov/Archives/edgar/data/837010/000083701026000003/0000837010-26-000003-index.htm",
-   "prior": 57000000
+   "url": "https://www.sec.gov/Archives/edgar/data/837010/000083701026000003/0000837010-26-000003-index.htm"
   },
   {
    "cik": 837465,
@@ -7928,13 +7928,13 @@
    "total": 224300000,
    "end": "2025-09-27",
    "accn": "0000859737-25-000072",
-   "total_2024": 137900000,
+   "prior": 137900000,
    "sic": "3844",
    "industry": "X-Ray Apparatus & Tubes & Related Irradiation Apparatus",
+   "form": "10-K",
    "ticker": "",
    "state": "MA",
-   "url": "https://www.sec.gov/Archives/edgar/data/859737/000085973725000072/0000859737-25-000072-index.htm",
-   "prior": 137900000
+   "url": "https://www.sec.gov/Archives/edgar/data/859737/000085973725000072/0000859737-25-000072-index.htm"
   },
   {
    "cik": 860413,
@@ -7942,13 +7942,13 @@
    "total": 36600000,
    "end": "2025-12-31",
    "accn": "0000860413-26-000011",
-   "total_2024": 34300000,
+   "prior": 34300000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "FIBK",
    "state": "MT",
-   "url": "https://www.sec.gov/Archives/edgar/data/860413/000086041326000011/0000860413-26-000011-index.htm",
-   "prior": 34300000
+   "url": "https://www.sec.gov/Archives/edgar/data/860413/000086041326000011/0000860413-26-000011-index.htm"
   },
   {
    "cik": 860730,
@@ -7956,13 +7956,13 @@
    "total": 1740000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-044769",
-   "total_2024": 1844000000,
+   "prior": 1844000000,
    "sic": "8062",
    "industry": "Services-General Medical & Surgical Hospitals, NEC",
+   "form": "10-K",
    "ticker": "HCA",
    "state": "TN",
-   "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/0001193125-26-044769-index.htm",
-   "prior": 1844000000
+   "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/0001193125-26-044769-index.htm"
   },
   {
    "cik": 860731,
@@ -8120,13 +8120,13 @@
    "total": 101545000,
    "end": "2026-09-30",
    "accn": "0001104659-26-132741",
-   "total_2024": 49704000,
+   "prior": 49704000,
    "sic": "3669",
    "industry": "Communications Equipment, NEC",
+   "form": "10-K",
    "ticker": "ESE",
    "state": "MO",
-   "url": "https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/0001104659-26-132741-index.htm",
-   "prior": 49704000
+   "url": "https://www.sec.gov/Archives/edgar/data/866706/000110465926132741/0001104659-26-132741-index.htm"
   },
   {
    "cik": 866729,
@@ -8269,13 +8269,13 @@
    "total": 81074000,
    "end": "2025-12-31",
    "accn": "0000874238-26-000024",
-   "total_2024": 53072000,
+   "prior": 53072000,
    "sic": "1600",
    "industry": "Heavy Construction Other Than Bldg Const - Contractors",
+   "form": "10-K",
    "ticker": "STRL",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/0000874238-26-000024-index.htm",
-   "prior": 53072000
+   "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/0000874238-26-000024-index.htm"
   },
   {
    "cik": 874716,
@@ -8313,13 +8313,13 @@
    "total": 863000000,
    "end": "2025-12-31",
    "accn": "0000874766-26-000012",
-   "total_2024": 812000000,
+   "prior": 812000000,
    "sic": "6331",
    "industry": "Fire, Marine & Casualty Insurance",
+   "form": "10-K",
    "ticker": "HIG",
    "state": "CT",
-   "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476626000012/0000874766-26-000012-index.htm",
-   "prior": 812000000
+   "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476626000012/0000874766-26-000012-index.htm"
   },
   {
    "cik": 874866,
@@ -8372,13 +8372,13 @@
    "total": 34353000,
    "end": "2025-11-30",
    "accn": "0000876167-26-000008",
-   "total_2024": 32386000,
+   "prior": 32386000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "10-K",
    "ticker": "PRGS",
    "state": "MA",
-   "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000008/0000876167-26-000008-index.htm",
-   "prior": 32386000
+   "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000008/0000876167-26-000008-index.htm"
   },
   {
    "cik": 876437,
@@ -8416,13 +8416,13 @@
    "total": 22952000,
    "end": "2025-12-31",
    "accn": "0000876883-26-000010",
-   "total_2024": 23906000,
+   "prior": 23906000,
    "sic": "7311",
    "industry": "Services-Advertising Agencies",
+   "form": "10-K",
    "ticker": "STGW",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/876883/000087688326000010/0000876883-26-000010-index.htm",
-   "prior": 23906000
+   "url": "https://www.sec.gov/Archives/edgar/data/876883/000087688326000010/0000876883-26-000010-index.htm"
   },
   {
    "cik": 877212,
@@ -8460,13 +8460,13 @@
    "total": 23462000,
    "end": "2025-12-31",
    "accn": "0001193125-26-060760",
-   "total_2024": 60936000,
+   "prior": 60936000,
    "sic": "6798",
    "industry": "Real Estate Investment Trusts",
+   "form": "10-K",
    "ticker": "KIM",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/879101/000119312526060760/0001193125-26-060760-index.htm",
-   "prior": 60936000
+   "url": "https://www.sec.gov/Archives/edgar/data/879101/000119312526060760/0001193125-26-060760-index.htm"
   },
   {
    "cik": 879169,
@@ -8519,13 +8519,13 @@
    "total": 283100000,
    "end": "2025-12-31",
    "accn": "0000880266-26-000010",
-   "total_2024": 344000000,
+   "prior": 344000000,
    "sic": "3523",
    "industry": "Farm Machinery & Equipment",
+   "form": "10-K",
    "ticker": "AGCO",
    "state": "GA",
-   "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000010/0000880266-26-000010-index.htm",
-   "prior": 344000000
+   "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000010/0000880266-26-000010-index.htm"
   },
   {
    "cik": 880631,
@@ -8533,13 +8533,13 @@
    "total": 30340000,
    "end": "2025-12-31",
    "accn": "0001214659-26-002458",
-   "total_2024": 32218000,
+   "prior": 32218000,
    "sic": "6211",
    "industry": "Security Brokers, Dealers & Flotation Companies",
+   "form": "10-K",
    "ticker": "WT",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/880631/000121465926002458/0001214659-26-002458-index.htm",
-   "prior": 32218000
+   "url": "https://www.sec.gov/Archives/edgar/data/880631/000121465926002458/0001214659-26-002458-index.htm"
   },
   {
    "cik": 882095,
@@ -8562,13 +8562,13 @@
    "total": 869400000,
    "end": "2026-09-30",
    "accn": "0000882184-26-000157",
-   "total_2024": 1020500000,
+   "prior": 1020500000,
    "sic": "1531",
    "industry": "Operative Builders",
+   "form": "10-K",
    "ticker": "DHI",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/882184/000088218426000157/0000882184-26-000157-index.htm",
-   "prior": 1020500000
+   "url": "https://www.sec.gov/Archives/edgar/data/882184/000088218426000157/0000882184-26-000157-index.htm"
   },
   {
    "cik": 882835,
@@ -8621,13 +8621,13 @@
    "total": 17145000,
    "end": "2026-01-03",
    "accn": "0000883569-26-000017",
-   "total_2024": -56117000,
+   "prior": -56117000,
    "sic": "3873",
    "industry": "Watches, Clocks, Clockwork Operated Devices/Parts",
+   "form": "10-K",
    "ticker": "FOSL",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/883569/000088356926000017/0000883569-26-000017-index.htm",
-   "prior": -56117000
+   "url": "https://www.sec.gov/Archives/edgar/data/883569/000088356926000017/0000883569-26-000017-index.htm"
   },
   {
    "cik": 883984,
@@ -8635,13 +8635,13 @@
    "total": 28876000,
    "end": "2025-12-31",
    "accn": "0000883984-26-000008",
-   "total_2024": 25253000,
+   "prior": 25253000,
    "sic": "3841",
    "industry": "Surgical & Medical Instruments & Apparatus",
+   "form": "10-K",
    "ticker": "ICUI",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/883984/000088398426000008/0000883984-26-000008-index.htm",
-   "prior": 25253000
+   "url": "https://www.sec.gov/Archives/edgar/data/883984/000088398426000008/0000883984-26-000008-index.htm"
   },
   {
    "cik": 884219,
@@ -8784,13 +8784,13 @@
    "total": 154000,
    "end": "2025-10-31",
    "accn": "0001104659-26-138447",
-   "total_2024": 16000,
+   "prior": 16000,
    "sic": "3620",
    "industry": "Electrical Industrial Apparatus",
+   "form": "10-K",
    "ticker": "FCEL",
    "state": "CT",
-   "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/0001104659-26-138447-index.htm",
-   "prior": 16000
+   "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/0001104659-26-138447-index.htm"
   },
   {
    "cik": 886346,
@@ -8963,13 +8963,13 @@
    "total": 67985000,
    "end": "2025-12-31",
    "accn": "0000894627-26-000013",
-   "total_2024": 71619000,
+   "prior": 71619000,
    "sic": "1311",
    "industry": "Crude Petroleum & Natural Gas",
+   "form": "10-K",
    "ticker": "EGY",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/894627/000089462726000013/0000894627-26-000013-index.htm",
-   "prior": 71619000
+   "url": "https://www.sec.gov/Archives/edgar/data/894627/000089462726000013/0000894627-26-000013-index.htm"
   },
   {
    "cik": 895126,
@@ -9037,13 +9037,13 @@
    "total": 2211000000,
    "end": "2025-12-31",
    "accn": "0000896159-26-000005",
-   "total_2024": 1662000000,
+   "prior": 1662000000,
    "sic": "6331",
    "industry": "Fire, Marine & Casualty Insurance",
+   "form": "10-K",
    "ticker": "CB",
    "state": "V8",
-   "url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/0000896159-26-000005-index.htm",
-   "prior": 1662000000
+   "url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/0000896159-26-000005-index.htm"
   },
   {
    "cik": 896264,
@@ -9141,13 +9141,13 @@
    "total": 252000000,
    "end": "2025-12-31",
    "accn": "0000898174-26-000006",
-   "total_2024": 78000000,
+   "prior": 78000000,
    "sic": "6311",
    "industry": "Life Insurance",
+   "form": "10-K",
    "ticker": "RGA",
    "state": "MO",
-   "url": "https://www.sec.gov/Archives/edgar/data/898174/000089817426000006/0000898174-26-000006-index.htm",
-   "prior": 78000000
+   "url": "https://www.sec.gov/Archives/edgar/data/898174/000089817426000006/0000898174-26-000006-index.htm"
   },
   {
    "cik": 898293,
@@ -9185,13 +9185,13 @@
    "total": 20486000,
    "end": "2025-12-31",
    "accn": "0000899751-26-000007",
-   "total_2024": 20360000,
+   "prior": 20360000,
    "sic": "3312",
    "industry": "Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",
+   "form": "10-K",
    "ticker": "TWI",
    "state": "IL",
-   "url": "https://www.sec.gov/Archives/edgar/data/899751/000089975126000007/0000899751-26-000007-index.htm",
-   "prior": 20360000
+   "url": "https://www.sec.gov/Archives/edgar/data/899751/000089975126000007/0000899751-26-000007-index.htm"
   },
   {
    "cik": 900075,
@@ -9244,13 +9244,13 @@
    "total": 37209000,
    "end": "2025-12-31",
    "accn": "0001193125-26-059602",
-   "total_2024": 20837000,
+   "prior": 20837000,
    "sic": "3714",
    "industry": "Motor Vehicle Parts & Accessories",
+   "form": "10-K",
    "ticker": "THRM",
    "state": "MI",
-   "url": "https://www.sec.gov/Archives/edgar/data/903129/000119312526059602/0001193125-26-059602-index.htm",
-   "prior": 20837000
+   "url": "https://www.sec.gov/Archives/edgar/data/903129/000119312526059602/0001193125-26-059602-index.htm"
   },
   {
    "cik": 906163,
@@ -9333,13 +9333,13 @@
    "total": 156000000,
    "end": "2025-12-31",
    "accn": "0000908937-26-000006",
-   "total_2024": 218000000,
+   "prior": 218000000,
    "sic": "4832",
    "industry": "Radio Broadcasting Stations",
+   "form": "10-K",
    "ticker": "SIRI",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/908937/000090893726000006/0000908937-26-000006-index.htm",
-   "prior": 218000000
+   "url": "https://www.sec.gov/Archives/edgar/data/908937/000090893726000006/0000908937-26-000006-index.htm"
   },
   {
    "cik": 909108,
@@ -9347,13 +9347,13 @@
    "total": 14471638,
    "end": "2025-12-31",
    "accn": "0001193125-26-076604",
-   "total_2024": 14090545,
+   "prior": 14090545,
    "sic": "6282",
    "industry": "Investment Advice",
+   "form": "10-K",
    "ticker": "",
    "state": "OH",
-   "url": "https://www.sec.gov/Archives/edgar/data/909108/000119312526076604/0001193125-26-076604-index.htm",
-   "prior": 14090545
+   "url": "https://www.sec.gov/Archives/edgar/data/909108/000119312526076604/0001193125-26-076604-index.htm"
   },
   {
    "cik": 909832,
@@ -9541,13 +9541,13 @@
    "total": 110863000,
    "end": "2025-12-31",
    "accn": "0001171843-26-000984",
-   "total_2024": 70345000,
+   "prior": 70345000,
    "sic": "6500",
    "industry": "Real Estate",
+   "form": "40-F",
    "ticker": "CIGI",
    "state": "A6",
-   "url": "https://www.sec.gov/Archives/edgar/data/913353/000117184326000984/0001171843-26-000984-index.htm",
-   "prior": 70345000
+   "url": "https://www.sec.gov/Archives/edgar/data/913353/000117184326000984/0001171843-26-000984-index.htm"
   },
   {
    "cik": 913760,
@@ -9630,13 +9630,13 @@
    "total": 11751000,
    "end": "2025-09-30",
    "accn": "0000915840-25-000075",
-   "total_2024": 11359000,
+   "prior": 11359000,
    "sic": "1531",
    "industry": "Operative Builders",
+   "form": "10-K",
    "ticker": "",
    "state": "GA",
-   "url": "https://www.sec.gov/Archives/edgar/data/915840/000091584025000075/0000915840-25-000075-index.htm",
-   "prior": 11359000
+   "url": "https://www.sec.gov/Archives/edgar/data/915840/000091584025000075/0000915840-25-000075-index.htm"
   },
   {
    "cik": 915913,
@@ -9764,13 +9764,13 @@
    "total": 63249000,
    "end": "2026-01-31",
    "accn": "0001193125-26-132097",
-   "total_2024": 139777000,
+   "prior": 139777000,
    "sic": "5651",
    "industry": "Retail-Family Clothing Stores",
+   "form": "10-K",
    "ticker": "AEO",
    "state": "PA",
-   "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526132097/0001193125-26-132097-index.htm",
-   "prior": 139777000
+   "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526132097/0001193125-26-132097-index.htm"
   },
   {
    "cik": 920148,
@@ -9823,13 +9823,13 @@
    "total": 988544000,
    "end": "2025-11-30",
    "accn": "0001628280-26-003870",
-   "total_2024": 790476000,
+   "prior": 790476000,
    "sic": "1520",
    "industry": "General Bldg Contractors - Residential Bldgs",
+   "form": "10-K",
    "ticker": "LEN",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026003870/0001628280-26-003870-index.htm",
-   "prior": 790476000
+   "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026003870/0001628280-26-003870-index.htm"
   },
   {
    "cik": 921557,
@@ -9897,13 +9897,13 @@
    "total": 104000000,
    "end": "2025-12-31",
    "accn": "0001628280-26-010666",
-   "total_2024": 159873000,
+   "prior": 159873000,
    "sic": "6411",
    "industry": "Insurance Agents, Brokers & Service",
+   "form": "10-K",
    "ticker": "ERIE",
    "state": "PA",
-   "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026010666/0001628280-26-010666-index.htm",
-   "prior": 159873000
+   "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026010666/0001628280-26-010666-index.htm"
   },
   {
    "cik": 923796,
@@ -10001,13 +10001,13 @@
    "total": 20343000,
    "end": "2025-12-31",
    "accn": "0001178913-26-002318",
-   "total_2024": 23488000,
+   "prior": 23488000,
    "sic": "3674",
    "industry": "Semiconductors & Related Devices",
+   "form": "20-F",
    "ticker": "TSEM",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/0001178913-26-002318-index.htm",
-   "prior": 23488000
+   "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/0001178913-26-002318-index.htm"
   },
   {
    "cik": 929008,
@@ -10030,13 +10030,13 @@
    "total": 19925000,
    "end": "2025-12-31",
    "accn": "0000930420-26-000007",
-   "total_2024": 9777000,
+   "prior": 9777000,
    "sic": "7363",
    "industry": "Services-Help Supply Services",
+   "form": "10-K",
    "ticker": "KFRC",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/930420/000093042026000007/0000930420-26-000007-index.htm",
-   "prior": 9777000
+   "url": "https://www.sec.gov/Archives/edgar/data/930420/000093042026000007/0000930420-26-000007-index.htm"
   },
   {
    "cik": 931015,
@@ -10104,13 +10104,13 @@
    "total": 18118000,
    "end": "2026-09-30",
    "accn": "0001628280-26-075072",
-   "total_2024": 6568000,
+   "prior": 6568000,
    "sic": "3559",
    "industry": "Special Industry Machinery, NEC",
+   "form": "10-K",
    "ticker": "AZTA",
    "state": "MA",
-   "url": "https://www.sec.gov/Archives/edgar/data/933974/000162828026075072/0001628280-26-075072-index.htm",
-   "prior": 6568000
+   "url": "https://www.sec.gov/Archives/edgar/data/933974/000162828026075072/0001628280-26-075072-index.htm"
   },
   {
    "cik": 934612,
@@ -10118,13 +10118,13 @@
    "total": 1368000000,
    "end": "2025-12-31",
    "accn": "0000934612-26-000004",
-   "total_2024": 1353000000,
+   "prior": 1353000000,
    "sic": "4011",
    "industry": "Railroads, Line-Haul Operating",
+   "form": "10-K",
    "ticker": "",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/934612/000093461226000004/0000934612-26-000004-index.htm",
-   "prior": 1353000000
+   "url": "https://www.sec.gov/Archives/edgar/data/934612/000093461226000004/0000934612-26-000004-index.htm"
   },
   {
    "cik": 935036,
@@ -10282,13 +10282,13 @@
    "total": 110400000,
    "end": "2026-05-31",
    "accn": "0000940944-26-000025",
-   "total_2024": 150700000,
+   "prior": 150700000,
    "sic": "5812",
    "industry": "Retail-Eating  Places",
+   "form": "10-K",
    "ticker": "DRI",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000025/0000940944-26-000025-index.htm",
-   "prior": 150700000
+   "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000025/0000940944-26-000025-index.htm"
   },
   {
    "cik": 943452,
@@ -10416,13 +10416,13 @@
    "total": 31409000,
    "end": "2025-12-31",
    "accn": "0000946673-26-000009",
-   "total_2024": 24194000,
+   "prior": 24194000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "BANR",
    "state": "WA",
-   "url": "https://www.sec.gov/Archives/edgar/data/946673/000094667326000009/0000946673-26-000009-index.htm",
-   "prior": 24194000
+   "url": "https://www.sec.gov/Archives/edgar/data/946673/000094667326000009/0000946673-26-000009-index.htm"
   },
   {
    "cik": 947484,
@@ -10445,13 +10445,13 @@
    "total": 23098000,
    "end": "2025-12-31",
    "accn": "0001193125-26-100121",
-   "total_2024": 22464000,
+   "prior": 22464000,
    "sic": "6199",
    "industry": "Finance Services",
+   "form": "10-K",
    "ticker": "MFIN",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1000209/000119312526100121/0001193125-26-100121-index.htm",
-   "prior": 22464000
+   "url": "https://www.sec.gov/Archives/edgar/data/1000209/000119312526100121/0001193125-26-100121-index.htm"
   },
   {
    "cik": 1000228,
@@ -10459,13 +10459,13 @@
    "total": 128000000,
    "end": "2025-12-27",
    "accn": "0001000228-26-000013",
-   "total_2024": 144000000,
+   "prior": 144000000,
    "sic": "5047",
    "industry": "Wholesale-Medical, Dental & Hospital Equipment & Supplies",
+   "form": "10-K",
    "ticker": "HSIC",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1000228/000100022826000013/0001000228-26-000013-index.htm",
-   "prior": 144000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1000228/000100022826000013/0001000228-26-000013-index.htm"
   },
   {
    "cik": 1000623,
@@ -10533,13 +10533,13 @@
    "total": 435000000,
    "end": "2026-04-24",
    "accn": "0001193125-26-259683",
-   "total_2024": 412000000,
+   "prior": 412000000,
    "sic": "3572",
    "industry": "Computer Storage Devices",
+   "form": "10-K",
    "ticker": "NTAP",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526259683/0001193125-26-259683-index.htm",
-   "prior": 412000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526259683/0001193125-26-259683-index.htm"
   },
   {
    "cik": 1002590,
@@ -10547,13 +10547,13 @@
    "total": 21964000,
    "end": "2025-09-30",
    "accn": "0001193125-25-311490",
-   "total_2024": 17134000,
+   "prior": 17134000,
    "sic": "5990",
    "industry": "Retail-Retail Stores, NEC",
+   "form": "10-K",
    "ticker": "SGU",
    "state": "CT",
-   "url": "https://www.sec.gov/Archives/edgar/data/1002590/000119312525311490/0001193125-25-311490-index.htm",
-   "prior": 17134000
+   "url": "https://www.sec.gov/Archives/edgar/data/1002590/000119312525311490/0001193125-25-311490-index.htm"
   },
   {
    "cik": 1002638,
@@ -10636,13 +10636,13 @@
    "total": 71438000,
    "end": "2025-12-31",
    "accn": "0001193125-26-059371",
-   "total_2024": 71973000,
+   "prior": 71973000,
    "sic": "3670",
    "industry": "Electronic Components & Accessories",
+   "form": "10-K",
    "ticker": "OLED",
    "state": "NJ",
-   "url": "https://www.sec.gov/Archives/edgar/data/1005284/000119312526059371/0001193125-26-059371-index.htm",
-   "prior": 71973000
+   "url": "https://www.sec.gov/Archives/edgar/data/1005284/000119312526059371/0001193125-26-059371-index.htm"
   },
   {
    "cik": 1005731,
@@ -10755,13 +10755,13 @@
    "total": 67000000,
    "end": "2025-12-31",
    "accn": "0001013871-26-000004",
-   "total_2024": 182000000,
+   "prior": 182000000,
    "sic": "4911",
    "industry": "Electric Services",
+   "form": "10-K",
    "ticker": "NRG",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/0001013871-26-000004-index.htm",
-   "prior": 182000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/0001013871-26-000004-index.htm"
   },
   {
    "cik": 1013880,
@@ -10799,13 +10799,13 @@
    "total": 202400000,
    "end": "2025-12-31",
    "accn": "0001014473-26-000006",
-   "total_2024": 230500000,
+   "prior": 230500000,
    "sic": "7371",
    "industry": "Services-Computer Programming Services",
+   "form": "10-K",
    "ticker": "VRSN",
    "state": "VA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1014473/000101447326000006/0001014473-26-000006-index.htm",
-   "prior": 230500000
+   "url": "https://www.sec.gov/Archives/edgar/data/1014473/000101447326000006/0001014473-26-000006-index.htm"
   },
   {
    "cik": 1014739,
@@ -10858,13 +10858,13 @@
    "total": 156700000,
    "end": "2025-12-31",
    "accn": "0001178913-26-001932",
-   "total_2024": 122500000,
+   "prior": 122500000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "20-F",
    "ticker": "CHKP",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1015922/000117891326001932/0001178913-26-001932-index.htm",
-   "prior": 122500000
+   "url": "https://www.sec.gov/Archives/edgar/data/1015922/000117891326001932/0001178913-26-001932-index.htm"
   },
   {
    "cik": 1016281,
@@ -10884,16 +10884,17 @@
   {
    "cik": 1018724,
    "name": "AMAZON COM INC",
-   "total": 6814000000,
-   "end": "2026-09-30",
-   "accn": "0001018724-26-000040",
-   "total_2024": 8295000000,
+   "total": 8295000000,
+   "end": "2025-12-31",
+   "accn": "0001018724-26-000004",
+   "prior": 12308000000,
+   "federal": 2751000000,
    "sic": "5961",
    "industry": "Retail-Catalog & Mail-Order Houses",
+   "form": "10-K",
    "ticker": "AMZN",
    "state": "WA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-   "prior": 8295000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.htm"
   },
   {
    "cik": 1018840,
@@ -11171,13 +11172,13 @@
    "total": 2400000000,
    "end": "2025-12-31",
    "accn": "0001026214-26-000021",
-   "total_2024": 2665000000,
+   "prior": 2665000000,
    "sic": "6111",
    "industry": "Federal & Federally-Sponsored Credit Agencies",
+   "form": "10-K",
    "ticker": "FMCC",
    "state": "VA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1026214/000102621426000021/0001026214-26-000021-index.htm",
-   "prior": 2665000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1026214/000102621426000021/0001026214-26-000021-index.htm"
   },
   {
    "cik": 1027664,
@@ -11185,13 +11186,13 @@
    "total": 56040000,
    "end": "2025-12-31",
    "accn": "0001027664-26-000005",
-   "total_2024": 34890000,
+   "prior": 34890000,
    "sic": "3728",
    "industry": "Aircraft Parts & Auxiliary Equipment, NEC",
+   "form": "20-F",
    "ticker": "ESLT",
    "state": "L3",
-   "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/0001027664-26-000005-index.htm",
-   "prior": 34890000
+   "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/0001027664-26-000005-index.htm"
   },
   {
    "cik": 1029199,
@@ -11349,13 +11350,13 @@
    "total": 52775000,
    "end": "2025-12-31",
    "accn": "0001034054-26-000002",
-   "total_2024": 42415000,
+   "prior": 42415000,
    "sic": "6798",
    "industry": "Real Estate Investment Trusts",
+   "form": "10-K",
    "ticker": "SBAC",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1034054/000103405426000002/0001034054-26-000002-index.htm",
-   "prior": 42415000
+   "url": "https://www.sec.gov/Archives/edgar/data/1034054/000103405426000002/0001034054-26-000002-index.htm"
   },
   {
    "cik": 1034670,
@@ -11468,13 +11469,13 @@
    "total": 180848000,
    "end": "2025-12-31",
    "accn": "0001037646-26-000011",
-   "total_2024": 209374000,
+   "prior": 209374000,
    "sic": "3826",
    "industry": "Laboratory Analytical Instruments",
+   "form": "10-K",
    "ticker": "MTD",
    "state": "OH",
-   "url": "https://www.sec.gov/Archives/edgar/data/1037646/000103764626000011/0001037646-26-000011-index.htm",
-   "prior": 209374000
+   "url": "https://www.sec.gov/Archives/edgar/data/1037646/000103764626000011/0001037646-26-000011-index.htm"
   },
   {
    "cik": 1037868,
@@ -11587,13 +11588,13 @@
    "total": 405000000,
    "end": "2025-12-31",
    "accn": "0001041061-26-000084",
-   "total_2024": 494000000,
+   "prior": 494000000,
    "sic": "5812",
    "industry": "Retail-Eating  Places",
+   "form": "10-K",
    "ticker": "YUM",
    "state": "KY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1041061/000104106126000084/0001041061-26-000084-index.htm",
-   "prior": 494000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1041061/000104106126000084/0001041061-26-000084-index.htm"
   },
   {
    "cik": 1041514,
@@ -11661,13 +11662,13 @@
    "total": 44842000,
    "end": "2025-12-31",
    "accn": "0001437749-26-005997",
-   "total_2024": 21400000,
+   "prior": 21400000,
    "sic": "6022",
    "industry": "State Commercial Banks",
+   "form": "10-K",
    "ticker": "MBWM",
    "state": "MI",
-   "url": "https://www.sec.gov/Archives/edgar/data/1042729/000143774926005997/0001437749-26-005997-index.htm",
-   "prior": 21400000
+   "url": "https://www.sec.gov/Archives/edgar/data/1042729/000143774926005997/0001437749-26-005997-index.htm"
   },
   {
    "cik": 1042893,
@@ -11735,13 +11736,13 @@
    "total": 142700000,
    "end": "2025-12-31",
    "accn": "0001193125-26-051453",
-   "total_2024": 129900000,
+   "prior": 129900000,
    "sic": "6798",
    "industry": "Real Estate Investment Trusts",
+   "form": "10-K",
    "ticker": "PLD",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526051453/0001193125-26-051453-index.htm",
-   "prior": 129900000
+   "url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526051453/0001193125-26-051453-index.htm"
   },
   {
    "cik": 1045810,
@@ -11929,13 +11930,13 @@
    "total": 178000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-066820",
-   "total_2024": 145000000,
+   "prior": 145000000,
    "sic": "3823",
    "industry": "Industrial Instruments For Measurement, Display, and Control",
+   "form": "10-K",
    "ticker": "MKSI",
    "state": "MA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/0001193125-26-066820-index.htm",
-   "prior": 145000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/0001193125-26-066820-index.htm"
   },
   {
    "cik": 1050140,
@@ -11988,13 +11989,13 @@
    "total": 13132000,
    "end": "2025-12-31",
    "accn": "0001050446-26-000020",
-   "total_2024": 1059000,
+   "prior": 1059000,
    "sic": "6199",
    "industry": "Finance Services",
+   "form": "10-K",
    "ticker": "MSTR",
    "state": "VA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/0001050446-26-000020-index.htm",
-   "prior": 1059000
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/0001050446-26-000020-index.htm"
   },
   {
    "cik": 1050743,
@@ -12002,13 +12003,13 @@
    "total": 19681000,
    "end": "2025-12-31",
    "accn": "0001193125-26-101763",
-   "total_2024": 17672000,
+   "prior": 17672000,
    "sic": "6029",
    "industry": "Commercial Banks, NEC",
+   "form": "10-K",
    "ticker": "PGC",
    "state": "NJ",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050743/000119312526101763/0001193125-26-101763-index.htm",
-   "prior": 17672000
+   "url": "https://www.sec.gov/Archives/edgar/data/1050743/000119312526101763/0001193125-26-101763-index.htm"
   },
   {
    "cik": 1050797,
@@ -12241,13 +12242,13 @@
    "total": 20047000,
    "end": "2026-04-30",
    "accn": "0001193125-26-316089",
-   "total_2024": 16526000,
+   "prior": 16526000,
    "sic": "3577",
    "industry": "Computer Peripheral Equipment, NEC",
+   "form": "10-K",
    "ticker": "IMMR",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1058811/000119312526316089/0001193125-26-316089-index.htm",
-   "prior": 16526000
+   "url": "https://www.sec.gov/Archives/edgar/data/1058811/000119312526316089/0001193125-26-316089-index.htm"
   },
   {
    "cik": 1059556,
@@ -12300,13 +12301,13 @@
    "total": 165787000,
    "end": "2025-12-31",
    "accn": "0001628280-26-038487",
-   "total_2024": 140718000,
+   "prior": 140718000,
    "sic": "8731",
    "industry": "Services-Commercial Physical & Biological Research",
+   "form": "20-F",
    "ticker": "ICLR",
    "state": "L2",
-   "url": "https://www.sec.gov/Archives/edgar/data/1060955/000162828026038487/0001628280-26-038487-index.htm",
-   "prior": 140718000
+   "url": "https://www.sec.gov/Archives/edgar/data/1060955/000162828026038487/0001628280-26-038487-index.htm"
   },
   {
    "cik": 1061219,
@@ -12344,13 +12345,13 @@
    "total": 105637000,
    "end": "2026-09-30",
    "accn": "0001193125-26-491009",
-   "total_2024": 122416000,
+   "prior": 122416000,
    "sic": "7371",
    "industry": "Services-Computer Programming Services",
+   "form": "20-F",
    "ticker": "DOX",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1062579/000119312526491009/0001193125-26-491009-index.htm",
-   "prior": 122416000
+   "url": "https://www.sec.gov/Archives/edgar/data/1062579/000119312526491009/0001193125-26-491009-index.htm"
   },
   {
    "cik": 1063761,
@@ -12373,13 +12374,13 @@
    "total": 26000000,
    "end": "2025-12-31",
    "accn": "0001064728-26-000006",
-   "total_2024": 222500000,
+   "prior": 222500000,
    "sic": "1221",
    "industry": "Bituminous Coal & Lignite Surface Mining",
+   "form": "10-K",
    "ticker": "BTU",
    "state": "MO",
-   "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472826000006/0001064728-26-000006-index.htm",
-   "prior": 222500000
+   "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472826000006/0001064728-26-000006-index.htm"
   },
   {
    "cik": 1065088,
@@ -12537,13 +12538,13 @@
    "total": 20623000,
    "end": "2026-06-30",
    "accn": "0001104659-26-101493",
-   "total_2024": 13400000,
+   "prior": 13400000,
    "sic": "2834",
    "industry": "Pharmaceutical Preparations",
+   "form": "10-K",
    "ticker": "PAHC",
    "state": "NJ",
-   "url": "https://www.sec.gov/Archives/edgar/data/1069899/000110465926101493/0001104659-26-101493-index.htm",
-   "prior": 13400000
+   "url": "https://www.sec.gov/Archives/edgar/data/1069899/000110465926101493/0001104659-26-101493-index.htm"
   },
   {
    "cik": 1070081,
@@ -12581,13 +12582,13 @@
    "total": 98000000,
    "end": "2025-12-31",
    "accn": "0001070423-26-000014",
-   "total_2024": 269000000,
+   "prior": 269000000,
    "sic": "4610",
    "industry": "Pipe Lines (No Natural Gas)",
+   "form": "10-K",
    "ticker": "PAA",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/0001070423-26-000014-index.htm",
-   "prior": 269000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/0001070423-26-000014-index.htm"
   },
   {
    "cik": 1070494,
@@ -12595,13 +12596,13 @@
    "total": 25170000,
    "end": "2025-12-31",
    "accn": "0001193125-26-072519",
-   "total_2024": 19521000,
+   "prior": 19521000,
    "sic": "2834",
    "industry": "Pharmaceutical Preparations",
+   "form": "10-K",
    "ticker": "ACAD",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526072519/0001193125-26-072519-index.htm",
-   "prior": 19521000
+   "url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526072519/0001193125-26-072519-index.htm"
   },
   {
    "cik": 1070750,
@@ -12624,13 +12625,13 @@
    "total": 37022000,
    "end": "2025-12-31",
    "accn": "0001193125-26-060669",
-   "total_2024": 37108000,
+   "prior": 37108000,
    "sic": "6798",
    "industry": "Real Estate Investment Trusts",
+   "form": "10-K",
    "ticker": "CXW",
    "state": "TN",
-   "url": "https://www.sec.gov/Archives/edgar/data/1070985/000119312526060669/0001193125-26-060669-index.htm",
-   "prior": 37108000
+   "url": "https://www.sec.gov/Archives/edgar/data/1070985/000119312526060669/0001193125-26-060669-index.htm"
   },
   {
    "cik": 1071255,
@@ -12743,13 +12744,13 @@
    "total": 19113000,
    "end": "2025-12-31",
    "accn": "0001193125-26-071776",
-   "total_2024": 11793000,
+   "prior": 11793000,
    "sic": "2834",
    "industry": "Pharmaceutical Preparations",
+   "form": "10-K",
    "ticker": "INVA",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526071776/0001193125-26-071776-index.htm",
-   "prior": 11793000
+   "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526071776/0001193125-26-071776-index.htm"
   },
   {
    "cik": 1082554,
@@ -12787,13 +12788,13 @@
    "total": 186482000,
    "end": "2025-12-31",
    "accn": "0001193125-26-258534",
-   "total_2024": 47074000,
+   "prior": 47074000,
    "sic": "2834",
    "industry": "Pharmaceutical Preparations",
+   "form": "20-F",
    "ticker": "SVA",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1084201/000119312526258534/0001193125-26-258534-index.htm",
-   "prior": 47074000
+   "url": "https://www.sec.gov/Archives/edgar/data/1084201/000119312526258534/0001193125-26-258534-index.htm"
   },
   {
    "cik": 1084961,
@@ -12906,13 +12907,13 @@
    "total": 10640000,
    "end": "2025-12-31",
    "accn": "0001206774-26-000084",
-   "total_2024": 3767000,
+   "prior": 3767000,
    "sic": "6021",
    "industry": "National Commercial Banks",
+   "form": "10-K",
    "ticker": "SFST",
    "state": "SC",
-   "url": "https://www.sec.gov/Archives/edgar/data/1090009/000120677426000084/0001206774-26-000084-index.htm",
-   "prior": 3767000
+   "url": "https://www.sec.gov/Archives/edgar/data/1090009/000120677426000084/0001206774-26-000084-index.htm"
   },
   {
    "cik": 1090012,
@@ -12920,13 +12921,13 @@
    "total": 186000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-056485",
-   "total_2024": 480000000,
+   "prior": 480000000,
    "sic": "1311",
    "industry": "Crude Petroleum & Natural Gas",
+   "form": "10-K",
    "ticker": "DVN",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312526056485/0001193125-26-056485-index.htm",
-   "prior": 480000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312526056485/0001193125-26-056485-index.htm"
   },
   {
    "cik": 1090425,
@@ -13024,13 +13025,13 @@
    "total": 600000,
    "end": "2025-12-31",
    "accn": "0001104659-26-022286",
-   "total_2024": -168000,
+   "prior": -168000,
    "sic": "3620",
    "industry": "Electrical Industrial Apparatus",
+   "form": "10-K",
    "ticker": "PLUG",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926022286/0001104659-26-022286-index.htm",
-   "prior": -168000
+   "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926022286/0001104659-26-022286-index.htm"
   },
   {
    "cik": 1094285,
@@ -13293,13 +13294,13 @@
    "total": 14495000,
    "end": "2025-12-31",
    "accn": "0001178913-26-001561",
-   "total_2024": 10450000,
+   "prior": 10450000,
    "sic": "3827",
    "industry": "Optical Instruments & Lenses",
+   "form": "20-F",
    "ticker": "CAMT",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/0001178913-26-001561-index.htm",
-   "prior": 10450000
+   "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/0001178913-26-001561-index.htm"
   },
   {
    "cik": 1109242,
@@ -13322,13 +13323,13 @@
    "total": 41537000,
    "end": "2025-12-31",
    "accn": "0001178913-26-000504",
-   "total_2024": 29876000,
+   "prior": 29876000,
    "sic": "3827",
    "industry": "Optical Instruments & Lenses",
+   "form": "20-F",
    "ticker": "NVMI",
    "state": "L3",
-   "url": "https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/0001178913-26-000504-index.htm",
-   "prior": 29876000
+   "url": "https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/0001178913-26-000504-index.htm"
   },
   {
    "cik": 1109354,
@@ -13336,13 +13337,13 @@
    "total": 222500000,
    "end": "2025-12-31",
    "accn": "0001193125-26-082523",
-   "total_2024": 153900000,
+   "prior": 153900000,
    "sic": "3826",
    "industry": "Laboratory Analytical Instruments",
+   "form": "10-K",
    "ticker": "BRKR",
    "state": "MA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526082523/0001193125-26-082523-index.htm",
-   "prior": 153900000
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526082523/0001193125-26-082523-index.htm"
   },
   {
    "cik": 1109357,
@@ -13350,13 +13351,13 @@
    "total": 12000000,
    "end": "2025-12-31",
    "accn": "0001109357-26-000018",
-   "total_2024": 81000000,
+   "prior": 81000000,
    "sic": "4931",
    "industry": "Electric & Other Services Combined",
+   "form": "10-K",
    "ticker": "EXC",
    "state": "IL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935726000018/0001109357-26-000018-index.htm",
-   "prior": 81000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935726000018/0001109357-26-000018-index.htm"
   },
   {
    "cik": 1109448,
@@ -13379,13 +13380,13 @@
    "total": 919078000,
    "end": "2025-12-31",
    "accn": "0001104659-26-043468",
-   "total_2024": 710970000,
+   "prior": 710970000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "20-F",
    "ticker": "NTES",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/0001104659-26-043468-index.htm",
-   "prior": 710970000
+   "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/0001104659-26-043468-index.htm"
   },
   {
    "cik": 1110803,
@@ -13408,13 +13409,13 @@
    "total": 98000000,
    "end": "2025-12-31",
    "accn": "0001111335-26-000006",
-   "total_2024": 73000000,
+   "prior": 73000000,
    "sic": "3714",
    "industry": "Motor Vehicle Parts & Accessories",
+   "form": "10-K",
    "ticker": "VC",
    "state": "MI",
-   "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000006/0001111335-26-000006-index.htm",
-   "prior": 73000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000006/0001111335-26-000006-index.htm"
   },
   {
    "cik": 1111928,
@@ -13482,13 +13483,13 @@
    "total": 18780000,
    "end": "2025-12-31",
    "accn": "0001437749-26-008040",
-   "total_2024": 7670000,
+   "prior": 7670000,
    "sic": "6035",
    "industry": "Savings Institution, Federally Chartered",
+   "form": "10-K",
    "ticker": "FNRN",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1114927/000143774926008040/0001437749-26-008040-index.htm",
-   "prior": 7670000
+   "url": "https://www.sec.gov/Archives/edgar/data/1114927/000143774926008040/0001437749-26-008040-index.htm"
   },
   {
    "cik": 1116132,
@@ -13691,13 +13692,13 @@
    "total": 29043000,
    "end": "2026-01-03",
    "accn": "0001193125-26-071441",
-   "total_2024": 46379000,
+   "prior": 46379000,
    "sic": "2000",
    "industry": "Food and Kindred Products",
+   "form": "10-K",
    "ticker": "FLO",
    "state": "GA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526071441/0001193125-26-071441-index.htm",
-   "prior": 46379000
+   "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526071441/0001193125-26-071441-index.htm"
   },
   {
    "cik": 1130144,
@@ -13810,13 +13811,13 @@
    "total": 441000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-069307",
-   "total_2024": 312000000,
+   "prior": 312000000,
    "sic": "6411",
    "industry": "Insurance Agents, Brokers & Service",
+   "form": "10-K",
    "ticker": "WTW",
    "state": "X0",
-   "url": "https://www.sec.gov/Archives/edgar/data/1140536/000119312526069307/0001193125-26-069307-index.htm",
-   "prior": 312000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1140536/000119312526069307/0001193125-26-069307-index.htm"
   },
   {
    "cik": 1140859,
@@ -13884,13 +13885,13 @@
    "total": 2382600000,
    "end": "2026-03-31",
    "accn": "0001193125-26-322004",
-   "total_2024": 2287400000,
+   "prior": 2287400000,
    "sic": "6029",
    "industry": "Commercial Banks, NEC",
+   "form": "20-F",
    "ticker": "HDB",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1144967/000119312526322004/0001193125-26-322004-index.htm",
-   "prior": 2287400000
+   "url": "https://www.sec.gov/Archives/edgar/data/1144967/000119312526322004/0001193125-26-322004-index.htm"
   },
   {
    "cik": 1144980,
@@ -13928,13 +13929,13 @@
    "total": 1367000000,
    "end": "2025-12-31",
    "accn": "0001156039-26-000013",
-   "total_2024": 1411000000,
+   "prior": 1411000000,
    "sic": "6324",
    "industry": "Hospital & Medical Service Plans",
+   "form": "10-K",
    "ticker": "ELV",
    "state": "IN",
-   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/0001156039-26-000013-index.htm",
-   "prior": 1411000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/0001156039-26-000013-index.htm"
   },
   {
    "cik": 1156375,
@@ -13942,13 +13943,13 @@
    "total": 1164000000,
    "end": "2025-12-31",
    "accn": "0001156375-26-000009",
-   "total_2024": 1196500000,
+   "prior": 1196500000,
    "sic": "6200",
    "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+   "form": "10-K",
    "ticker": "CME",
    "state": "IL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1156375/000115637526000009/0001156375-26-000009-index.htm",
-   "prior": 1196500000
+   "url": "https://www.sec.gov/Archives/edgar/data/1156375/000115637526000009/0001156375-26-000009-index.htm"
   },
   {
    "cik": 1157408,
@@ -14061,13 +14062,13 @@
    "total": 73738000,
    "end": "2025-12-31",
    "accn": "0001104659-26-014997",
-   "total_2024": 73799000,
+   "prior": 73799000,
    "sic": "1381",
    "industry": "Drilling Oil & Gas Wells",
+   "form": "10-K",
    "ticker": "NBR",
    "state": "D0",
-   "url": "https://www.sec.gov/Archives/edgar/data/1163739/000110465926014997/0001104659-26-014997-index.htm",
-   "prior": 73799000
+   "url": "https://www.sec.gov/Archives/edgar/data/1163739/000110465926014997/0001104659-26-014997-index.htm"
   },
   {
    "cik": 1164727,
@@ -14165,13 +14166,13 @@
    "total": 26856000,
    "end": "2025-12-31",
    "accn": "0001172052-26-000005",
-   "total_2024": 16515000,
+   "prior": 16515000,
    "sic": "6331",
    "industry": "Fire, Marine & Casualty Insurance",
+   "form": "10-K",
    "ticker": "SAFT",
    "state": "MA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1172052/000117205226000005/0001172052-26-000005-index.htm",
-   "prior": 16515000
+   "url": "https://www.sec.gov/Archives/edgar/data/1172052/000117205226000005/0001172052-26-000005-index.htm"
   },
   {
    "cik": 1173514,
@@ -14254,13 +14255,13 @@
    "total": 222576000,
    "end": "2025-11-30",
    "accn": "0001628280-26-003598",
-   "total_2024": 240931000,
+   "prior": 240931000,
    "sic": "5045",
    "industry": "Wholesale-Computers & Peripheral Equipment & Software",
+   "form": "10-K",
    "ticker": "SNX",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1177394/000162828026003598/0001628280-26-003598-index.htm",
-   "prior": 240931000
+   "url": "https://www.sec.gov/Archives/edgar/data/1177394/000162828026003598/0001628280-26-003598-index.htm"
   },
   {
    "cik": 1177609,
@@ -14268,13 +14269,13 @@
    "total": 127613000,
    "end": "2026-01-31",
    "accn": "0001177609-26-000010",
-   "total_2024": 81656000,
+   "prior": 81656000,
    "sic": "5331",
    "industry": "Retail-Variety Stores",
+   "form": "10-K",
    "ticker": "FIVE",
    "state": "PA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000010/0001177609-26-000010-index.htm",
-   "prior": 81656000
+   "url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000010/0001177609-26-000010-index.htm"
   },
   {
    "cik": 1178670,
@@ -14282,13 +14283,13 @@
    "total": 15088000,
    "end": "2025-12-31",
    "accn": "0001628280-26-007497",
-   "total_2024": 14360000,
+   "prior": 14360000,
    "sic": "2834",
    "industry": "Pharmaceutical Preparations",
+   "form": "10-K",
    "ticker": "ALNY",
    "state": "MA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1178670/000162828026007497/0001628280-26-007497-index.htm",
-   "prior": 14360000
+   "url": "https://www.sec.gov/Archives/edgar/data/1178670/000162828026007497/0001628280-26-007497-index.htm"
   },
   {
    "cik": 1178879,
@@ -14371,13 +14372,13 @@
    "total": 31000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-494440",
-   "total_2024": 74000000,
+   "prior": 74000000,
    "sic": "4911",
    "industry": "Electric Services",
+   "form": "S-4",
    "ticker": "",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1193311/000119312526494440/0001193125-26-494440-index.htm",
-   "prior": 74000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1193311/000119312526494440/0001193125-26-494440-index.htm"
   },
   {
    "cik": 1206264,
@@ -14475,13 +14476,13 @@
    "total": 36900000,
    "end": "2026-09-30",
    "accn": "0001227654-26-000098",
-   "total_2024": 30400000,
+   "prior": 30400000,
    "sic": "1400",
    "industry": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
+   "form": "10-K",
    "ticker": "CMP",
    "state": "KS",
-   "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000098/0001227654-26-000098-index.htm",
-   "prior": 30400000
+   "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000098/0001227654-26-000098-index.htm"
   },
   {
    "cik": 1230245,
@@ -14639,13 +14640,13 @@
    "total": 12946000,
    "end": "2026-01-31",
    "accn": "0001261333-26-000021",
-   "total_2024": 24324000,
+   "prior": 24324000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "10-K",
    "ticker": "DOCU",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000021/0001261333-26-000021-index.htm",
-   "prior": 24324000
+   "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000021/0001261333-26-000021-index.htm"
   },
   {
    "cik": 1261654,
@@ -14698,13 +14699,13 @@
    "total": 58692000,
    "end": "2026-06-30",
    "accn": "0001262976-26-000027",
-   "total_2024": 33288000,
+   "prior": 33288000,
    "sic": "2750",
    "industry": "Commercial Printing",
+   "form": "10-K",
    "ticker": "CMPR",
    "state": "L2",
-   "url": "https://www.sec.gov/Archives/edgar/data/1262976/000126297626000027/0001262976-26-000027-index.htm",
-   "prior": 33288000
+   "url": "https://www.sec.gov/Archives/edgar/data/1262976/000126297626000027/0001262976-26-000027-index.htm"
   },
   {
    "cik": 1265131,
@@ -14742,13 +14743,13 @@
    "total": 71800000,
    "end": "2025-12-31",
    "accn": "0001267395-26-000007",
-   "total_2024": 69000000,
+   "prior": 69000000,
    "sic": "6331",
    "industry": "Fire, Marine & Casualty Insurance",
+   "form": "20-F",
    "ticker": "AHL-PD",
    "state": "D0",
-   "url": "https://www.sec.gov/Archives/edgar/data/1267395/000126739526000007/0001267395-26-000007-index.htm",
-   "prior": 69000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1267395/000126739526000007/0001267395-26-000007-index.htm"
   },
   {
    "cik": 1267565,
@@ -14771,13 +14772,13 @@
    "total": 821000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-183379",
-   "total_2024": 370000000,
+   "prior": 370000000,
    "sic": "7389",
    "industry": "Services-Business Services, NEC",
+   "form": "20-F",
    "ticker": "TCOM",
    "state": "U0",
-   "url": "https://www.sec.gov/Archives/edgar/data/1269238/000119312526183379/0001193125-26-183379-index.htm",
-   "prior": 370000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1269238/000119312526183379/0001193125-26-183379-index.htm"
   },
   {
    "cik": 1271833,
@@ -14800,13 +14801,13 @@
    "total": 11857000,
    "end": "2025-12-31",
    "accn": "0001273441-26-000010",
-   "total_2024": 26776000,
+   "prior": 26776000,
    "sic": "1311",
    "industry": "Crude Petroleum & Natural Gas",
+   "form": "10-K",
    "ticker": "GTE",
    "state": "A0",
-   "url": "https://www.sec.gov/Archives/edgar/data/1273441/000127344126000010/0001273441-26-000010-index.htm",
-   "prior": 26776000
+   "url": "https://www.sec.gov/Archives/edgar/data/1273441/000127344126000010/0001273441-26-000010-index.htm"
   },
   {
    "cik": 1273813,
@@ -14829,13 +14830,13 @@
    "total": 171000000,
    "end": "2025-12-31",
    "accn": "0001437749-26-005628",
-   "total_2024": 133300000,
+   "prior": 133300000,
    "sic": "6282",
    "industry": "Investment Advice",
+   "form": "10-K",
    "ticker": "",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1274173/000143774926005628/0001437749-26-005628-index.htm",
-   "prior": 133300000
+   "url": "https://www.sec.gov/Archives/edgar/data/1274173/000143774926005628/0001437749-26-005628-index.htm"
   },
   {
    "cik": 1274494,
@@ -14888,13 +14889,13 @@
    "total": 103000000,
    "end": "2025-12-31",
    "accn": "0001276187-26-000013",
-   "total_2024": 206000000,
+   "prior": 206000000,
    "sic": "4922",
    "industry": "Natural Gas Transmission",
+   "form": "10-K",
    "ticker": "ET",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/0001276187-26-000013-index.htm",
-   "prior": 206000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/0001276187-26-000013-index.htm"
   },
   {
    "cik": 1276520,
@@ -14947,13 +14948,13 @@
    "total": 28141000,
    "end": "2025-12-31",
    "accn": "0001280058-26-000006",
-   "total_2024": 60668000,
+   "prior": 60668000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "10-K",
    "ticker": "BLKB",
    "state": "SC",
-   "url": "https://www.sec.gov/Archives/edgar/data/1280058/000128005826000006/0001280058-26-000006-index.htm",
-   "prior": 60668000
+   "url": "https://www.sec.gov/Archives/edgar/data/1280058/000128005826000006/0001280058-26-000006-index.htm"
   },
   {
    "cik": 1280452,
@@ -14976,13 +14977,13 @@
    "total": 178000000,
    "end": "2025-12-31",
    "accn": "0001281761-26-000019",
-   "total_2024": 64000000,
+   "prior": 64000000,
    "sic": "6021",
    "industry": "National Commercial Banks",
+   "form": "10-K",
    "ticker": "RF",
    "state": "AL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176126000019/0001281761-26-000019-index.htm",
-   "prior": 64000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176126000019/0001281761-26-000019-index.htm"
   },
   {
    "cik": 1282637,
@@ -15050,13 +15051,13 @@
    "total": 161893000,
    "end": "2025-12-28",
    "accn": "0001193125-26-062321",
-   "total_2024": 161039000,
+   "prior": 161039000,
    "sic": "5140",
    "industry": "Wholesale-Groceries & Related Products",
+   "form": "10-K",
    "ticker": "DPZ",
    "state": "MI",
-   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/0001193125-26-062321-index.htm",
-   "prior": 161039000
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/0001193125-26-062321-index.htm"
   },
   {
    "cik": 1287750,
@@ -15064,13 +15065,13 @@
    "total": 163000000,
    "end": "2025-12-31",
    "accn": "0001287750-26-000006",
-   "total_2024": 66000000,
+   "prior": 66000000,
    "sic": "",
    "industry": "",
+   "form": "10-K",
    "ticker": "ARCC",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1287750/000128775026000006/0001287750-26-000006-index.htm",
-   "prior": 66000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1287750/000128775026000006/0001287750-26-000006-index.htm"
   },
   {
    "cik": 1287865,
@@ -15093,13 +15094,13 @@
    "total": 51508000,
    "end": "2026-03-31",
    "accn": "0001628280-26-036900",
-   "total_2024": 40410000,
+   "prior": 40410000,
    "sic": "3690",
    "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "form": "10-K",
    "ticker": "ENS",
    "state": "PA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1289308/000162828026036900/0001628280-26-036900-index.htm",
-   "prior": 40410000
+   "url": "https://www.sec.gov/Archives/edgar/data/1289308/000162828026036900/0001628280-26-036900-index.htm"
   },
   {
    "cik": 1289419,
@@ -15182,13 +15183,13 @@
    "total": 16165360,
    "end": "2026-06-30",
    "accn": "0001493152-26-049364",
-   "total_2024": 10204429,
+   "prior": 10204429,
    "sic": "2834",
    "industry": "Pharmaceutical Preparations",
+   "form": "20-F",
    "ticker": "CUVL",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/0001493152-26-049364-index.htm",
-   "prior": 10204429
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/0001493152-26-049364-index.htm"
   },
   {
    "cik": 1295401,
@@ -15271,13 +15272,13 @@
    "total": 113028000,
    "end": "2025-12-31",
    "accn": "0001104659-26-015365",
-   "total_2024": 71200000,
+   "prior": 71200000,
    "sic": "6798",
    "industry": "Real Estate Investment Trusts",
+   "form": "10-K",
    "ticker": "DLR",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926015365/0001104659-26-015365-index.htm",
-   "prior": 71200000
+   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926015365/0001104659-26-015365-index.htm"
   },
   {
    "cik": 1299709,
@@ -15360,13 +15361,13 @@
    "total": 98000000,
    "end": "2025-12-31",
    "accn": "0001437749-26-004524",
-   "total_2024": 90000000,
+   "prior": 90000000,
    "sic": "2800",
    "industry": "Chemicals & Allied Products",
+   "form": "10-K",
    "ticker": "HUN",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/0001437749-26-004524-index.htm",
-   "prior": 90000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1307954/000143774926004524/0001437749-26-004524-index.htm"
   },
   {
    "cik": 1308208,
@@ -15524,13 +15525,13 @@
    "total": 17400000,
    "end": "2025-12-31",
    "accn": "0001104659-26-022070",
-   "total_2024": 3600000,
+   "prior": 3600000,
    "sic": "4400",
    "industry": "Water Transportation",
+   "form": "10-K",
    "ticker": "",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1318742/000110465926022070/0001104659-26-022070-index.htm",
-   "prior": 3600000
+   "url": "https://www.sec.gov/Archives/edgar/data/1318742/000110465926022070/0001104659-26-022070-index.htm"
   },
   {
    "cik": 1319161,
@@ -15748,13 +15749,13 @@
    "total": 465000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-109289",
-   "total_2024": 505000000,
+   "prior": 505000000,
    "sic": "7370",
    "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "form": "20-F",
    "ticker": "BIDU",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/0001193125-26-109289-index.htm",
-   "prior": 505000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/0001193125-26-109289-index.htm"
   },
   {
    "cik": 1329394,
@@ -15807,13 +15808,13 @@
    "total": 26018000,
    "end": "2025-12-31",
    "accn": "0001193125-26-048855",
-   "total_2024": 22494000,
+   "prior": 22494000,
    "sic": "2611",
    "industry": "Pulp Mills",
+   "form": "10-K",
    "ticker": "MERCQ",
    "state": "A1",
-   "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526048855/0001193125-26-048855-index.htm",
-   "prior": 22494000
+   "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526048855/0001193125-26-048855-index.htm"
   },
   {
    "cik": 1333986,
@@ -15821,13 +15822,13 @@
    "total": 576000000,
    "end": "2025-12-31",
    "accn": "0001333986-26-000012",
-   "total_2024": -38000000,
+   "prior": -38000000,
    "sic": "6411",
    "industry": "Insurance Agents, Brokers & Service",
+   "form": "10-K",
    "ticker": "EQH",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1333986/000133398626000012/0001333986-26-000012-index.htm",
-   "prior": -38000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1333986/000133398626000012/0001333986-26-000012-index.htm"
   },
   {
    "cik": 1334036,
@@ -15895,13 +15896,13 @@
    "total": 276000000,
    "end": "2026-01-02",
    "accn": "0001336920-26-000030",
-   "total_2024": 460000000,
+   "prior": 460000000,
    "sic": "7373",
    "industry": "Services-Computer Integrated Systems Design",
+   "form": "10-K",
    "ticker": "LDOS",
    "state": "VA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692026000030/0001336920-26-000030-index.htm",
-   "prior": 460000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692026000030/0001336920-26-000030-index.htm"
   },
   {
    "cik": 1337117,
@@ -15909,13 +15910,13 @@
    "total": 16711000,
    "end": "2025-12-31",
    "accn": "0001178913-26-002205",
-   "total_2024": 14790000,
+   "prior": 14790000,
    "sic": "5065",
    "industry": "Wholesale-Electronic Parts & Equipment, NEC",
+   "form": "20-F",
    "ticker": "ITRN",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1337117/000117891326002205/0001178913-26-002205-index.htm",
-   "prior": 14790000
+   "url": "https://www.sec.gov/Archives/edgar/data/1337117/000117891326002205/0001178913-26-002205-index.htm"
   },
   {
    "cik": 1337298,
@@ -16013,13 +16014,13 @@
    "total": 29086000,
    "end": "2025-12-31",
    "accn": "0001345126-26-000026",
-   "total_2024": 61889000,
+   "prior": 61889000,
    "sic": "2510",
    "industry": "Household Furniture",
+   "form": "10-K",
    "ticker": "CODI",
    "state": "CT",
-   "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/0001345126-26-000026-index.htm",
-   "prior": 61889000
+   "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/0001345126-26-000026-index.htm"
   },
   {
    "cik": 1350593,
@@ -16177,13 +16178,13 @@
    "total": 295700000,
    "end": "2025-12-31",
    "accn": "0001193125-26-061340",
-   "total_2024": 324900000,
+   "prior": 324900000,
    "sic": "7389",
    "industry": "Services-Business Services, NEC",
+   "form": "10-K",
    "ticker": "WU",
    "state": "CO",
-   "url": "https://www.sec.gov/Archives/edgar/data/1365135/000119312526061340/0001193125-26-061340-index.htm",
-   "prior": 324900000
+   "url": "https://www.sec.gov/Archives/edgar/data/1365135/000119312526061340/0001193125-26-061340-index.htm"
   },
   {
    "cik": 1367644,
@@ -16206,13 +16207,13 @@
    "total": 41000,
    "end": "2025-12-31",
    "accn": "0001104659-26-019215",
-   "total_2024": 60000,
+   "prior": 60000,
    "sic": "4932",
    "industry": "Gas & Other Services Combined",
+   "form": "10-K",
    "ticker": "CLNE",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/0001104659-26-019215-index.htm",
-   "prior": 60000
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/0001104659-26-019215-index.htm"
   },
   {
    "cik": 1368458,
@@ -16250,13 +16251,13 @@
    "total": 71986000,
    "end": "2025-12-31",
    "accn": "0001193125-26-071525",
-   "total_2024": 68451000,
+   "prior": 68451000,
    "sic": "2834",
    "industry": "Pharmaceutical Preparations",
+   "form": "10-K",
    "ticker": "",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1369568/000119312526071525/0001193125-26-071525-index.htm",
-   "prior": 68451000
+   "url": "https://www.sec.gov/Archives/edgar/data/1369568/000119312526071525/0001193125-26-071525-index.htm"
   },
   {
    "cik": 1370637,
@@ -16294,13 +16295,13 @@
    "total": 12510000,
    "end": "2026-01-31",
    "accn": "0001193125-26-098466",
-   "total_2024": 13600000,
+   "prior": 13600000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "10-K",
    "ticker": "BOX",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526098466/0001193125-26-098466-index.htm",
-   "prior": 13600000
+   "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526098466/0001193125-26-098466-index.htm"
   },
   {
    "cik": 1372920,
@@ -16308,13 +16309,13 @@
    "total": 168547000,
    "end": "2026-05-31",
    "accn": "0001193125-26-397192",
-   "total_2024": 147552000,
+   "prior": 147552000,
    "sic": "8200",
    "industry": "Services-Educational Services",
+   "form": "20-F",
    "ticker": "EDU",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/0001193125-26-397192-index.htm",
-   "prior": 147552000
+   "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/0001193125-26-397192-index.htm"
   },
   {
    "cik": 1373670,
@@ -16322,13 +16323,13 @@
    "total": 50111000,
    "end": "2025-12-31",
    "accn": "0001628280-26-033478",
-   "total_2024": 83609000,
+   "prior": 83609000,
    "sic": "1531",
    "industry": "Operative Builders",
+   "form": "10-K/A",
    "ticker": "GRBK",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026033478/0001628280-26-033478-index.htm",
-   "prior": 83609000
+   "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026033478/0001628280-26-033478-index.htm"
   },
   {
    "cik": 1373715,
@@ -16381,13 +16382,13 @@
    "total": 149713000,
    "end": "2025-12-31",
    "accn": "0001104659-26-041976",
-   "total_2024": 113911000,
+   "prior": 113911000,
    "sic": "3674",
    "industry": "Semiconductors & Related Devices",
+   "form": "20-F",
    "ticker": "CSIQ",
    "state": "A6",
-   "url": "https://www.sec.gov/Archives/edgar/data/1375877/000110465926041976/0001104659-26-041976-index.htm",
-   "prior": 113911000
+   "url": "https://www.sec.gov/Archives/edgar/data/1375877/000110465926041976/0001104659-26-041976-index.htm"
   },
   {
    "cik": 1378789,
@@ -16410,13 +16411,13 @@
    "total": 11600000,
    "end": "2025-12-31",
    "accn": "0001379041-26-000011",
-   "total_2024": 31000000,
+   "prior": 31000000,
    "sic": "6331",
    "industry": "Fire, Marine & Casualty Insurance",
+   "form": "10-K",
    "ticker": "EIG",
    "state": "NV",
-   "url": "https://www.sec.gov/Archives/edgar/data/1379041/000137904126000011/0001379041-26-000011-index.htm",
-   "prior": 31000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1379041/000137904126000011/0001379041-26-000011-index.htm"
   },
   {
    "cik": 1381197,
@@ -16424,13 +16425,13 @@
    "total": 316000000,
    "end": "2025-12-31",
    "accn": "0001381197-26-000062",
-   "total_2024": 279000000,
+   "prior": 279000000,
    "sic": "6211",
    "industry": "Security Brokers, Dealers & Flotation Companies",
+   "form": "10-K",
    "ticker": "IBKR",
    "state": "CT",
-   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/0001381197-26-000062-index.htm",
-   "prior": 279000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/0001381197-26-000062-index.htm"
   },
   {
    "cik": 1381640,
@@ -16453,13 +16454,13 @@
    "total": 24794000,
    "end": "2026-09-30",
    "accn": "0001381668-26-000050",
-   "total_2024": 16480000,
+   "prior": 16480000,
    "sic": "6035",
    "industry": "Savings Institution, Federally Chartered",
+   "form": "10-K",
    "ticker": "TFSL",
    "state": "OH",
-   "url": "https://www.sec.gov/Archives/edgar/data/1381668/000138166826000050/0001381668-26-000050-index.htm",
-   "prior": 16480000
+   "url": "https://www.sec.gov/Archives/edgar/data/1381668/000138166826000050/0001381668-26-000050-index.htm"
   },
   {
    "cik": 1383312,
@@ -16497,13 +16498,13 @@
    "total": 454000000,
    "end": "2026-09-25",
    "accn": "0001104659-26-124497",
-   "total_2024": 276000000,
+   "prior": 276000000,
    "sic": "5065",
    "industry": "Wholesale-Electronic Parts & Equipment, NEC",
+   "form": "10-K",
    "ticker": "TEL",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1385157/000110465926124497/0001104659-26-124497-index.htm",
-   "prior": 276000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1385157/000110465926124497/0001104659-26-124497-index.htm"
   },
   {
    "cik": 1385280,
@@ -16541,13 +16542,13 @@
    "total": 24300000,
    "end": "2025-12-31",
    "accn": "0001193125-26-059296",
-   "total_2024": 16700000,
+   "prior": 16700000,
    "sic": "4922",
    "industry": "Natural Gas Transmission",
+   "form": "10-K",
    "ticker": "TRGP",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526059296/0001193125-26-059296-index.htm",
-   "prior": 16700000
+   "url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526059296/0001193125-26-059296-index.htm"
   },
   {
    "cik": 1390777,
@@ -16570,13 +16571,13 @@
    "total": 25000,
    "end": "2025-12-31",
    "accn": "0001392380-26-000006",
-   "total_2024": 14000,
+   "prior": 14000,
    "sic": "2860",
    "industry": "Industrial Organic Chemicals",
+   "form": "10-K",
    "ticker": "GEVO",
    "state": "CO",
-   "url": "https://www.sec.gov/Archives/edgar/data/1392380/000139238026000006/0001392380-26-000006-index.htm",
-   "prior": 14000
+   "url": "https://www.sec.gov/Archives/edgar/data/1392380/000139238026000006/0001392380-26-000006-index.htm"
   },
   {
    "cik": 1393052,
@@ -16689,13 +16690,13 @@
    "total": 143645000,
    "end": "2025-12-31",
    "accn": "0001398659-26-000004",
-   "total_2024": 113629000,
+   "prior": 113629000,
    "sic": "8742",
    "industry": "Services-Management Consulting Services",
+   "form": "10-K",
    "ticker": "G",
    "state": "D0",
-   "url": "https://www.sec.gov/Archives/edgar/data/1398659/000139865926000004/0001398659-26-000004-index.htm",
-   "prior": 113629000
+   "url": "https://www.sec.gov/Archives/edgar/data/1398659/000139865926000004/0001398659-26-000004-index.htm"
   },
   {
    "cik": 1400810,
@@ -16793,13 +16794,13 @@
    "total": 19311000,
    "end": "2025-12-31",
    "accn": "0001193125-26-046646",
-   "total_2024": 12187000,
+   "prior": 12187000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "10-K",
    "ticker": "HUBS",
    "state": "MA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/0001193125-26-046646-index.htm",
-   "prior": 12187000
+   "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/0001193125-26-046646-index.htm"
   },
   {
    "cik": 1404912,
@@ -16822,13 +16823,13 @@
    "total": 39100000,
    "end": "2026-09-30",
    "accn": "0001628280-26-074699",
-   "total_2024": 30800000,
+   "prior": 30800000,
    "sic": "6500",
    "industry": "Real Estate",
+   "form": "10-K",
    "ticker": "FOR",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/0001628280-26-074699-index.htm",
-   "prior": 30800000
+   "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/0001628280-26-074699-index.htm"
   },
   {
    "cik": 1408075,
@@ -16881,13 +16882,13 @@
    "total": 29405000,
    "end": "2026-06-26",
    "accn": "0001408710-26-000028",
-   "total_2024": 24302000,
+   "prior": 24302000,
    "sic": "3661",
    "industry": "Telephone & Telegraph Apparatus",
+   "form": "10-K",
    "ticker": "FN",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000028/0001408710-26-000028-index.htm",
-   "prior": 24302000
+   "url": "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000028/0001408710-26-000028-index.htm"
   },
   {
    "cik": 1410636,
@@ -16925,13 +16926,13 @@
    "total": 581000000,
    "end": "2025-12-31",
    "accn": "0001413447-26-000008",
-   "total_2024": 867000000,
+   "prior": 867000000,
    "sic": "3674",
    "industry": "Semiconductors & Related Devices",
+   "form": "10-K",
    "ticker": "NXPI",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/0001413447-26-000008-index.htm",
-   "prior": 867000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/0001413447-26-000008-index.htm"
   },
   {
    "cik": 1415404,
@@ -16939,13 +16940,13 @@
    "total": 34011000,
    "end": "2025-12-31",
    "accn": "0001104659-26-021817",
-   "total_2024": -11675000,
+   "prior": -11675000,
    "sic": "4899",
    "industry": "Communications Services, NEC",
+   "form": "10-K",
    "ticker": "ECHO",
    "state": "CO",
-   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926021817/0001104659-26-021817-index.htm",
-   "prior": -11675000
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926021817/0001104659-26-021817-index.htm"
   },
   {
    "cik": 1417398,
@@ -16953,13 +16954,13 @@
    "total": 67900000,
    "end": "2025-09-30",
    "accn": "0001628280-25-053207",
-   "total_2024": 115800000,
+   "prior": 115800000,
    "sic": "3990",
    "industry": "Miscellaneous Manufacturing Industries",
+   "form": "10-K",
    "ticker": "",
    "state": "IN",
-   "url": "https://www.sec.gov/Archives/edgar/data/1417398/000162828025053207/0001628280-25-053207-index.htm",
-   "prior": 115800000
+   "url": "https://www.sec.gov/Archives/edgar/data/1417398/000162828025053207/0001628280-25-053207-index.htm"
   },
   {
    "cik": 1418076,
@@ -16967,13 +16968,13 @@
    "total": 63329000,
    "end": "2025-12-31",
    "accn": "0001193125-26-066979",
-   "total_2024": 67518000,
+   "prior": 67518000,
    "sic": "",
    "industry": "",
+   "form": "10-K",
    "ticker": "SLRC",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1418076/000119312526066979/0001193125-26-066979-index.htm",
-   "prior": 67518000
+   "url": "https://www.sec.gov/Archives/edgar/data/1418076/000119312526066979/0001193125-26-066979-index.htm"
   },
   {
    "cik": 1418135,
@@ -17011,13 +17012,13 @@
    "total": 31788000,
    "end": "2025-12-31",
    "accn": "0001178913-26-001595",
-   "total_2024": 17004000,
+   "prior": 17004000,
    "sic": "3674",
    "industry": "Semiconductors & Related Devices",
+   "form": "10-K/A",
    "ticker": "SEDG",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891326001595/0001178913-26-001595-index.htm",
-   "prior": 17004000
+   "url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891326001595/0001178913-26-001595-index.htm"
   },
   {
    "cik": 1420800,
@@ -17040,13 +17041,13 @@
    "total": 25000000,
    "end": "2025-12-31",
    "accn": "0001628280-26-011734",
-   "total_2024": 27000000,
+   "prior": 27000000,
    "sic": "",
    "industry": "",
+   "form": "10-K",
    "ticker": "FSK",
    "state": "PA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1422183/000162828026011734/0001628280-26-011734-index.htm",
-   "prior": 27000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1422183/000162828026011734/0001628280-26-011734-index.htm"
   },
   {
    "cik": 1423221,
@@ -17414,13 +17415,13 @@
    "total": 20450000,
    "end": "2025-12-31",
    "accn": "0001463101-26-000013",
-   "total_2024": 32660000,
+   "prior": 32660000,
    "sic": "3674",
    "industry": "Semiconductors & Related Devices",
+   "form": "10-K",
    "ticker": "ENPH",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000013/0001463101-26-000013-index.htm",
-   "prior": 32660000
+   "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000013/0001463101-26-000013-index.htm"
   },
   {
    "cik": 1465740,
@@ -17443,13 +17444,13 @@
    "total": 647100000,
    "end": "2025-12-31",
    "accn": "0001628280-26-005731",
-   "total_2024": 717200000,
+   "prior": 717200000,
    "sic": "3822",
    "industry": "Auto Controls For Regulating Residential & Comml Environments",
+   "form": "10-K",
    "ticker": "TT",
    "state": "L2",
-   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026005731/0001628280-26-005731-index.htm",
-   "prior": 717200000
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026005731/0001628280-26-005731-index.htm"
   },
   {
    "cik": 1466593,
@@ -17532,13 +17533,13 @@
    "total": 12620000,
    "end": "2025-12-31",
    "accn": "0001437749-26-005352",
-   "total_2024": 26251000,
+   "prior": 26251000,
    "sic": "8082",
    "industry": "Services-Home Health Care Services",
+   "form": "10-K",
    "ticker": "ADUS",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1468328/000143774926005352/0001437749-26-005352-index.htm",
-   "prior": 26251000
+   "url": "https://www.sec.gov/Archives/edgar/data/1468328/000143774926005352/0001437749-26-005352-index.htm"
   },
   {
    "cik": 1471265,
@@ -17576,13 +17577,13 @@
    "total": 32519000,
    "end": "2026-02-01",
    "accn": "0001474432-26-000027",
-   "total_2024": 38082000,
+   "prior": 38082000,
    "sic": "3572",
    "industry": "Computer Storage Devices",
+   "form": "10-K",
    "ticker": "P",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000027/0001474432-26-000027-index.htm",
-   "prior": 38082000
+   "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000027/0001474432-26-000027-index.htm"
   },
   {
    "cik": 1474735,
@@ -17665,13 +17666,13 @@
    "total": 149323000,
    "end": "2025-12-31",
    "accn": "0001104659-26-050737",
-   "total_2024": 231225000,
+   "prior": 231225000,
    "sic": "3674",
    "industry": "Semiconductors & Related Devices",
+   "form": "20-F",
    "ticker": "JKS",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1481513/000110465926050737/0001104659-26-050737-index.htm",
-   "prior": 231225000
+   "url": "https://www.sec.gov/Archives/edgar/data/1481513/000110465926050737/0001104659-26-050737-index.htm"
   },
   {
    "cik": 1482981,
@@ -17694,13 +17695,13 @@
    "total": 233000000,
    "end": "2025-12-31",
    "accn": "0001104659-26-048058",
-   "total_2024": 179000000,
+   "prior": 179000000,
    "sic": "7011",
    "industry": "Hotels & Motels",
+   "form": "20-F",
    "ticker": "HTHT",
    "state": "F4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1483994/000110465926048058/0001104659-26-048058-index.htm",
-   "prior": 179000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1483994/000110465926048058/0001104659-26-048058-index.htm"
   },
   {
    "cik": 1486159,
@@ -17903,13 +17904,13 @@
    "total": 26807000,
    "end": "2025-12-31",
    "accn": "0001104659-26-050892",
-   "total_2024": 27903000,
+   "prior": 27903000,
    "sic": "6282",
    "industry": "Investment Advice",
+   "form": "20-F",
    "ticker": "NOAH",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1499543/000110465926050892/0001104659-26-050892-index.htm",
-   "prior": 27903000
+   "url": "https://www.sec.gov/Archives/edgar/data/1499543/000110465926050892/0001104659-26-050892-index.htm"
   },
   {
    "cik": 1499620,
@@ -17917,13 +17918,13 @@
    "total": 72382000,
    "end": "2026-02-28",
    "accn": "0001104659-26-073410",
-   "total_2024": 18882000,
+   "prior": 18882000,
    "sic": "8200",
    "industry": "Services-Educational Services",
+   "form": "20-F",
    "ticker": "TAL",
    "state": "F4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/0001104659-26-073410-index.htm",
-   "prior": 18882000
+   "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/0001104659-26-073410-index.htm"
   },
   {
    "cik": 1501585,
@@ -17976,13 +17977,13 @@
    "total": 47000000,
    "end": "2025-12-31",
    "accn": "0001506307-26-000011",
-   "total_2024": 33000000,
+   "prior": 33000000,
    "sic": "4922",
    "industry": "Natural Gas Transmission",
+   "form": "10-K",
    "ticker": "KMI",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000011/0001506307-26-000011-index.htm",
-   "prior": 33000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000011/0001506307-26-000011-index.htm"
   },
   {
    "cik": 1507079,
@@ -18005,13 +18006,13 @@
    "total": 60388000,
    "end": "2025-12-31",
    "accn": "0001104659-26-044361",
-   "total_2024": 29030000,
+   "prior": 29030000,
    "sic": "7370",
    "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "form": "20-F",
    "ticker": "VNET",
    "state": "F4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1508475/000110465926044361/0001104659-26-044361-index.htm",
-   "prior": 29030000
+   "url": "https://www.sec.gov/Archives/edgar/data/1508475/000110465926044361/0001104659-26-044361-index.htm"
   },
   {
    "cik": 1508478,
@@ -18019,13 +18020,13 @@
    "total": 116141000,
    "end": "2025-12-31",
    "accn": "0001628280-26-028950",
-   "total_2024": 120847000,
+   "prior": 120847000,
    "sic": "5812",
    "industry": "Retail-Eating  Places",
+   "form": "20-F",
    "ticker": "ARCO",
    "state": "X3",
-   "url": "https://www.sec.gov/Archives/edgar/data/1508478/000162828026028950/0001628280-26-028950-index.htm",
-   "prior": 120847000
+   "url": "https://www.sec.gov/Archives/edgar/data/1508478/000162828026028950/0001628280-26-028950-index.htm"
   },
   {
    "cik": 1509991,
@@ -18033,13 +18034,13 @@
    "total": 111058000,
    "end": "2025-12-31",
    "accn": "0001509991-26-000017",
-   "total_2024": 281005000,
+   "prior": 281005000,
    "sic": "1311",
    "industry": "Crude Petroleum & Natural Gas",
+   "form": "10-K",
    "ticker": "KOS",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1509991/000150999126000017/0001509991-26-000017-index.htm",
-   "prior": 281005000
+   "url": "https://www.sec.gov/Archives/edgar/data/1509991/000150999126000017/0001509991-26-000017-index.htm"
   },
   {
    "cik": 1510295,
@@ -18092,13 +18093,13 @@
    "total": 18600000,
    "end": "2025-12-31",
    "accn": "0001104659-26-022067",
-   "total_2024": 4600000,
+   "prior": 4600000,
    "sic": "4400",
    "industry": "Water Transportation",
+   "form": "10-K",
    "ticker": "NCLH",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1513761/000110465926022067/0001104659-26-022067-index.htm",
-   "prior": 4600000
+   "url": "https://www.sec.gov/Archives/edgar/data/1513761/000110465926022067/0001104659-26-022067-index.htm"
   },
   {
    "cik": 1514705,
@@ -18256,13 +18257,13 @@
    "total": 79000000,
    "end": "2025-12-27",
    "accn": "0001193125-26-063960",
-   "total_2024": 152300000,
+   "prior": 152300000,
    "sic": "2430",
    "industry": "Millwood, Veneer, Plywood, & Structural Wood Members",
+   "form": "10-K",
    "ticker": "FBIN",
    "state": "IL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1519751/000119312526063960/0001193125-26-063960-index.htm",
-   "prior": 152300000
+   "url": "https://www.sec.gov/Archives/edgar/data/1519751/000119312526063960/0001193125-26-063960-index.htm"
   },
   {
    "cik": 1520006,
@@ -18315,13 +18316,13 @@
    "total": 255000000,
    "end": "2025-12-31",
    "accn": "0001521332-26-000009",
-   "total_2024": 249000000,
+   "prior": 249000000,
    "sic": "3714",
    "industry": "Motor Vehicle Parts & Accessories",
+   "form": "10-K",
    "ticker": "APTV",
    "state": "V8",
-   "url": "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000009/0001521332-26-000009-index.htm",
-   "prior": 249000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000009/0001521332-26-000009-index.htm"
   },
   {
    "cik": 1524358,
@@ -18359,13 +18360,13 @@
    "total": 26718000,
    "end": "2025-12-31",
    "accn": "0001525221-26-000013",
-   "total_2024": 20781000,
+   "prior": 20781000,
    "sic": "4522",
    "industry": "Air Transportation, Nonscheduled",
+   "form": "10-K",
    "ticker": "VTOL",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1525221/000152522126000013/0001525221-26-000013-index.htm",
-   "prior": 20781000
+   "url": "https://www.sec.gov/Archives/edgar/data/1525221/000152522126000013/0001525221-26-000013-index.htm"
   },
   {
    "cik": 1525769,
@@ -18448,13 +18449,13 @@
    "total": 26875000,
    "end": "2025-12-31",
    "accn": "0001193125-26-155932",
-   "total_2024": 22902000,
+   "prior": 22902000,
    "sic": "7374",
    "industry": "Services-Computer Processing & Data Preparation",
+   "form": "20-F",
    "ticker": "ATHM",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1527636/000119312526155932/0001193125-26-155932-index.htm",
-   "prior": 22902000
+   "url": "https://www.sec.gov/Archives/edgar/data/1527636/000119312526155932/0001193125-26-155932-index.htm"
   },
   {
    "cik": 1528396,
@@ -18492,13 +18493,13 @@
    "total": 349359000,
    "end": "2025-12-31",
    "accn": "0001104659-26-044015",
-   "total_2024": 297219000,
+   "prior": 297219000,
    "sic": "5961",
    "industry": "Retail-Catalog & Mail-Order Houses",
+   "form": "20-F",
    "ticker": "VIPS",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1529192/000110465926044015/0001104659-26-044015-index.htm",
-   "prior": 297219000
+   "url": "https://www.sec.gov/Archives/edgar/data/1529192/000110465926044015/0001104659-26-044015-index.htm"
   },
   {
    "cik": 1530238,
@@ -18566,13 +18567,13 @@
    "total": 15295000,
    "end": "2025-12-31",
    "accn": "0001104659-26-027706",
-   "total_2024": 18002000,
+   "prior": 18002000,
    "sic": "6029",
    "industry": "Commercial Banks, NEC",
+   "form": "10-K",
    "ticker": "ESQ",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1531031/000110465926027706/0001104659-26-027706-index.htm",
-   "prior": 18002000
+   "url": "https://www.sec.gov/Archives/edgar/data/1531031/000110465926027706/0001104659-26-027706-index.htm"
   },
   {
    "cik": 1531152,
@@ -18640,13 +18641,13 @@
    "total": 15000000,
    "end": "2025-12-31",
    "accn": "0001535929-26-000043",
-   "total_2024": 9000000,
+   "prior": 9000000,
    "sic": "6311",
    "industry": "Life Insurance",
+   "form": "10-K",
    "ticker": "VOYA",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000043/0001535929-26-000043-index.htm",
-   "prior": 9000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000043/0001535929-26-000043-index.htm"
   },
   {
    "cik": 1538263,
@@ -18759,13 +18760,13 @@
    "total": 1244000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-157870",
-   "total_2024": 1207000000,
+   "prior": 1207000000,
    "sic": "5990",
    "industry": "Retail-Retail Stores, NEC",
+   "form": "20-F",
    "ticker": "JD",
    "state": "F4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1549802/000119312526157870/0001193125-26-157870-index.htm",
-   "prior": 1207000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1549802/000119312526157870/0001193125-26-157870-index.htm"
   },
   {
    "cik": 1551152,
@@ -19073,13 +19074,13 @@
    "total": 24780000,
    "end": "2026-01-31",
    "accn": "0001569345-26-000015",
-   "total_2024": 11010000,
+   "prior": 11010000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "10-K",
    "ticker": "CXM",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000015/0001569345-26-000015-index.htm",
-   "prior": 11010000
+   "url": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000015/0001569345-26-000015-index.htm"
   },
   {
    "cik": 1570585,
@@ -19087,13 +19088,13 @@
    "total": 199800000,
    "end": "2025-12-31",
    "accn": "0001570585-26-000014",
-   "total_2024": 196500000,
+   "prior": 196500000,
    "sic": "4841",
    "industry": "Cable & Other Pay Television Services",
+   "form": "10-K",
    "ticker": "LBTYA",
    "state": "D0",
-   "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000014/0001570585-26-000014-index.htm",
-   "prior": 196500000
+   "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000014/0001570585-26-000014-index.htm"
   },
   {
    "cik": 1570827,
@@ -19191,13 +19192,13 @@
    "total": 54549000,
    "end": "2025-12-31",
    "accn": "0001437749-26-004727",
-   "total_2024": 39250000,
+   "prior": 39250000,
    "sic": "1389",
    "industry": "Oil & Gas Field Services, NEC",
+   "form": "10-K",
    "ticker": "",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1575828/000143774926004727/0001437749-26-004727-index.htm",
-   "prior": 39250000
+   "url": "https://www.sec.gov/Archives/edgar/data/1575828/000143774926004727/0001437749-26-004727-index.htm"
   },
   {
    "cik": 1576018,
@@ -19235,13 +19236,13 @@
    "total": 1286000,
    "end": "2026-06-30",
    "accn": "0001493152-26-042497",
-   "total_2024": null,
+   "prior": null,
    "sic": "1400",
    "industry": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
+   "form": "10-K",
    "ticker": "ABAT",
    "state": "NV",
-   "url": "https://www.sec.gov/Archives/edgar/data/1576873/000149315226042497/0001493152-26-042497-index.htm",
-   "prior": null
+   "url": "https://www.sec.gov/Archives/edgar/data/1576873/000149315226042497/0001493152-26-042497-index.htm"
   },
   {
    "cik": 1576940,
@@ -19279,13 +19280,13 @@
    "total": 121200000,
    "end": "2025-12-31",
    "accn": "0001579241-26-000007",
-   "total_2024": 158300000,
+   "prior": 158300000,
    "sic": "7381",
    "industry": "Services-Detective, Guard & Armored Car Services",
+   "form": "10-K",
    "ticker": "ALLE",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1579241/000157924126000007/0001579241-26-000007-index.htm",
-   "prior": 158300000
+   "url": "https://www.sec.gov/Archives/edgar/data/1579241/000157924126000007/0001579241-26-000007-index.htm"
   },
   {
    "cik": 1579298,
@@ -19308,13 +19309,13 @@
    "total": 10611000,
    "end": "2025-12-31",
    "accn": "0001579684-26-000010",
-   "total_2024": 10115000,
+   "prior": 10115000,
    "sic": "2711",
    "industry": "Newspapers: Publishing or  Publishing & Printing",
+   "form": "10-K",
    "ticker": "TDAY",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1579684/000157968426000010/0001579684-26-000010-index.htm",
-   "prior": 10115000
+   "url": "https://www.sec.gov/Archives/edgar/data/1579684/000157968426000010/0001579684-26-000010-index.htm"
   },
   {
    "cik": 1579878,
@@ -19382,13 +19383,13 @@
    "total": 98000000,
    "end": "2025-12-31",
    "accn": "0001581990-26-000012",
-   "total_2024": 269000000,
+   "prior": 269000000,
    "sic": "4610",
    "industry": "Pipe Lines (No Natural Gas)",
+   "form": "10-K",
    "ticker": "PAGP",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1581990/000158199026000012/0001581990-26-000012-index.htm",
-   "prior": 269000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1581990/000158199026000012/0001581990-26-000012-index.htm"
   },
   {
    "cik": 1583107,
@@ -19515,13 +19516,13 @@
    "total": 15661000,
    "end": "2025-12-31",
    "accn": "0001628280-26-012940",
-   "total_2024": 5655000,
+   "prior": 5655000,
    "sic": "7350",
    "industry": "Services-Miscellaneous Equipment Rental & Leasing",
+   "form": "10-K",
    "ticker": "FTAI",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1590364/000162828026012940/0001628280-26-012940-index.htm",
-   "prior": 5655000
+   "url": "https://www.sec.gov/Archives/edgar/data/1590364/000162828026012940/0001628280-26-012940-index.htm"
   },
   {
    "cik": 1590584,
@@ -19529,13 +19530,13 @@
    "total": 33560000,
    "end": "2025-12-31",
    "accn": "0001590584-26-000021",
-   "total_2024": 12274000,
+   "prior": 12274000,
    "sic": "7000",
    "industry": "Hotels, Rooming Houses, Camps & Other Lodging Places",
+   "form": "10-K",
    "ticker": "CVEO",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1590584/000159058426000021/0001590584-26-000021-index.htm",
-   "prior": 12274000
+   "url": "https://www.sec.gov/Archives/edgar/data/1590584/000159058426000021/0001590584-26-000021-index.htm"
   },
   {
    "cik": 1590714,
@@ -19573,13 +19574,13 @@
    "total": 78100000,
    "end": "2025-12-31",
    "accn": "0001193125-26-059372",
-   "total_2024": 134800000,
+   "prior": 134800000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "10-K",
    "ticker": "PAYC",
    "state": "OK",
-   "url": "https://www.sec.gov/Archives/edgar/data/1590955/000119312526059372/0001193125-26-059372-index.htm",
-   "prior": 134800000
+   "url": "https://www.sec.gov/Archives/edgar/data/1590955/000119312526059372/0001193125-26-059372-index.htm"
   },
   {
    "cik": 1591588,
@@ -19587,13 +19588,13 @@
    "total": 26212000,
    "end": "2026-06-30",
    "accn": "0001193125-26-386799",
-   "total_2024": 9900000,
+   "prior": 9900000,
    "sic": "5094",
    "industry": "Wholesale-Jewelry, Watches, Precious Stones & Metals",
+   "form": "10-K",
    "ticker": "GOLD",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1591588/000119312526386799/0001193125-26-386799-index.htm",
-   "prior": 9900000
+   "url": "https://www.sec.gov/Archives/edgar/data/1591588/000119312526386799/0001193125-26-386799-index.htm"
   },
   {
    "cik": 1591698,
@@ -19631,13 +19632,13 @@
    "total": 16469000,
    "end": "2025-12-31",
    "accn": "0001593275-26-000021",
-   "total_2024": 10662000,
+   "prior": 10662000,
    "sic": "6331",
    "industry": "Fire, Marine & Casualty Insurance",
+   "form": "10-K",
    "ticker": "HG",
    "state": "D0",
-   "url": "https://www.sec.gov/Archives/edgar/data/1593275/000159327526000021/0001593275-26-000021-index.htm",
-   "prior": 10662000
+   "url": "https://www.sec.gov/Archives/edgar/data/1593275/000159327526000021/0001593275-26-000021-index.htm"
   },
   {
    "cik": 1593538,
@@ -19675,13 +19676,13 @@
    "total": 94416000,
    "end": "2025-12-31",
    "accn": "0001104659-26-047217",
-   "total_2024": 119701000,
+   "prior": 119701000,
    "sic": "7370",
    "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "form": "20-F",
    "ticker": "WB",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1595761/000110465926047217/0001104659-26-047217-index.htm",
-   "prior": 119701000
+   "url": "https://www.sec.gov/Archives/edgar/data/1595761/000110465926047217/0001104659-26-047217-index.htm"
   },
   {
    "cik": 1596532,
@@ -19779,13 +19780,13 @@
    "total": 710000000,
    "end": "2025-12-31",
    "accn": "0001601712-26-000006",
-   "total_2024": 1087000000,
+   "prior": 1087000000,
    "sic": "6199",
    "industry": "Finance Services",
+   "form": "10-K",
    "ticker": "SYF",
    "state": "CT",
-   "url": "https://www.sec.gov/Archives/edgar/data/1601712/000160171226000006/0001601712-26-000006-index.htm",
-   "prior": 1087000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1601712/000160171226000006/0001601712-26-000006-index.htm"
   },
   {
    "cik": 1603145,
@@ -19793,13 +19794,13 @@
    "total": 45000000,
    "end": "2025-12-31",
    "accn": "0001603145-26-000007",
-   "total_2024": 47000000,
+   "prior": 47000000,
    "sic": "4911",
    "industry": "Electric Services",
+   "form": "10-K",
    "ticker": "XIFR",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1603145/000160314526000007/0001603145-26-000007-index.htm",
-   "prior": 47000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1603145/000160314526000007/0001603145-26-000007-index.htm"
   },
   {
    "cik": 1603923,
@@ -19807,13 +19808,13 @@
    "total": 157000000,
    "end": "2025-12-31",
    "accn": "0001603923-26-000014",
-   "total_2024": 168000000,
+   "prior": 168000000,
    "sic": "3533",
    "industry": "Oil & Gas Field Machinery & Equipment",
+   "form": "10-K",
    "ticker": "WFRD",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1603923/000160392326000014/0001603923-26-000014-index.htm",
-   "prior": 168000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1603923/000160392326000014/0001603923-26-000014-index.htm"
   },
   {
    "cik": 1604028,
@@ -19881,13 +19882,13 @@
    "total": 36000000,
    "end": "2025-12-31",
    "accn": "0001609253-26-000051",
-   "total_2024": 105000000,
+   "prior": 105000000,
    "sic": "1311",
    "industry": "Crude Petroleum & Natural Gas",
+   "form": "10-K",
    "ticker": "CRC",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1609253/000160925326000051/0001609253-26-000051-index.htm",
-   "prior": 105000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1609253/000160925326000051/0001609253-26-000051-index.htm"
   },
   {
    "cik": 1609711,
@@ -19910,13 +19911,13 @@
    "total": 41200000,
    "end": "2025-12-31",
    "accn": "0001628280-26-008601",
-   "total_2024": 47300000,
+   "prior": 47300000,
    "sic": "2890",
    "industry": "Miscellaneous Chemical Products",
+   "form": "10-K",
    "ticker": "OEC",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1609804/000162828026008601/0001628280-26-008601-index.htm",
-   "prior": 47300000
+   "url": "https://www.sec.gov/Archives/edgar/data/1609804/000162828026008601/0001628280-26-008601-index.htm"
   },
   {
    "cik": 1610250,
@@ -19939,13 +19940,13 @@
    "total": 109814000,
    "end": "2025-12-31",
    "accn": "0001193125-26-183444",
-   "total_2024": 79396000,
+   "prior": 79396000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "20-F",
    "ticker": "MOMO",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1610601/000119312526183444/0001193125-26-183444-index.htm",
-   "prior": 79396000
+   "url": "https://www.sec.gov/Archives/edgar/data/1610601/000119312526183444/0001193125-26-183444-index.htm"
   },
   {
    "cik": 1611983,
@@ -19998,13 +19999,13 @@
    "total": 107000000,
    "end": "2025-12-31",
    "accn": "0001628280-26-008008",
-   "total_2024": 131000000,
+   "prior": 131000000,
    "sic": "2851",
    "industry": "Paints, Varnishes, Lacquers, Enamels & Allied Prods",
+   "form": "10-K",
    "ticker": "AXTA",
    "state": "PA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1616862/000162828026008008/0001628280-26-008008-index.htm",
-   "prior": 131000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1616862/000162828026008008/0001628280-26-008008-index.htm"
   },
   {
    "cik": 1618732,
@@ -20012,13 +20013,13 @@
    "total": 30274000,
    "end": "2026-07-31",
    "accn": "0001193125-26-394793",
-   "total_2024": 32537000,
+   "prior": 32537000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "10-K",
    "ticker": "NTNX",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1618732/000119312526394793/0001193125-26-394793-index.htm",
-   "prior": 32537000
+   "url": "https://www.sec.gov/Archives/edgar/data/1618732/000119312526394793/0001193125-26-394793-index.htm"
   },
   {
    "cik": 1618755,
@@ -20026,13 +20027,13 @@
    "total": 450000000,
    "end": "2025-12-31",
    "accn": "0001618755-26-000009",
-   "total_2024": 293000000,
+   "prior": 293000000,
    "sic": "5812",
    "industry": "Retail-Eating  Places",
+   "form": "10-K",
    "ticker": "QSP",
    "state": "A6",
-   "url": "https://www.sec.gov/Archives/edgar/data/1618755/000161875526000009/0001618755-26-000009-index.htm",
-   "prior": 293000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1618755/000161875526000009/0001618755-26-000009-index.htm"
   },
   {
    "cik": 1618756,
@@ -20040,13 +20041,13 @@
    "total": 450000000,
    "end": "2025-12-31",
    "accn": "0001618756-26-000017",
-   "total_2024": 293000000,
+   "prior": 293000000,
    "sic": "5812",
    "industry": "Retail-Eating  Places",
+   "form": "10-K",
    "ticker": "QSR",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1618756/000161875626000017/0001618756-26-000017-index.htm",
-   "prior": 293000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1618756/000161875626000017/0001618756-26-000017-index.htm"
   },
   {
    "cik": 1619762,
@@ -20054,13 +20055,13 @@
    "total": 220000000,
    "end": "2025-12-31",
    "accn": "0001628280-26-011083",
-   "total_2024": 241000000,
+   "prior": 241000000,
    "sic": "7990",
    "industry": "Services-Miscellaneous Amusement & Recreation",
+   "form": "20-F",
    "ticker": "BRSL",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1619762/000162828026011083/0001628280-26-011083-index.htm",
-   "prior": 241000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1619762/000162828026011083/0001628280-26-011083-index.htm"
   },
   {
    "cik": 1622536,
@@ -20113,13 +20114,13 @@
    "total": 15100000,
    "end": "2025-12-31",
    "accn": "0001625278-26-000014",
-   "total_2024": 16000000,
+   "prior": 16000000,
    "sic": "7374",
    "industry": "Services-Computer Processing & Data Preparation",
+   "form": "10-K",
    "ticker": "NRDS",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1625278/000162527826000014/0001625278-26-000014-index.htm",
-   "prior": 16000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1625278/000162527826000014/0001625278-26-000014-index.htm"
   },
   {
    "cik": 1625297,
@@ -20142,13 +20143,13 @@
    "total": 44417000,
    "end": "2025-12-31",
    "accn": "0001193125-26-076969",
-   "total_2024": 36082000,
+   "prior": 36082000,
    "sic": "6282",
    "industry": "Investment Advice",
+   "form": "10-K",
    "ticker": "PJT",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1626115/000119312526076969/0001193125-26-076969-index.htm",
-   "prior": 36082000
+   "url": "https://www.sec.gov/Archives/edgar/data/1626115/000119312526076969/0001193125-26-076969-index.htm"
   },
   {
    "cik": 1627223,
@@ -20156,13 +20157,13 @@
    "total": 74000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-065201",
-   "total_2024": 82000000,
+   "prior": 82000000,
    "sic": "2800",
    "industry": "Chemicals & Allied Products",
+   "form": "10-K",
    "ticker": "CC",
    "state": "DE",
-   "url": "https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/0001193125-26-065201-index.htm",
-   "prior": 82000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/0001193125-26-065201-index.htm"
   },
   {
    "cik": 1627475,
@@ -20215,13 +20216,13 @@
    "total": 37805000,
    "end": "2025-12-31",
    "accn": "0001213900-26-049159",
-   "total_2024": 19192000,
+   "prior": 19192000,
    "sic": "6199",
    "industry": "Finance Services",
+   "form": "20-F",
    "ticker": "YRD",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1631761/000121390026049159/0001213900-26-049159-index.htm",
-   "prior": 19192000
+   "url": "https://www.sec.gov/Archives/edgar/data/1631761/000121390026049159/0001213900-26-049159-index.htm"
   },
   {
    "cik": 1632127,
@@ -20364,13 +20365,13 @@
    "total": 26700000,
    "end": "2025-12-31",
    "accn": "0001628280-26-015356",
-   "total_2024": 5600000,
+   "prior": 5600000,
    "sic": "6331",
    "industry": "Fire, Marine & Casualty Insurance",
+   "form": "20-F",
    "ticker": "PLGO",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1636639/000162828026015356/0001628280-26-015356-index.htm",
-   "prior": 5600000
+   "url": "https://www.sec.gov/Archives/edgar/data/1636639/000162828026015356/0001628280-26-015356-index.htm"
   },
   {
    "cik": 1637207,
@@ -20408,13 +20409,13 @@
    "total": 82393000,
    "end": "2025-12-31",
    "accn": "0001171843-26-000985",
-   "total_2024": 82308000,
+   "prior": 82308000,
    "sic": "6500",
    "industry": "Real Estate",
+   "form": "40-F",
    "ticker": "FSV",
    "state": "A6",
-   "url": "https://www.sec.gov/Archives/edgar/data/1637810/000117184326000985/0001171843-26-000985-index.htm",
-   "prior": 82308000
+   "url": "https://www.sec.gov/Archives/edgar/data/1637810/000117184326000985/0001171843-26-000985-index.htm"
   },
   {
    "cik": 1639300,
@@ -20452,13 +20453,13 @@
    "total": 17188000,
    "end": "2026-01-31",
    "accn": "0001628280-26-023250",
-   "total_2024": 8539000,
+   "prior": 8539000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "10-K",
    "ticker": "NAVN",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026023250/0001628280-26-023250-index.htm",
-   "prior": 8539000
+   "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026023250/0001628280-26-023250-index.htm"
   },
   {
    "cik": 1640147,
@@ -20556,13 +20557,13 @@
    "total": 62411000,
    "end": "2025-12-31",
    "accn": "0001104659-26-023822",
-   "total_2024": 3587000,
+   "prior": 3587000,
    "sic": "2834",
    "industry": "Pharmaceutical Preparations",
+   "form": "20-F",
    "ticker": "HCM",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926023822/0001104659-26-023822-index.htm",
-   "prior": 3587000
+   "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926023822/0001104659-26-023822-index.htm"
   },
   {
    "cik": 1649749,
@@ -20615,13 +20616,13 @@
    "total": 100681000,
    "end": "2025-12-31",
    "accn": "0001628280-26-011946",
-   "total_2024": 69430000,
+   "prior": 69430000,
    "sic": "2834",
    "industry": "Pharmaceutical Preparations",
+   "form": "10-K",
    "ticker": "ONC",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/0001628280-26-011946-index.htm",
-   "prior": 69430000
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/0001628280-26-011946-index.htm"
   },
   {
    "cik": 1652044,
@@ -20824,13 +20825,13 @@
    "total": 129600000,
    "end": "2025-12-31",
    "accn": "0001669162-26-000015",
-   "total_2024": 104100000,
+   "prior": 104100000,
    "sic": "6331",
    "industry": "Fire, Marine & Casualty Insurance",
+   "form": "10-K",
    "ticker": "KNSL",
    "state": "VA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1669162/000166916226000015/0001669162-26-000015-index.htm",
-   "prior": 104100000
+   "url": "https://www.sec.gov/Archives/edgar/data/1669162/000166916226000015/0001669162-26-000015-index.htm"
   },
   {
    "cik": 1669811,
@@ -20913,13 +20914,13 @@
    "total": 370000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-082824",
-   "total_2024": 393000000,
+   "prior": 393000000,
    "sic": "5812",
    "industry": "Retail-Eating  Places",
+   "form": "10-K",
    "ticker": "YUMC",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1673358/000119312526082824/0001193125-26-082824-index.htm",
-   "prior": 393000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1673358/000119312526082824/0001193125-26-082824-index.htm"
   },
   {
    "cik": 1673985,
@@ -21032,13 +21033,13 @@
    "total": 377759000,
    "end": "2025-12-31",
    "accn": "0001104659-26-044613",
-   "total_2024": 328413000,
+   "prior": 328413000,
    "sic": "4210",
    "industry": "Trucking & Courier Services (No Air)",
+   "form": "20-F",
    "ticker": "ZTO",
    "state": "F4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1677250/000110465926044613/0001104659-26-044613-index.htm",
-   "prior": 328413000
+   "url": "https://www.sec.gov/Archives/edgar/data/1677250/000110465926044613/0001104659-26-044613-index.htm"
   },
   {
    "cik": 1677703,
@@ -21151,13 +21152,13 @@
    "total": 26000000,
    "end": "2025-12-31",
    "accn": "0001682852-26-000033",
-   "total_2024": 197000000,
+   "prior": 197000000,
    "sic": "2836",
    "industry": "Biological Products, (No Diagnostic Substances)",
+   "form": "10-K",
    "ticker": "MRNA",
    "state": "MA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/0001682852-26-000033-index.htm",
-   "prior": 197000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/0001682852-26-000033-index.htm"
   },
   {
    "cik": 1683695,
@@ -21180,13 +21181,13 @@
    "total": 12000000,
    "end": "2025-12-31",
    "accn": "0001685040-26-000011",
-   "total_2024": 13000000,
+   "prior": 13000000,
    "sic": "6311",
    "industry": "Life Insurance",
+   "form": "10-K",
    "ticker": "BHF",
    "state": "NC",
-   "url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504026000011/0001685040-26-000011-index.htm",
-   "prior": 13000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504026000011/0001685040-26-000011-index.htm"
   },
   {
    "cik": 1687221,
@@ -21194,13 +21195,13 @@
    "total": 44500000,
    "end": "2025-10-31",
    "accn": "0001193125-25-313470",
-   "total_2024": 108300000,
+   "prior": 108300000,
    "sic": "3711",
    "industry": "Motor Vehicles & Passenger Car Bodies",
+   "form": "10-K",
    "ticker": "",
    "state": "WI",
-   "url": "https://www.sec.gov/Archives/edgar/data/1687221/000119312525313470/0001193125-25-313470-index.htm",
-   "prior": 108300000
+   "url": "https://www.sec.gov/Archives/edgar/data/1687221/000119312525313470/0001193125-25-313470-index.htm"
   },
   {
    "cik": 1687932,
@@ -21268,13 +21269,13 @@
    "total": 192963000,
    "end": "2025-12-31",
    "accn": "0001493152-26-019597",
-   "total_2024": 92301000,
+   "prior": 92301000,
    "sic": "6163",
    "industry": "Loan Brokers",
+   "form": "20-F",
    "ticker": "FINV",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1691445/000149315226019597/0001493152-26-019597-index.htm",
-   "prior": 92301000
+   "url": "https://www.sec.gov/Archives/edgar/data/1691445/000149315226019597/0001493152-26-019597-index.htm"
   },
   {
    "cik": 1692063,
@@ -21357,13 +21358,13 @@
    "total": 27472000,
    "end": "2025-12-31",
    "accn": "0001493152-26-009139",
-   "total_2024": 12943000,
+   "prior": 12943000,
    "sic": "1389",
    "industry": "Oil & Gas Field Services, NEC",
+   "form": "10-K",
    "ticker": "NESR",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226009139/0001493152-26-009139-index.htm",
-   "prior": 12943000
+   "url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226009139/0001493152-26-009139-index.htm"
   },
   {
    "cik": 1698991,
@@ -21566,13 +21567,13 @@
    "total": 105832000,
    "end": "2025-12-31",
    "accn": "0001193125-26-189256",
-   "total_2024": 56696000,
+   "prior": 56696000,
    "sic": "6199",
    "industry": "Finance Services",
+   "form": "20-F",
    "ticker": "LX",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1708259/000119312526189256/0001193125-26-189256-index.htm",
-   "prior": 56696000
+   "url": "https://www.sec.gov/Archives/edgar/data/1708259/000119312526189256/0001193125-26-189256-index.htm"
   },
   {
    "cik": 1709164,
@@ -21580,13 +21581,13 @@
    "total": 13375000,
    "end": "2025-12-31",
    "accn": "0001709164-26-000037",
+   "prior": null,
    "sic": "3634",
    "industry": "Electric Housewares & Fans",
+   "form": "10-K",
    "ticker": "HBB",
    "state": "VA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1709164/000170916426000037/0001709164-26-000037-index.htm",
-   "total_2024": null,
-   "prior": null
+   "url": "https://www.sec.gov/Archives/edgar/data/1709164/000170916426000037/0001709164-26-000037-index.htm"
   },
   {
    "cik": 1709442,
@@ -21639,13 +21640,13 @@
    "total": 792799000,
    "end": "2025-12-31",
    "accn": "0001193125-26-117060",
-   "total_2024": 965385000,
+   "prior": 965385000,
    "sic": "6798",
    "industry": "Real Estate Investment Trusts",
+   "form": "10-K",
    "ticker": "SWDR",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1711929/000119312526117060/0001193125-26-117060-index.htm",
-   "prior": 965385000
+   "url": "https://www.sec.gov/Archives/edgar/data/1711929/000119312526117060/0001193125-26-117060-index.htm"
   },
   {
    "cik": 1712184,
@@ -21653,13 +21654,13 @@
    "total": 159400000,
    "end": "2025-12-31",
    "accn": "0001712184-26-000023",
-   "total_2024": 144900000,
+   "prior": 144900000,
    "sic": "4841",
    "industry": "Cable & Other Pay Television Services",
+   "form": "10-K",
    "ticker": "LILA",
    "state": "CO",
-   "url": "https://www.sec.gov/Archives/edgar/data/1712184/000171218426000023/0001712184-26-000023-index.htm",
-   "prior": 144900000
+   "url": "https://www.sec.gov/Archives/edgar/data/1712184/000171218426000023/0001712184-26-000023-index.htm"
   },
   {
    "cik": 1713683,
@@ -21697,13 +21698,13 @@
    "total": 59700000,
    "end": "2025-12-31",
    "accn": "0001628280-26-021450",
-   "total_2024": 55200000,
+   "prior": 55200000,
    "sic": "1381",
    "industry": "Drilling Oil & Gas Wells",
+   "form": "20-F",
    "ticker": "BORR",
    "state": "D0",
-   "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026021450/0001628280-26-021450-index.htm",
-   "prior": 55200000
+   "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026021450/0001628280-26-021450-index.htm"
   },
   {
    "cik": 1718512,
@@ -21726,13 +21727,13 @@
    "total": 11587000,
    "end": "2026-06-30",
    "accn": "0001720420-26-000025",
-   "total_2024": 11952000,
+   "prior": 11952000,
    "sic": "7374",
    "industry": "Services-Computer Processing & Data Preparation",
+   "form": "10-K",
    "ticker": "IBEX",
    "state": "DC",
-   "url": "https://www.sec.gov/Archives/edgar/data/1720420/000172042026000025/0001720420-26-000025-index.htm",
-   "prior": 11952000
+   "url": "https://www.sec.gov/Archives/edgar/data/1720420/000172042026000025/0001720420-26-000025-index.htm"
   },
   {
    "cik": 1720635,
@@ -21770,13 +21771,13 @@
    "total": 14918000,
    "end": "2025-12-31",
    "accn": "0001193125-26-107079",
-   "total_2024": 10753000,
+   "prior": 10753000,
    "sic": "7841",
    "industry": "Services-Video Tape Rental",
+   "form": "20-F",
    "ticker": "IQ",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1722608/000119312526107079/0001193125-26-107079-index.htm",
-   "prior": 10753000
+   "url": "https://www.sec.gov/Archives/edgar/data/1722608/000119312526107079/0001193125-26-107079-index.htm"
   },
   {
    "cik": 1722684,
@@ -21784,13 +21785,13 @@
    "total": 73000000,
    "end": "2025-12-31",
    "accn": "0001722684-26-000007",
-   "total_2024": 95000000,
+   "prior": 95000000,
    "sic": "7011",
    "industry": "Hotels & Motels",
+   "form": "10-K",
    "ticker": "WH",
    "state": "NJ",
-   "url": "https://www.sec.gov/Archives/edgar/data/1722684/000172268426000007/0001722684-26-000007-index.htm",
-   "prior": 95000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1722684/000172268426000007/0001722684-26-000007-index.htm"
   },
   {
    "cik": 1723128,
@@ -21813,13 +21814,13 @@
    "total": 47647836,
    "end": "2025-12-31",
    "accn": "0001104659-26-052016",
-   "total_2024": 39604363,
+   "prior": 39604363,
    "sic": "6199",
    "industry": "Finance Services",
+   "form": "20-F",
    "ticker": "XYF",
    "state": "F4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1725033/000110465926052016/0001104659-26-052016-index.htm",
-   "prior": 39604363
+   "url": "https://www.sec.gov/Archives/edgar/data/1725033/000110465926052016/0001104659-26-052016-index.htm"
   },
   {
    "cik": 1725255,
@@ -21842,13 +21843,13 @@
    "total": 35000000,
    "end": "2025-12-31",
    "accn": "0001193125-26-076548",
-   "total_2024": 82000000,
+   "prior": 82000000,
    "sic": "7340",
    "industry": "Services-To Dwellings & Other Buildings",
+   "form": "10-K",
    "ticker": "FTDR",
    "state": "TN",
-   "url": "https://www.sec.gov/Archives/edgar/data/1727263/000119312526076548/0001193125-26-076548-index.htm",
-   "prior": 82000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1727263/000119312526076548/0001193125-26-076548-index.htm"
   },
   {
    "cik": 1730168,
@@ -21856,13 +21857,13 @@
    "total": 2538000000,
    "end": "2026-11-01",
    "accn": "0001730168-26-000094",
-   "total_2024": 2589000000,
+   "prior": 2589000000,
    "sic": "3674",
    "industry": "Semiconductors & Related Devices",
+   "form": "10-K",
    "ticker": "AVGO",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
-   "prior": 2589000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm"
   },
   {
    "cik": 1734107,
@@ -21870,13 +21871,13 @@
    "total": 29652000,
    "end": "2025-12-31",
    "accn": "0001193125-26-102990",
-   "total_2024": 16786000,
+   "prior": 16786000,
    "sic": "7374",
    "industry": "Services-Computer Processing & Data Preparation",
+   "form": "20-F",
    "ticker": "SOHU",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1734107/000119312526102990/0001193125-26-102990-index.htm",
-   "prior": 16786000
+   "url": "https://www.sec.gov/Archives/edgar/data/1734107/000119312526102990/0001193125-26-102990-index.htm"
   },
   {
    "cik": 1735707,
@@ -21899,13 +21900,13 @@
    "total": 20606000,
    "end": "2025-12-31",
    "accn": "0001104659-26-041765",
-   "total_2024": 8955000,
+   "prior": 8955000,
    "sic": "3711",
    "industry": "Motor Vehicles & Passenger Car Bodies",
+   "form": "20-F",
    "ticker": "NIO",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1736541/000110465926041765/0001104659-26-041765-index.htm",
-   "prior": 8955000
+   "url": "https://www.sec.gov/Archives/edgar/data/1736541/000110465926041765/0001104659-26-041765-index.htm"
   },
   {
    "cik": 1737706,
@@ -21913,13 +21914,13 @@
    "total": 12000000,
    "end": "2025-12-31",
    "accn": "0001737706-26-000010",
-   "total_2024": 17000000,
+   "prior": 17000000,
    "sic": "1381",
    "industry": "Drilling Oil & Gas Wells",
+   "form": "10-K",
    "ticker": "SDRL",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1737706/000173770626000010/0001737706-26-000010-index.htm",
-   "prior": 17000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1737706/000173770626000010/0001737706-26-000010-index.htm"
   },
   {
    "cik": 1737806,
@@ -21927,13 +21928,13 @@
    "total": 3089132000,
    "end": "2025-12-31",
    "accn": "0001104659-26-050727",
-   "total_2024": 2396508000,
+   "prior": 2396508000,
    "sic": "7389",
    "industry": "Services-Business Services, NEC",
+   "form": "20-F",
    "ticker": "PDD",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/0001104659-26-050727-index.htm",
-   "prior": 2396508000
+   "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/0001104659-26-050727-index.htm"
   },
   {
    "cik": 1738758,
@@ -21941,13 +21942,13 @@
    "total": 14300000,
    "end": "2025-12-31",
    "accn": "0001213900-26-032337",
-   "total_2024": 14100000,
+   "prior": 14100000,
    "sic": "7374",
    "industry": "Services-Computer Processing & Data Preparation",
+   "form": "20-F",
    "ticker": "CHR",
    "state": "F4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1738758/000121390026032337/0001213900-26-032337-index.htm",
-   "prior": 14100000
+   "url": "https://www.sec.gov/Archives/edgar/data/1738758/000121390026032337/0001213900-26-032337-index.htm"
   },
   {
    "cik": 1739104,
@@ -22030,13 +22031,13 @@
    "total": 14867000,
    "end": "2025-12-31",
    "accn": "0001178913-26-000377",
-   "total_2024": 17691000,
+   "prior": 17691000,
    "sic": "3845",
    "industry": "Electromedical & Electrotherapeutic Apparatus",
+   "form": "20-F",
    "ticker": "INMD",
    "state": "L3",
-   "url": "https://www.sec.gov/Archives/edgar/data/1742692/000117891326000377/0001178913-26-000377-index.htm",
-   "prior": 17691000
+   "url": "https://www.sec.gov/Archives/edgar/data/1742692/000117891326000377/0001178913-26-000377-index.htm"
   },
   {
    "cik": 1743725,
@@ -22089,13 +22090,13 @@
    "total": 15869000,
    "end": "2025-12-31",
    "accn": "0001104659-26-021567",
-   "total_2024": 14086000,
+   "prior": 14086000,
    "sic": "6021",
    "industry": "National Commercial Banks",
+   "form": "10-K",
    "ticker": "BFC",
    "state": "WI",
-   "url": "https://www.sec.gov/Archives/edgar/data/1746109/000110465926021567/0001104659-26-021567-index.htm",
-   "prior": 14086000
+   "url": "https://www.sec.gov/Archives/edgar/data/1746109/000110465926021567/0001104659-26-021567-index.htm"
   },
   {
    "cik": 1746129,
@@ -22148,13 +22149,13 @@
    "total": 50114000,
    "end": "2025-12-31",
    "accn": "0001747079-26-000034",
-   "total_2024": 2200000,
+   "prior": 2200000,
    "sic": "7011",
    "industry": "Hotels & Motels",
+   "form": "10-K/A",
    "ticker": "BALY",
    "state": "RI",
-   "url": "https://www.sec.gov/Archives/edgar/data/1747079/000174707926000034/0001747079-26-000034-index.htm",
-   "prior": 2200000
+   "url": "https://www.sec.gov/Archives/edgar/data/1747079/000174707926000034/0001747079-26-000034-index.htm"
   },
   {
    "cik": 1748790,
@@ -22162,13 +22163,13 @@
    "total": 451000000,
    "end": "2026-06-30",
    "accn": "0001748790-26-000022",
-   "total_2024": 261000000,
+   "prior": 261000000,
    "sic": "3990",
    "industry": "Miscellaneous Manufacturing Industries",
+   "form": "10-K",
    "ticker": "AMCR",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/0001748790-26-000022-index.htm",
-   "prior": 261000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/0001748790-26-000022-index.htm"
   },
   {
    "cik": 1748824,
@@ -22281,13 +22282,13 @@
    "total": 211517000,
    "end": "2025-12-31",
    "accn": "0001104659-26-043451",
-   "total_2024": 98087000,
+   "prior": 98087000,
    "sic": "6211",
    "industry": "Security Brokers, Dealers & Flotation Companies",
+   "form": "20-F",
    "ticker": "FUTU",
    "state": "F4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1754581/000110465926043451/0001104659-26-043451-index.htm",
-   "prior": 98087000
+   "url": "https://www.sec.gov/Archives/edgar/data/1754581/000110465926043451/0001104659-26-043451-index.htm"
   },
   {
    "cik": 1755672,
@@ -22295,13 +22296,13 @@
    "total": 750000000,
    "end": "2025-12-31",
    "accn": "0001755672-26-000004",
-   "total_2024": 707000000,
+   "prior": 707000000,
    "sic": "0100",
    "industry": "Agricultural Production-Crops",
+   "form": "10-K",
    "ticker": "CTVA",
    "state": "IN",
-   "url": "https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/0001755672-26-000004-index.htm",
-   "prior": 707000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/0001755672-26-000004-index.htm"
   },
   {
    "cik": 1756655,
@@ -22324,13 +22325,13 @@
    "total": 26068379,
    "end": "2025-12-31",
    "accn": "0001193125-26-174855",
-   "total_2024": 11288825,
+   "prior": 11288825,
    "sic": "6211",
    "industry": "Security Brokers, Dealers & Flotation Companies",
+   "form": "20-F",
    "ticker": "TIGR",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526174855/0001193125-26-174855-index.htm",
-   "prior": 11288825
+   "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526174855/0001193125-26-174855-index.htm"
   },
   {
    "cik": 1757073,
@@ -22353,13 +22354,13 @@
    "total": 289000000,
    "end": "2026-03-31",
    "accn": "0001628280-26-039136",
-   "total_2024": 273600000,
+   "prior": 273600000,
    "sic": "3842",
    "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
+   "form": "10-K",
    "ticker": "STE",
    "state": "L2",
-   "url": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026039136/0001628280-26-039136-index.htm",
-   "prior": 273600000
+   "url": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026039136/0001628280-26-039136-index.htm"
   },
   {
    "cik": 1758730,
@@ -22547,13 +22548,13 @@
    "total": 42978000,
    "end": "2025-12-31",
    "accn": "0001628280-26-049579",
-   "total_2024": 35060000,
+   "prior": 35060000,
    "sic": "4911",
    "industry": "Electric Services",
+   "form": "10-K/A",
    "ticker": "SPRU",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828026049579/0001628280-26-049579-index.htm",
-   "prior": 35060000
+   "url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828026049579/0001628280-26-049579-index.htm"
   },
   {
    "cik": 1773383,
@@ -22681,13 +22682,13 @@
    "total": 13025000,
    "end": "2025-12-31",
    "accn": "0001193125-26-076849",
-   "total_2024": 19100000,
+   "prior": 19100000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "10-K",
    "ticker": "XPER",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1788999/000119312526076849/0001193125-26-076849-index.htm",
-   "prior": 19100000
+   "url": "https://www.sec.gov/Archives/edgar/data/1788999/000119312526076849/0001193125-26-076849-index.htm"
   },
   {
    "cik": 1791706,
@@ -22695,13 +22696,13 @@
    "total": 209474000,
    "end": "2025-12-31",
    "accn": "0001104659-26-041705",
-   "total_2024": 88437000,
+   "prior": 88437000,
    "sic": "3711",
    "industry": "Motor Vehicles & Passenger Car Bodies",
+   "form": "20-F",
    "ticker": "LI",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1791706/000110465926041705/0001104659-26-041705-index.htm",
-   "prior": 88437000
+   "url": "https://www.sec.gov/Archives/edgar/data/1791706/000110465926041705/0001104659-26-041705-index.htm"
   },
   {
    "cik": 1792044,
@@ -22769,13 +22770,13 @@
    "total": 11022556,
    "end": "2025-12-31",
    "accn": "0001193125-26-168267",
-   "total_2024": 3572685,
+   "prior": 3572685,
    "sic": "7370",
    "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "form": "20-F",
    "ticker": "YALA",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1794350/000119312526168267/0001193125-26-168267-index.htm",
-   "prior": 3572685
+   "url": "https://www.sec.gov/Archives/edgar/data/1794350/000119312526168267/0001193125-26-168267-index.htm"
   },
   {
    "cik": 1794669,
@@ -22798,13 +22799,13 @@
    "total": 30246000,
    "end": "2025-12-31",
    "accn": "0001193125-26-071672",
-   "total_2024": 130583000,
+   "prior": 130583000,
    "sic": "0100",
    "industry": "Agricultural Production-Crops",
+   "form": "10-K",
    "ticker": "GTBIF",
    "state": "IL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1795139/000119312526071672/0001193125-26-071672-index.htm",
-   "prior": 130583000
+   "url": "https://www.sec.gov/Archives/edgar/data/1795139/000119312526071672/0001193125-26-071672-index.htm"
   },
   {
    "cik": 1796022,
@@ -22887,13 +22888,13 @@
    "total": 270328000,
    "end": "2025-11-30",
    "accn": "0001803599-26-000027",
-   "total_2024": 298445000,
+   "prior": 298445000,
    "sic": "7389",
    "industry": "Services-Business Services, NEC",
+   "form": "10-K",
    "ticker": "CNXC",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1803599/000180359926000027/0001803599-26-000027-index.htm",
-   "prior": 298445000
+   "url": "https://www.sec.gov/Archives/edgar/data/1803599/000180359926000027/0001803599-26-000027-index.htm"
   },
   {
    "cik": 1803696,
@@ -22931,13 +22932,13 @@
    "total": 0,
    "end": "2025-12-31",
    "accn": "0001628280-26-011961",
-   "total_2024": 0,
+   "prior": 0,
    "sic": "3690",
    "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "form": "10-K",
    "ticker": "EOSE",
    "state": "PA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026011961/0001628280-26-011961-index.htm",
-   "prior": 0
+   "url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026011961/0001628280-26-011961-index.htm"
   },
   {
    "cik": 1808834,
@@ -22990,13 +22991,13 @@
    "total": 335686000,
    "end": "2025-12-31",
    "accn": "0001104659-26-048109",
-   "total_2024": 303717000,
+   "prior": 303717000,
    "sic": "6531",
    "industry": "Real Estate Agents & Managers (For Others)",
+   "form": "20-F",
    "ticker": "BEKE",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1809587/000110465926048109/0001104659-26-048109-index.htm",
-   "prior": 303717000
+   "url": "https://www.sec.gov/Archives/edgar/data/1809587/000110465926048109/0001104659-26-048109-index.htm"
   },
   {
    "cik": 1809987,
@@ -23334,13 +23335,13 @@
    "total": 12197000,
    "end": "2025-12-31",
    "accn": "0001104659-26-047278",
-   "total_2024": 5590000,
+   "prior": 5590000,
    "sic": "2111",
    "industry": "Cigarettes",
+   "form": "20-F",
    "ticker": "RLX",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1828365/000110465926047278/0001104659-26-047278-index.htm",
-   "prior": 5590000
+   "url": "https://www.sec.gov/Archives/edgar/data/1828365/000110465926047278/0001104659-26-047278-index.htm"
   },
   {
    "cik": 1828536,
@@ -23378,13 +23379,13 @@
    "total": 35673000,
    "end": "2025-12-31",
    "accn": "0001829864-26-000012",
-   "total_2024": 34200000,
+   "prior": 34200000,
    "sic": "7374",
    "industry": "Services-Computer Processing & Data Preparation",
+   "form": "10-K",
    "ticker": "TASK",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1829864/000182986426000012/0001829864-26-000012-index.htm",
-   "prior": 34200000
+   "url": "https://www.sec.gov/Archives/edgar/data/1829864/000182986426000012/0001829864-26-000012-index.htm"
   },
   {
    "cik": 1830043,
@@ -23497,13 +23498,13 @@
    "total": 26413000,
    "end": "2025-12-31",
    "accn": "0001834622-26-000008",
-   "total_2024": 35938000,
+   "prior": 35938000,
    "sic": "3580",
    "industry": "Refrigeration & Service Industry Machinery",
+   "form": "10-K",
    "ticker": "HAYW",
    "state": "NC",
-   "url": "https://www.sec.gov/Archives/edgar/data/1834622/000183462226000008/0001834622-26-000008-index.htm",
-   "prior": 35938000
+   "url": "https://www.sec.gov/Archives/edgar/data/1834622/000183462226000008/0001834622-26-000008-index.htm"
   },
   {
    "cik": 1835632,
@@ -23541,13 +23542,13 @@
    "total": 145621000,
    "end": "2025-12-31",
    "accn": "0001193125-26-153778",
-   "total_2024": 14895000,
+   "prior": 14895000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "20-F",
    "ticker": "YMM",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1838413/000119312526153778/0001193125-26-153778-index.htm",
-   "prior": 14895000
+   "url": "https://www.sec.gov/Archives/edgar/data/1838413/000119312526153778/0001193125-26-153778-index.htm"
   },
   {
    "cik": 1839839,
@@ -23570,13 +23571,13 @@
    "total": 29695000,
    "end": "2025-12-31",
    "accn": "0001840502-26-000004",
-   "total_2024": 19878000,
+   "prior": 19878000,
    "sic": "7370",
    "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "form": "10-K",
    "ticker": "TBLA",
    "state": "NY",
-   "url": "https://www.sec.gov/Archives/edgar/data/1840502/000184050226000004/0001840502-26-000004-index.htm",
-   "prior": 19878000
+   "url": "https://www.sec.gov/Archives/edgar/data/1840502/000184050226000004/0001840502-26-000004-index.htm"
   },
   {
    "cik": 1840776,
@@ -23599,13 +23600,13 @@
    "total": 14950000,
    "end": "2025-12-31",
    "accn": "0001193125-26-064510",
-   "total_2024": 14404000,
+   "prior": 14404000,
    "sic": "7389",
    "industry": "Services-Business Services, NEC",
+   "form": "10-K",
    "ticker": "PAY",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1841156/000119312526064510/0001193125-26-064510-index.htm",
-   "prior": 14404000
+   "url": "https://www.sec.gov/Archives/edgar/data/1841156/000119312526064510/0001193125-26-064510-index.htm"
   },
   {
    "cik": 1841666,
@@ -23628,13 +23629,13 @@
    "total": 72063000,
    "end": "2025-12-31",
    "accn": "0001104659-26-050959",
-   "total_2024": 42026000,
+   "prior": 42026000,
    "sic": "7370",
    "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "form": "20-F",
    "ticker": "BZ",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1842827/000110465926050959/0001104659-26-050959-index.htm",
-   "prior": 42026000
+   "url": "https://www.sec.gov/Archives/edgar/data/1842827/000110465926050959/0001104659-26-050959-index.htm"
   },
   {
    "cik": 1845437,
@@ -23642,13 +23643,13 @@
    "total": 1000,
    "end": "2025-12-31",
    "accn": "0001845437-26-000009",
-   "total_2024": 0,
+   "prior": 0,
    "sic": "3620",
    "industry": "Electrical Industrial Apparatus",
+   "form": "10-K",
    "ticker": "NPWR",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1845437/000184543726000009/0001845437-26-000009-index.htm",
-   "prior": 0
+   "url": "https://www.sec.gov/Archives/edgar/data/1845437/000184543726000009/0001845437-26-000009-index.htm"
   },
   {
    "cik": 1845815,
@@ -23746,13 +23747,13 @@
    "total": 96340000,
    "end": "2025-12-31",
    "accn": "0001104659-26-044551",
-   "total_2024": 61172000,
+   "prior": 61172000,
    "sic": "7011",
    "industry": "Hotels & Motels",
+   "form": "20-F",
    "ticker": "ATAT",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1853717/000110465926044551/0001104659-26-044551-index.htm",
-   "prior": 61172000
+   "url": "https://www.sec.gov/Archives/edgar/data/1853717/000110465926044551/0001104659-26-044551-index.htm"
   },
   {
    "cik": 1856314,
@@ -23910,13 +23911,13 @@
    "total": 12038098,
    "end": "2025-12-31",
    "accn": "0001213900-26-041653",
-   "total_2024": 15965370,
+   "prior": 15965370,
    "sic": "6211",
    "industry": "Security Brokers, Dealers & Flotation Companies",
+   "form": "20-F",
    "ticker": "BULL",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1866364/000121390026041653/0001213900-26-041653-index.htm",
-   "prior": 15965370
+   "url": "https://www.sec.gov/Archives/edgar/data/1866364/000121390026041653/0001213900-26-041653-index.htm"
   },
   {
    "cik": 1866633,
@@ -24134,13 +24135,13 @@
    "total": 35242000,
    "end": "2026-01-03",
    "accn": "0001883313-26-000014",
-   "total_2024": 48200000,
+   "prior": 48200000,
    "sic": "5900",
    "industry": "Retail-Miscellaneous Retail",
+   "form": "10-K",
    "ticker": "SVV",
    "state": "WA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1883313/000188331326000014/0001883313-26-000014-index.htm",
-   "prior": 48200000
+   "url": "https://www.sec.gov/Archives/edgar/data/1883313/000188331326000014/0001883313-26-000014-index.htm"
   },
   {
    "cik": 1886428,
@@ -24148,13 +24149,13 @@
    "total": 98885000,
    "end": "2025-12-31",
    "accn": "0001193125-26-083277",
-   "total_2024": 58506000,
+   "prior": 58506000,
    "sic": "6331",
    "industry": "Fire, Marine & Casualty Insurance",
+   "form": "10-K",
    "ticker": "SLDE",
    "state": "FL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1886428/000119312526083277/0001193125-26-083277-index.htm",
-   "prior": 58506000
+   "url": "https://www.sec.gov/Archives/edgar/data/1886428/000119312526083277/0001193125-26-083277-index.htm"
   },
   {
    "cik": 1888447,
@@ -24192,13 +24193,13 @@
    "total": 121129000,
    "end": "2025-12-31",
    "accn": "0001895262-26-000076",
-   "total_2024": 108664000,
+   "prior": 108664000,
    "sic": "1381",
    "industry": "Drilling Oil & Gas Wells",
+   "form": "10-K",
    "ticker": "NE",
    "state": "TX",
-   "url": "https://www.sec.gov/Archives/edgar/data/1895262/000189526226000076/0001895262-26-000076-index.htm",
-   "prior": 108664000
+   "url": "https://www.sec.gov/Archives/edgar/data/1895262/000189526226000076/0001895262-26-000076-index.htm"
   },
   {
    "cik": 1897762,
@@ -24236,13 +24237,13 @@
    "total": 92000000,
    "end": "2025-12-31",
    "accn": "0001901440-26-000005",
-   "total_2024": 66000000,
+   "prior": 66000000,
    "sic": "8734",
    "industry": "Services-Testing Laboratories",
+   "form": "10-K",
    "ticker": "ULS",
    "state": "IL",
-   "url": "https://www.sec.gov/Archives/edgar/data/1901440/000190144026000005/0001901440-26-000005-index.htm",
-   "prior": 66000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1901440/000190144026000005/0001901440-26-000005-index.htm"
   },
   {
    "cik": 1907085,
@@ -24265,13 +24266,13 @@
    "total": 11000000,
    "end": "2025-12-27",
    "accn": "0001104659-26-014300",
-   "total_2024": 21000000,
+   "prior": 21000000,
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
+   "form": "10-K",
    "ticker": "MBLY",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/0001104659-26-014300-index.htm",
-   "prior": 21000000
+   "url": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/0001104659-26-014300-index.htm"
   },
   {
    "cik": 1915657,
@@ -24309,13 +24310,13 @@
    "total": 17720000,
    "end": "2025-12-31",
    "accn": "0001493152-26-014116",
+   "prior": null,
    "sic": "3721",
    "industry": "Aircraft",
+   "form": "10-K",
    "ticker": "AIRO",
    "state": "VA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226014116/0001493152-26-014116-index.htm",
-   "total_2024": null,
-   "prior": null
+   "url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226014116/0001493152-26-014116-index.htm"
   },
   {
    "cik": 1930313,
@@ -24323,13 +24324,13 @@
    "total": 37190188,
    "end": "2025-12-31",
    "accn": "0001193125-26-127557",
-   "total_2024": 30239002,
+   "prior": 30239002,
    "sic": "8011",
    "industry": "Services-Offices & Clinics of  Doctors of  Medicine",
+   "form": "10-K",
    "ticker": "SBC",
    "state": "CA",
-   "url": "https://www.sec.gov/Archives/edgar/data/1930313/000119312526127557/0001193125-26-127557-index.htm",
-   "prior": 30239002
+   "url": "https://www.sec.gov/Archives/edgar/data/1930313/000119312526127557/0001193125-26-127557-index.htm"
   },
   {
    "cik": 1932393,
@@ -24412,13 +24413,13 @@
    "total": 18130952,
    "end": "2025-12-31",
    "accn": "0001213900-26-048532",
-   "total_2024": 381808,
+   "prior": 381808,
    "sic": "6199",
    "industry": "Finance Services",
+   "form": "20-F",
    "ticker": "BGIN",
    "state": "U0",
-   "url": "https://www.sec.gov/Archives/edgar/data/1945565/000121390026048532/0001213900-26-048532-index.htm",
-   "prior": 381808
+   "url": "https://www.sec.gov/Archives/edgar/data/1945565/000121390026048532/0001213900-26-048532-index.htm"
   },
   {
    "cik": 1951070,
@@ -24501,13 +24502,13 @@
    "total": 16460000,
    "end": "2025-12-31",
    "accn": "0001104659-26-050310",
-   "total_2024": 678000,
+   "prior": 678000,
    "sic": "3711",
    "industry": "Motor Vehicles & Passenger Car Bodies",
+   "form": "20-F",
    "ticker": "LOT",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/1962746/000110465926050310/0001104659-26-050310-index.htm",
-   "prior": 678000
+   "url": "https://www.sec.gov/Archives/edgar/data/1962746/000110465926050310/0001104659-26-050310-index.htm"
   },
   {
    "cik": 1964738,
@@ -24650,13 +24651,13 @@
    "total": 227000,
    "end": "2025-12-31",
    "accn": "0001993004-26-000006",
-   "total_2024": -4284000,
+   "prior": -4284000,
    "sic": "4931",
    "industry": "Electric & Other Services Combined",
+   "form": "10-K",
    "ticker": "NWE",
    "state": "SD",
-   "url": "https://www.sec.gov/Archives/edgar/data/1993004/000199300426000006/0001993004-26-000006-index.htm",
-   "prior": -4284000
+   "url": "https://www.sec.gov/Archives/edgar/data/1993004/000199300426000006/0001993004-26-000006-index.htm"
   },
   {
    "cik": 1996810,
@@ -24769,13 +24770,13 @@
    "total": 521000000,
    "end": "2025-12-31",
    "accn": "0001628280-26-012555",
-   "total_2024": 383000000,
+   "prior": 383000000,
    "sic": "2650",
    "industry": "Paperboard Containers & Boxes",
+   "form": "10-K",
    "ticker": "SW",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/2005951/000162828026012555/0001628280-26-012555-index.htm",
-   "prior": 383000000
+   "url": "https://www.sec.gov/Archives/edgar/data/2005951/000162828026012555/0001628280-26-012555-index.htm"
   },
   {
    "cik": 2007587,
@@ -24813,13 +24814,13 @@
    "total": 601000000,
    "end": "2025-07-31",
    "accn": "0002011641-26-000006",
-   "total_2024": 651000000,
+   "prior": 651000000,
    "sic": "5070",
    "industry": "Wholesale-Hardware & Plumbing & Heating Equipment & Supplies",
+   "form": "10-KT",
    "ticker": "FERG",
    "state": "VA",
-   "url": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000006/0002011641-26-000006-index.htm",
-   "prior": 651000000
+   "url": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000006/0002011641-26-000006-index.htm"
   },
   {
    "cik": 2012383,
@@ -24887,13 +24888,13 @@
    "total": 38000000,
    "end": "2025-12-31",
    "accn": "0002019061-26-000006",
-   "total_2024": 49000000,
+   "prior": 49000000,
    "sic": "4610",
    "industry": "Pipe Lines (No Natural Gas)",
+   "form": "40-F",
    "ticker": "SOBO",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/2019061/000201906126000006/0002019061-26-000006-index.htm",
-   "prior": 49000000
+   "url": "https://www.sec.gov/Archives/edgar/data/2019061/000201906126000006/0002019061-26-000006-index.htm"
   },
   {
    "cik": 2023554,
@@ -24961,13 +24962,13 @@
    "total": 20454000,
    "end": "2025-12-31",
    "accn": "0001104659-26-046434",
-   "total_2024": 18507000,
+   "prior": 18507000,
    "sic": "3714",
    "industry": "Motor Vehicle Parts & Accessories",
+   "form": "20-F",
    "ticker": "CAAS",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/2037400/000110465926046434/0001104659-26-046434-index.htm",
-   "prior": 18507000
+   "url": "https://www.sec.gov/Archives/edgar/data/2037400/000110465926046434/0001104659-26-046434-index.htm"
   },
   {
    "cik": 2038118,
@@ -25095,13 +25096,13 @@
    "total": 14100000,
    "end": "2026-03-31",
    "accn": "0002052959-26-000049",
-   "total_2024": 20100000,
+   "prior": 20100000,
    "sic": "7812",
    "industry": "Services-Motion Picture & Video Tape Production",
+   "form": "10-K",
    "ticker": "LION",
    "state": null,
-   "url": "https://www.sec.gov/Archives/edgar/data/2052959/000205295926000049/0002052959-26-000049-index.htm",
-   "prior": 20100000
+   "url": "https://www.sec.gov/Archives/edgar/data/2052959/000205295926000049/0002052959-26-000049-index.htm"
   },
   {
    "cik": 2054696,
@@ -25172,6 +25173,7 @@
    "prior": 48000,
    "sic": "6163",
    "industry": "Loan Brokers",
+   "form": "10-K",
    "ticker": "FIGR",
    "state": "NV",
    "url": "https://www.sec.gov/Archives/edgar/data/2064124/000206412426000009/0002064124-26-000009-index.htm"
@@ -25287,13 +25289,13 @@
    "total": 26000000,
    "end": "2025-12-31",
    "accn": "0001104659-26-126248",
-   "total_2024": 29000000,
+   "prior": 29000000,
    "sic": "7389",
    "industry": "Services-Business Services, NEC",
+   "form": "S-4",
    "ticker": "MBGL",
    "state": "VA",
-   "url": "https://www.sec.gov/Archives/edgar/data/2090312/000110465926126248/0001104659-26-126248-index.htm",
-   "prior": 29000000
+   "url": "https://www.sec.gov/Archives/edgar/data/2090312/000110465926126248/0001104659-26-126248-index.htm"
   },
   {
    "cik": 2093536,
@@ -25331,13 +25333,13 @@
    "total": 162500000,
    "end": "2026-03-31",
    "accn": "0001193125-26-282911",
-   "total_2024": 184400000,
+   "prior": 184400000,
    "sic": "7389",
    "industry": "Services-Business Services, NEC",
+   "form": "20-F",
    "ticker": "WSE",
    "state": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/2099039/000119312526282911/0001193125-26-282911-index.htm",
-   "prior": 184400000
+   "url": "https://www.sec.gov/Archives/edgar/data/2099039/000119312526282911/0001193125-26-282911-index.htm"
   }
  ]
 }
