@@ -56,16 +56,19 @@ def evidence(answers=None):
 
 
 def table():
-    """One row per company that paid cash income taxes, most recent fiscal year, $M."""
-    data, ev, rows = load("data/taxes.json"), evidence(), []
+    """One row per listed company that files a 10-K and paid cash income taxes, most recent fiscal year, $M."""
+    data, listed, ev, rows = load("data/taxes.json"), load("data/tickers.json"), evidence(), []
     seen = {}
     for r in data["rows"]:
         fed = r.get("federal")
         if r.get("form", "10-K")[:4] in ("20-F", "40-F"):  # foreign issuers: the tax is mostly not US tax
             continue
+        ticker = listed.get(str(r["cik"]))
+        if not ticker:  # a subsidiary whose parent files the group's tax return, or bonds only
+            continue
         tax = (fed if fed is not None else r["total"]) / 1e6
         e = ev.get(str(r["cik"]), {"status": "none", "amount": None, "quote": "", "url": r["url"]})
-        row = {"cik": r["cik"], "name": pretty(r["name"]), "ticker": r["ticker"], "industry": r["industry"], "group_name": industry.group(r["sic"]), "state": r["state"], "tax": round(tax, 3), "basis": "federal" if fed is not None else "total", "year_end": dt.date.fromisoformat(r["end"]).strftime("%B %Y"), **e, "tax_url": r["url"]}
+        row = {"cik": r["cik"], "name": pretty(r["name"]), "ticker": ticker, "industry": r["industry"], "group_name": industry.group(r["sic"]), "tax": round(tax, 3), "basis": "federal" if fed is not None else "total", "year_end": dt.date.fromisoformat(r["end"]).strftime("%B %Y"), **e, "tax_url": r["url"]}
         # Parents and subsidiaries that share one filing pay tax as one group: keep the largest.
         k = r["accn"]
         if k in seen and rows[seen[k]]["tax"] >= row["tax"]:

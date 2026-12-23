@@ -129,9 +129,6 @@ def taxes(extra):
     for c, r in rows.items():
         r["prior"] = before.get(c)
     wrong = sorted(r["name"] for r in rows.values() if scale_error(r, assets))
-    for r in rows.values():
-        if r["total"] >= FLOOR and (scale_error(r, assets) or r["total"] > 50 * (r["prior"] or 1e18) or r["total"] > 0.15 * assets.get(r["cik"], 1e18)):
-            print("check", r["name"], r["total"], r["prior"], assets.get(r["cik"]), scale_error(r, assets))
     print(f"{len(wrong)} dropped as tagging errors: {wrong}")
     n = len(rows)
     rows = {c: r for c, r in rows.items() if not scale_error(r, assets)}
@@ -153,7 +150,6 @@ def taxes(extra):
         r["name"], r["sic"], r["industry"] = s["name"], s["sic"], s["sicDescription"]
         recent = s["filings"]["recent"]
         r["form"] = dict(zip(recent["accessionNumber"], recent["form"])).get(r["accn"], "")
-        r["ticker"], r["state"] = (s["tickers"] or [""])[0], s["addresses"]["business"]["stateOrCountry"]
         r["url"] = f"https://www.sec.gov/Archives/edgar/data/{r['cik']}/{r['accn'].replace('-', '')}/{r['accn']}-index.htm"
         return r
 
@@ -163,8 +159,17 @@ def taxes(extra):
     return n, len(wrong), sorted(keep, key=lambda r: r["cik"])
 
 
+def tickers():
+    """cik -> ticker for every listed company. A registrant without one is a subsidiary or has only bonds outstanding."""
+    out = {}
+    for x in sec.get("https://www.sec.gov/files/company_tickers.json").json().values():
+        out.setdefault(str(x["cik_str"]), x["ticker"])
+    return out
+
+
 def main():
     Path("data").mkdir(exist_ok=True)
+    Path("data/tickers.json").write_text(json.dumps(tickers(), indent=0, sort_keys=True) + "\n")
     docs = passages()
     Path("data/passages.json").write_text(json.dumps(docs, indent=1) + "\n")
     n, wrong, rows = taxes({d["cik"] for d in docs})
