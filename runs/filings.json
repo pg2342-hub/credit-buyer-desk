@@ -125,9 +125,9 @@
   "status": "bought"
  },
  "1156039": {
-  "amount_musd": null,
+  "amount_musd": 1304,
   "quote": "During 2025 and 2024. we utilized transferable federal tax credits of $1,304 and $108, respectively, to satisfy our federal income taxes due.",
-  "status": "mentions"
+  "status": "bought"
  },
  "1161728": {
   "amount_musd": null,
@@ -152,7 +152,7 @@
  "1178970": {
   "amount_musd": null,
   "quote": "The US federal amount of income taxes paid during the 2025 includes the net cost of the transferrable tax credits.",
-  "status": "mentions"
+  "status": "bought"
  },
  "1179929": {
   "amount_musd": 237,
@@ -291,7 +291,7 @@
  },
  "1506307": {
   "amount_musd": null,
-  "quote": "2025 tax payments include $4 million of transferrable state tax credits purchased.",
+  "quote": "(a)2025 tax payments include $4 million of transferrable state tax credits purchased.",
   "status": "mentions"
  },
  "1507079": {
@@ -381,12 +381,12 @@
  },
  "1603145": {
   "amount_musd": null,
-  "quote": "These incentives make the development of clean energy projects more competitive by providing transferable clean energy tax credits, grants and accelerated depreciation for a portion of the development costs",
+  "quote": "The elimination of, loss of or reduction in such incentives, including qualifications for clean energy tax credits and transferability of clean energy tax credits, or the imposition of additional taxes, tar",
   "status": "mentions"
  },
  "1605301": {
   "amount_musd": null,
-  "quote": "Net Gain on Purchased Tax Credits 14 49 (35) (71.4) %",
+  "quote": "Net Gain on Purchased Tax Credits 14 49",
   "status": "mentions"
  },
  "1622536": {
@@ -417,7 +417,7 @@
  "1692063": {
   "amount_musd": null,
   "quote": "Transferable tax credits (2.0) (1.4)",
-  "status": "mentions"
+  "status": "bought"
  },
  "1692819": {
   "amount_musd": null,
@@ -511,7 +511,7 @@
  },
  "1880661": {
   "amount_musd": null,
-  "quote": "advising on, structuring, sourcing, arranging and executing transferable tax credit transactions or other transactions involving financial instruments;",
+  "quote": "advising on, structuring, sourcing, arranging and executing transferable tax credit transactions or other transactions involving financial instruments",
   "status": "mentions"
  },
  "1886428": {
@@ -587,7 +587,7 @@
  "26780": {
   "amount_musd": null,
   "quote": "Other segment items primarily include foreign exchange gains and losses, government assistance, export incentives and the benefit of utilizing non-refundable tax credits purchased at a discount.",
-  "status": "mentions"
+  "status": "bought"
  },
  "27419": {
   "amount_musd": null,
@@ -631,8 +631,8 @@
  },
  "5513": {
   "amount_musd": null,
-  "quote": "Total income taxes paid in 2025 were $93.7 million, consisting of $78.2 million in U.S. federal income taxes, which excludes payments related to transferable tax credits",
-  "status": "mentions"
+  "quote": "consisting of $78.2 million in U.S. federal income taxes, which excludes payments related to transferable tax credits",
+  "status": "bought"
  },
  "60667": {
   "amount_musd": 1000,
@@ -721,7 +721,7 @@
  },
  "771497": {
   "amount_musd": null,
-  "quote": "We may recognize additional tax expense, be subject to additional tax liabilities, or incur losses and penalties due to adverse outcomes in tax audits or changes in laws, regulations, treaties, administrative practices, principles, assessments by authorities, the continued availability of purchased tax credits",
+  "quote": "the continued availability of purchased tax credits, and our ability to sustain our reporting positions on examination",
   "status": "mentions"
  },
  "775158": {
@@ -907,7 +907,7 @@
  "92230": {
   "amount_musd": null,
   "quote": "For transferable Investment Tax Credits, Truist anticipates the expected credit transfer proceeds in the initial recognition of the tax credits.",
-  "status": "mentions"
+  "status": "sold"
  },
  "92521": {
   "amount_musd": null,
