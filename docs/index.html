@@ -18,9 +18,6 @@
 .knob output{float:right;font:500 13px/1.3 var(--mono)}
 .knob input{width:100%;accent-color:var(--green)}
 .knob p{margin:2px 0 0;font-size:12.5px;color:var(--ink-2)}
-.tick{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:14px}
-.tick input{accent-color:var(--green);margin-top:3px}
-.pane .tick label{font:400 14px/1.4 var(--sans);margin:0}
 .sheet{border:1px solid var(--rule);border-radius:16px;background:#fff;box-shadow:0 24px 48px -32px rgb(27 26 23/.35);min-width:0;overflow:hidden}
 .shead{display:flex;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;align-items:flex-start;padding:22px 26px 14px}
 .shead h2{all:unset;display:block;font:400 26px/1.15 var(--serif)}
@@ -100,7 +97,7 @@ ul.lim li{margin-bottom:10px}
   <div class="knob"><label for="ticket">Smallest purchase worth a call <output id="ticketv"></output></label>
     <input type="range" id="ticket" min="1" max="25" step="1"><p>An assumption. Below this, the legal and diligence work is hard to justify.</p></div>
   <div class="fld"><label for="ind">Industry</label><select id="ind"><option value="">All industries</option></select></div>
-  <div class="tick"><input type="checkbox" id="only"><label for="only">Only companies that disclosed buying credits</label></div>
+  <div class="fld"><label for="who">Past purchases</label><select id="who"><option value="">Everyone</option><option value="b">Disclosed buying credits</option><option value="n">No purchase found yet</option></select></div>
 </form>
 <div class="sheet">
   <div class="shead"><div><h2 id="ttl"></h2><div class="ssub" id="sub" aria-live="polite"></div></div><button type="button" class="dl" id="csv">Download CSV</button></div>
@@ -126,6 +123,7 @@ ul.lim li{margin-bottom:10px}
 <section id="limits"><h2>What it does not do</h2>
 <ul class="lim">
   <li>Taxes paid last year are a guide to next year, not a forecast. A company may have its own credits, or no wish to buy.</li>
+  <li>Many buyers count the credits they bought inside the taxes they report, and some leave them out. The desk uses the larger of the two guides, so room is an estimate to start a call with.</li>
   <li>Where a company does not split out federal tax, the figure covers every jurisdiction, so its room is an upper bound. Those rows rank below the federal ones in the same group.</li>
   <li>Many buyers never say so in an annual report. "No purchase found" means exactly that. Private companies are not covered.</li>
   <li>The five test deals are invented, and the HubSpot account is a sandbox. No company here has been contacted. Nothing on this page is tax advice.</li>
@@ -144,7 +142,7 @@ python -m pytest -q tests</pre></div>
 </main>
 <script src="rank.js"></script>
 <script>
-const R = {"config":{"LIMIT_SHARE":0.75,"ONE_DEAL_SHARE":0.5,"MIN_TICKET":5.0,"SHORTLIST":20},"deals":[{"id":"D1","short":"Texas solar","credit":"Investment tax credit","tech":"utility-scale solar and storage","state":"Texas","size":40.0,"year":2026},{"id":"D2","short":"Oklahoma wind","credit":"Production tax credit","tech":"onshore wind","state":"Oklahoma","size":120.0,"year":2026},{"id":"D3","short":"Georgia factory","credit":"Advanced manufacturing credit","tech":"solar module factory","state":"Georgia","size":250.0,"year":2026},{"id":"D4","short":"Wisconsin biogas","credit":"Investment tax credit","tech":"biogas","state":"Wisconsin","size":12.0,"year":2026},{"id":"D5","short":"Illinois community solar","credit":"Investment tax credit","tech":"community solar portfolio","state":"Illinois","size":25.0,"year":2026}],"drafts":{},"findings":{"point":"4,203 companies tagged the income taxes they paid in their latest year. The desk keeps 1,564 listed ones that paid $10 million or more, or that mention these credits, and 1,332 of those split out the federal part.","rows":[["Companies that disclosed buying","114","Claude read passages from 190 companies' annual reports. 24 only sell their own credits and are left off every list; 29 mention the market without a purchase. 1 answers failed the quote or amount check and count as no evidence."],["Median amount bought","$62M","From the 63 buyers that gave a figure; 24 bought $100 million or more. Where the purchase sits inside the tax a company reports (25 cases), it was 55% of that tax at the median. The page's default lets one deal take 37.5%."]],"note":"Claude (claude-opus-5-5, Message Batches API) cost $0.52 in total, development included."}}, C = R.config;
+const R = {"config":{"LIMIT_SHARE":0.75,"ONE_DEAL_SHARE":0.5,"MIN_TICKET":5.0,"SHORTLIST":20},"deals":[{"id":"D1","short":"Texas solar","credit":"Investment tax credit","tech":"utility-scale solar and storage","state":"Texas","size":40.0,"year":2026},{"id":"D2","short":"Oklahoma wind","credit":"Production tax credit","tech":"onshore wind","state":"Oklahoma","size":120.0,"year":2026},{"id":"D3","short":"Georgia factory","credit":"Advanced manufacturing credit","tech":"solar module factory","state":"Georgia","size":250.0,"year":2026},{"id":"D4","short":"Wisconsin biogas","credit":"Investment tax credit","tech":"biogas","state":"Wisconsin","size":12.0,"year":2026},{"id":"D5","short":"Illinois community solar","credit":"Investment tax credit","tech":"community solar portfolio","state":"Illinois","size":25.0,"year":2026}],"drafts":{},"findings":{"point":"4,203 companies tagged the income taxes they paid in their latest year. The desk keeps 1,564 listed ones that paid $10 million or more, or that mention these credits, and 1,332 of those split out the federal part.","rows":[["Companies that disclosed buying","117","Claude read passages from 190 companies' annual reports. 24 only sell their own credits and are left off every list; 27 mention the market without a purchase. Code found every quote but 0 in the filing, and dropped 4 amounts that the quote did not contain."],["Median amount bought","$56M","From the 79 buyers that gave a figure; 29 bought $100 million or more. Where the purchase sits inside the tax a company reports (32 cases), it was 46% of that tax at the median. The page's default lets one deal take 37.5%."]],"note":"Claude (claude-opus-5-5, mostly through the Message Batches API) cost $1.20 in total, development included."}}, C = R.config;
 let ROWS = [], deal = null, view = [], open = null;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -154,8 +152,8 @@ const BADGE = {bought: "BOUGHT BEFORE", both: "BUYS AND SELLS"};
 const vals = () => ({size: Math.min(5000, Math.max(1, +$("#size").value || 1)), share: +$("#share").value / 100, ticket: +$("#ticket").value});
 
 function pool() {
-  const ind = $("#ind").value, only = $("#only").checked;
-  return ROWS.filter(r => (!ind || r.group_name === ind) && (!only || r.status === "bought" || r.status === "both"));
+  const ind = $("#ind").value, who = $("#who").value;
+  return ROWS.filter(r => (!ind || r.group_name === ind) && (!who || (who === "b") === (r.status === "bought" || r.status === "both")));
 }
 
 function draw() {
@@ -206,7 +204,7 @@ function results() {
 
 function pick(id) {
   deal = R.deals.find(d => d.id === id); open = null;
-  $("#size").value = deal.size; $("#share").value = C.ONE_DEAL_SHARE * 100; $("#ticket").value = C.MIN_TICKET; $("#ind").value = ""; $("#only").checked = false;
+  $("#size").value = deal.size; $("#share").value = C.ONE_DEAL_SHARE * 100; $("#ticket").value = C.MIN_TICKET; $("#ind").value = ""; $("#who").value = "";
   mark(); draw();
 }
 const mark = () => document.querySelectorAll(".ex").forEach(b => b.setAttribute("aria-pressed", String(!!deal && b.dataset.id === deal.id)));
@@ -214,7 +212,7 @@ const mark = () => document.querySelectorAll(".ex").forEach(b => b.setAttribute(
 $("#exs").innerHTML = R.deals.map(d => `<button type="button" class="ex" data-id="${d.id}" aria-pressed="false">$${d.size}M ${esc(d.short)}</button>`).join("");
 $("#exs").addEventListener("click", e => { const b = e.target.closest(".ex"); if (b) pick(b.dataset.id); });
 $("#size").addEventListener("input", () => { if (deal && +$("#size").value !== deal.size) { deal = null; mark(); } draw(); });
-for (const id of ["#share", "#ticket", "#ind", "#only"]) $(id).addEventListener("input", draw);
+for (const id of ["#share", "#ticket", "#ind", "#who"]) $(id).addEventListener("input", draw);
 $("#list").addEventListener("click", e => { const b = e.target.closest(".r"); if (!b) return; const c = +b.dataset.cik; open = open === c ? null : c; list(); const n = document.querySelector(`.r[data-cik="${c}"]`); if (n) n.focus(); });
 $("#csv").addEventListener("click", () => {
   const q = s => `"${String(s ?? "").replace(/"/g, '""')}"`;
