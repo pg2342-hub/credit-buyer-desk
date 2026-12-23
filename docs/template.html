@@ -144,7 +144,7 @@ const R = /*RESULTS*/null, C = R.config;
 let ROWS = [], deal = null, view = [], open = null;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let usd = m => m < 0 ? "-" + usd(-m) : m >= 1000 ? `$${(m / 1000).toFixed(1)}B` : m >= 10 ? `$${Math.round(m)}M` : `$${m.toFixed(1)}M`;
+const usd = m => m < 0 ? "-" + usd(-m) : m >= 1000 ? `$${(m / 1000).toFixed(1)}B` : m >= 10 ? `$${Math.round(m)}M` : `$${m.toFixed(1)}M`;
 const fmt = n => n.toLocaleString("en-US");
 const BADGE = {bought: "BOUGHT BEFORE", both: "BUYS AND SELLS"};
 const vals = () => ({size: Math.min(5000, Math.max(1, +$("#size").value || 1)), share: +$("#share").value / 100, ticket: +$("#ticket").value});
