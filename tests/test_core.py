@@ -10,7 +10,7 @@ from cbd import config as C, drafts, hubspot, passages, rank
 
 
 def row(cik=1, tax=200.0, status="mentions", basis="federal", name="Acme Foods Inc", **k):
-    return {"cik": cik, "name": name, "tax": tax, "basis": basis, "status": status, "fy": 2025, "quote": "", "url": "https://sec.gov/x", **k}
+    return {"cik": cik, "name": name, "tax": tax, "basis": basis, "status": status, "year_end": "December 2025", "quote": "", "url": "https://sec.gov/x", **k}
 
 
 def test_groups_and_order():
@@ -31,7 +31,7 @@ def test_quote_and_amount_checks():
 
 def test_draft_checks():
     p = drafts.payload(C.DEALS[0], row())
-    body = "Hi [Tax lead name],\nA $40 million investment tax credit for 2026 is for sale. Acme paid $200 million in federal taxes in fiscal 2025. Could we find 20 minutes?\n[Coverage banker]"
+    body = "Hi [Tax lead name],\nA $40 million investment tax credit for 2026 is for sale. Acme paid $200 million in federal taxes for the year ended December 2025. Could we find 20 minutes?\n[Coverage banker]"
     good = {"subject": "Texas solar credit", "body": body}
     assert drafts.check(p, good) == []
     assert drafts.check(p, {**good, "body": body + " You would save 8%."})

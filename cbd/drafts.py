@@ -50,7 +50,7 @@ def payload(deal, row):
     return {
         "company": row["name"],
         "deal": {"credit": deal["credit"], "technology": deal["tech"], "state": deal["state"], "size": money(deal["size"]), "tax_year": deal["year"]},
-        "cash_taxes": {"figure": money(row["tax"]), "kind": "federal income taxes paid" if row["basis"] == "federal" else "income taxes paid, all jurisdictions", "fiscal_year": row["fy"]},
+        "cash_taxes": {"figure": money(row["tax"]), "kind": "federal income taxes paid" if row["basis"] == "federal" else "income taxes paid, all jurisdictions", "for_the_year_ended": row["year_end"]},
         "past_purchase": row["quote"] if row["status"] in ("bought", "both") else None,
     }
 

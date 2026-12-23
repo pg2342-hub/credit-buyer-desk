@@ -114,7 +114,7 @@ def note_html(deal, row):
     lines = [
         f"<b>Why {e(row['name'])} is on the list for {e(deal_label(deal))}</b>",
         e(row["why"]),
-        f"Income taxes paid, fiscal {row['fy']}: ${row['tax']:,.0f}M ({'federal' if row['basis'] == 'federal' else 'all jurisdictions, so an upper bound'}).",
+        f"Income taxes paid, year ended {row['year_end']}: ${row['tax']:,.0f}M ({'federal' if row['basis'] == 'federal' else 'all jurisdictions, so an upper bound'}).",
         f"Estimated room for credits in a year: ${row['room']:,.0f}M. Could take ${row['take']:,.0f}M of this deal.",
     ]
     if row.get("quote"):

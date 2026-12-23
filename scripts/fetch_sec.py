@@ -118,6 +118,9 @@ def taxes(extra):
                     continue
                 old = rows.get(x["cik"])
                 if old and old["end"] != x["end"]:
+                    gap = (dt.date.fromisoformat(x["end"]) - dt.date.fromisoformat(old["end"])).days
+                    if not 350 <= gap <= 380:  # a trailing twelve months from a quarterly report, not a fiscal year
+                        continue
                     before[x["cik"]] = old["total"]
                 rows[x["cik"]] = {"cik": x["cik"], "name": x["entityName"], "total": x["val"], "end": x["end"], "accn": x["accn"]}
     assets = {}
@@ -139,7 +142,7 @@ def taxes(extra):
 
     def more(r):
         old = have.get(r["cik"])
-        if old and old["accn"] == r["accn"] and old["end"] == r["end"]:  # read on an earlier run, nothing new filed
+        if old and old["accn"] == r["accn"] and old["end"] == r["end"] and ("form" in old or "federal" in old):  # read on an earlier run, nothing new filed
             return {**old, **r, **{k: old[k] for k in ("name",)}}
         c = sec.get(f"https://data.sec.gov/api/xbrl/companyconcept/CIK{r['cik']:010d}/us-gaap/{FED}.json")
         if c:
@@ -148,6 +151,8 @@ def taxes(extra):
                 r["federal"] = max(f, key=lambda x: x["filed"])["val"]
         s = sec.get(f"https://data.sec.gov/submissions/CIK{r['cik']:010d}.json").json()
         r["name"], r["sic"], r["industry"] = s["name"], s["sic"], s["sicDescription"]
+        recent = s["filings"]["recent"]
+        r["form"] = dict(zip(recent["accessionNumber"], recent["form"])).get(r["accn"], "")
         r["ticker"], r["state"] = (s["tickers"] or [""])[0], s["addresses"]["business"]["stateOrCountry"]
         r["url"] = f"https://www.sec.gov/Archives/edgar/data/{r['cik']}/{r['accn'].replace('-', '')}/{r['accn']}-index.htm"
         return r

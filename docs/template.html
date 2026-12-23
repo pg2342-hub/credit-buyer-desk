@@ -130,7 +130,7 @@ ul.lim li{margin-bottom:10px}
 
 <aside class="side" aria-label="About this build">
   <nav aria-label="On this page"><a href="#tool">Try a deal</a><a href="#results">What it found</a><a href="#how">How it works</a><a href="#limits">What it does not do</a></nav>
-  <div><h3>Data</h3><p>Taxes and quotes: SEC EDGAR, fiscal 2025 figures and annual reports filed from December 2025 to December 2026, read on December 23, 2026. The yearly limit is Internal Revenue Code section 38(c). The one-deal share and smallest purchase are assumptions. The deals are invented.</p></div>
+  <div><h3>Data</h3><p>Taxes and quotes: SEC EDGAR, each company's latest fiscal year, and annual reports filed from December 2025 to December 2026, read on December 23, 2026. The yearly limit is Internal Revenue Code section 38(c). The one-deal share and smallest purchase are assumptions. The deals are invented.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12. The ranking, checks and page rebuild from the repo without keys.</p><pre>pip install -r requirements.txt
 python scripts/build_page.py
 python -m pytest -q tests</pre></div>
@@ -181,7 +181,7 @@ function strip(v) {
 
 function detail(r) {
   const v = vals(), d = deal && v.size === deal.size && R.drafts[`${deal.id}-${r.cik}`];
-  const room = `Paid ${usd(r.tax)} of ${r.basis === "federal" ? "federal income tax" : "income tax across all jurisdictions"} for fiscal ${r.fy}. At 75% that is ${usd(r.room)} of credits a year, and ${Math.round(v.share * 100)}% of it in one deal is ${usd(r.room * v.share)}.`;
+  const room = `Paid ${usd(r.tax)} of ${r.basis === "federal" ? "federal income tax" : "income tax across all jurisdictions"} for the year ended ${r.year_end}. At 75% that is ${usd(r.room)} of credits a year, and ${Math.round(v.share * 100)}% of it in one deal is ${usd(r.room * v.share)}.`;
   const ev = r.quote && r.status !== "mentions" ? `<h3>From its annual report</h3><blockquote>"${esc(r.quote)}"</blockquote><p><a href="${esc(r.url)}">Read the filing</a></p>` : `<h3>From its annual report</h3><p>${r.status === "mentions" ? "It mentions these credits but does not say it bought any." : "No purchase of transferable credits found."} <a href="${esc(r.url)}">Read the filing</a></p>`;
   const mail = d ? `<h3>First email, waiting for a banker</h3><div class="mail"><div class="mh"><span><b>Subject:</b> ${esc(d.subject)}</span><span class="chk ${d.problems.length ? "held" : ""}">${d.problems.length ? "HELD: " + esc(d.problems.join("; ")) : "PASSED CHECKS"}</span></div><pre>${esc(d.body)}</pre></div>` : `<h3>First email</h3><p>Claude drafted emails for the five test deals at their starting settings. Pick one on the left to read them.</p>`;
   return `<div class="det"><h3>Room for this deal</h3><p>${room}</p>${ev}${mail}</div>`;

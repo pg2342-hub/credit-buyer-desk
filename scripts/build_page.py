@@ -12,7 +12,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from cbd import config as C, drafts, passages, rank, store  # noqa: E402
 
-FIELDS = ["cik", "name", "ticker", "industry", "group_name", "tax", "basis", "fy", "status", "quote", "url"]
+FIELDS = ["cik", "name", "ticker", "industry", "group_name", "tax", "basis", "year_end", "status", "quote", "url"]
 
 
 def calibration(rows):

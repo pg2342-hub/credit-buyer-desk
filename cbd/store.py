@@ -1,5 +1,6 @@
 """Load what the scripts recorded, and join it into the one table the page and HubSpot both rank."""
 
+import datetime as dt
 import json
 import re
 from pathlib import Path
@@ -12,9 +13,15 @@ UP = {"USA", "US", "PLC", "LP", "LLC", "NV", "SA", "AG", "II", "III", "IV", "AES
 def pretty(name):
     """EDGAR names are often upper case with a state tag: "TRACTOR SUPPLY CO /DE/" -> "Tractor Supply Co"."""
     name = re.sub(r"\s*/[A-Za-z]{2,}/?\s*$", "", name).strip()
-    if name != name.upper():
-        return name
-    return " ".join(w if w.strip(",.") in UP else "-".join(p[:1].upper() + p[1:].lower() for p in w.split("-")) for w in name.split())
+    shout = name == name.upper()
+
+    def word(w):
+        bare = w.strip(",.")
+        if bare in UP or bare != bare.upper() or not (shout or len(bare) > 4):
+            return w
+        return "-".join(p[:1].upper() + p[1:].lower() for p in w.split("-"))
+
+    return " ".join(map(word, name.split()))
 
 
 def load(path, default=None):
@@ -54,9 +61,11 @@ def table():
     seen = {}
     for r in data["rows"]:
         fed = r.get("federal")
+        if r.get("form", "10-K")[:4] in ("20-F", "40-F"):  # foreign issuers: the tax is mostly not US tax
+            continue
         tax = (fed if fed is not None else r["total"]) / 1e6
         e = ev.get(str(r["cik"]), {"status": "none", "amount": None, "quote": "", "url": r["url"]})
-        row = {"cik": r["cik"], "name": pretty(r["name"]), "ticker": r["ticker"], "industry": r["industry"], "group_name": industry.group(r["sic"]), "state": r["state"], "tax": round(tax, 3), "basis": "federal" if fed is not None else "total", "fy": int(r["end"][:4]) - (1 if int(r["end"][5:7]) <= 5 else 0), "end": r["end"], **e, "tax_url": r["url"]}
+        row = {"cik": r["cik"], "name": pretty(r["name"]), "ticker": r["ticker"], "industry": r["industry"], "group_name": industry.group(r["sic"]), "state": r["state"], "tax": round(tax, 3), "basis": "federal" if fed is not None else "total", "year_end": dt.date.fromisoformat(r["end"]).strftime("%B %Y"), **e, "tax_url": r["url"]}
         # Parents and subsidiaries that share one filing pay tax as one group: keep the largest.
         k = r["accn"]
         if k in seen and rows[seen[k]]["tax"] >= row["tax"]:
