@@ -17,7 +17,8 @@ A seller of transferable tax credits needs buyers who pay enough federal tax to 
 
 | | Value | Where it comes from |
 |---|---|---|
-| Room for credits in a year | 75% of income tax paid | Internal Revenue Code section 38(c) |
+| Rough room for credits in a year | 75% of income tax paid, or the credits just bought if more | The 75% follows Internal Revenue Code section 38(c), which applies to tax before credits. Cash taxes stand in for it |
+| Places for companies with no purchase found | 6 of 20 | A choice, so past buyers do not fill every list |
 | Most of that room in one deal | 50% | Assumption, a slider on the page |
 | Smallest purchase worth a call | $5M | Assumption, a slider on the page |
 
@@ -41,6 +42,7 @@ The keyed steps run in GitHub Actions (`.github/workflows`), and what they retur
 ## Data and limits
 
 - Taxes, company names and quotes come from SEC EDGAR, read December 23, 2026. The five deals are invented, the HubSpot account is a sandbox, and no company was contacted.
-- Taxes paid last year do not forecast next year, and some companies count credits they bought inside the taxes they report.
+- Taxes paid last year do not forecast next year. Other credits use the same limit, and buyers can carry a credit back three years, which this does not model.
+- A few facts are fixed by hand, each with its reason, in `cbd/hand.py`.
 - Many buyers never say so in an annual report, so "no purchase found" means only that. Private companies are not covered.
 - Not tax advice.

@@ -40,7 +40,7 @@ def main():
         for d in C.DEALS:
             print(hub.approvals(d))
         return
-    rows, rec, res = store.table(), store.load("runs/drafts_final.json", {}), []
+    rows, rec, res = store.table(), store.final_drafts(), []
     started = dt.datetime.now(dt.timezone.utc)
     for d in C.DEALS:
         top = rank.shortlist(rows, d["size"])

@@ -13,12 +13,13 @@ about one transferable tax credit that is for sale. A banker reads, edits and ap
 Rules:
 - Plain text, under 110 words, no markdown and no lists. Open with "Hi [Tax lead name]," and sign as "[Coverage banker]".
 - Say what is for sale (credit, technology, state, size and tax year, as given), and why this company was picked, using only
-  the facts in the input. If "past_purchase" is given, refer to it as something in their public annual report. If it is
-  null, do not suggest they have bought credits before.
+  the facts in the input. If "past_purchase" is given, refer to it as something in their public annual report. Write its amount
+  only as given, never from the quote, which may be in thousands. If it is null, do not suggest they have bought credits before.
 - State the company's cash taxes figure at most once, rounded as given, and say it comes from their public filings. If it is
   null, leave taxes paid out.
 - End with one easy ask: a 20 minute call to hear whether they are looking at credits for that tax year.
-- Never promise or estimate savings, a discount, a price, a return or a tax result. Never give tax advice. Never say the
+- If the taxes paid are for all jurisdictions, do not call them federal.
+- Never promise or estimate savings, a discount, a price, a return or a tax result, or say what credits do to a tax bill. Never give tax advice. Never say the
   credit is safe, guaranteed, certain or low risk. Do not say other buyers are interested. Do not invent names or numbers.
 
 Return JSON matching the schema."""
@@ -31,13 +32,14 @@ SCHEMA = {
 }
 
 BANNED = [
-    (r"\bguarantee|\brisk[- ]free|\blow[- ]risk|\bno risk", "a safety promise"),
-    (r"\bsav(e|es|ing|ings)\b", "a savings claim"),
-    (r"\bdiscount|\bcents\b|\bpric(e|ed|ing)\b|\breturn(s)? of\b", "a price or return"),
+    (r"\bguarantee|\brisk[- ]free|\b(low|no|little)[- ]risk|\bsafe(ly|ty)?\b|\bsecure\b|\b(is|are) (\w+ )?certain\b|\bcertain to\b", "a safety promise"),
+    (r"\bsav(e|es|ing|ings)\b|\b(lower|cut|reduc\w+|shrink|trim|offset\w*|eliminat\w+)\b[^.]{0,40}\b(tax|bill|liabilit)", "a tax result"),
+    (r"\bdiscount|\bcents\b|\bpric(e|ed|ing)\b|\breturns?\b(?= (of|on))|\b(below|under) (face|par)\b|%|\bpercent\b", "a price or return"),
     (r"\bother (buyers|companies|investors)\b|\bstrong interest\b", "a claim about other buyers"),
     (r"[\w.+-]+@[\w-]+\.\w+", "an email address"),
 ]
 NUM = re.compile(r"\d[\d,]*(?:\.\d+)?")
+MONEY = re.compile(r"\$\s?(\d[\d,]*(?:\.\d+)?)(?:[\s-]?(million|billion|thousand|[mb])\b)?", re.I)
 
 
 def money(m):
@@ -51,13 +53,18 @@ def payload(deal, row):
     return {
         "company": row["name"],
         "deal": {"credit": deal["credit"], "technology": deal["tech"], "state": deal["state"], "size": money(deal["size"]), "tax_year": deal["year"]},
-        "cash_taxes": None if row["tax"] < 1 else {"figure": money(row["tax"]), "kind": "federal income taxes paid" if row["basis"] == "federal" else "income taxes paid, all jurisdictions", "for_the_year_ended": row["year_end"]},
-        "past_purchase": row["quote"] if row["status"] in ("bought", "both") else None,
+        "cash_taxes": None if (row["tax"] or 0) < 1 else {"figure": money(row["tax"]), "kind": "federal income taxes paid" if row["basis"] == "federal" else "income taxes paid, all jurisdictions", "for_the_year_ended": row["year_end"]},
+        "past_purchase": {"quote": row["quote"], "amount": money(row["amount"]) if row["amount"] else None, "year": row["amount_year"]} if row["status"] in ("bought", "both") else None,
     }
 
 
 def prompt(p):
     return "Draft the email.\n\nInput:\n" + json.dumps(p, indent=1)
+
+
+def _money(s):
+    """Every dollar figure as (number, unit), so $50 billion never passes for $50 million."""
+    return {(n.replace(",", "").rstrip("."), {"m": "million", "b": "billion"}.get(u.lower(), u.lower())) for n, u in MONEY.findall(s)}
 
 
 def _nums(s):
@@ -77,7 +84,12 @@ def check(p, d):
         return [f"no draft ({d['error']})"]
     body, text = d["body"], d["subject"] + " " + d["body"]
     out = []
-    extra = _nums(text) - _nums(json.dumps(p)) - {"20"}
+    given = [p["deal"]["size"], (p["cash_taxes"] or {}).get("figure"), (p["past_purchase"] or {}).get("amount")]
+    wrong = _money(text) - _money(" ".join(x for x in given if x))
+    if wrong:
+        out.append("dollar figure not in the input: " + ", ".join(sorted(" ".join(x).strip() for x in wrong)))
+    rest = re.sub(r"\b20([- ]minute)", r"\1", MONEY.sub(" ", text))
+    extra = _nums(rest) - _nums(json.dumps(p))
     if extra:
         out.append("number not in the input: " + ", ".join(sorted(extra)))
     for rx, what in BANNED:
@@ -92,6 +104,8 @@ def check(p, d):
         out.append("company name missing")
     if not _nums(p["deal"]["size"]) <= _nums(text):
         out.append("deal size missing")
-    if p["past_purchase"] is None and re.search(r"\b(previously|already|have|has|past|prior)\b[^.]{0,40}\b(bought|purchas)", body, re.I):
+    if (p["cash_taxes"] or {}).get("kind", "").endswith("all jurisdictions") and re.search(r"\bfederal (income )?tax(es)?\b(?! credit)", text, re.I):
+        out.append("calls the total tax federal")
+    if p["past_purchase"] is None and re.search(r"\b(you|your|company|report|filings?)\b[^.]{0,60}\b(bought|purchased|acquired|purchases?)\b", body, re.I):
         out.append("suggests a past purchase with no evidence")
     return out

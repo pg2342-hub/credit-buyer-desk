@@ -4,7 +4,6 @@ Every number on the page is computed here from the recorded files.
 """
 
 import json
-import re
 import statistics
 import subprocess
 import sys
@@ -13,13 +12,18 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from cbd import config as C, drafts, passages, rank, store  # noqa: E402
 
-FIELDS = ["cik", "name", "ticker", "industry", "group_name", "tax", "amount", "basis", "year_end", "status", "quote", "url"]
+FIELDS = ["cik", "name", "ticker", "industry", "group_name", "tax", "room", "amount", "amount_year", "basis", "year_end", "status", "went_wrong", "quote", "url"]
+
+
+def current(r):
+    """Bought for the latest fiscal year, not an older deal and not a commitment over many years."""
+    return (r["amount_year"] or 0) >= int(r["year_end"][-4:]) and (r["years_covered"] or 1) == 1
 
 
 def calibration(rows):
     """How much buyers bought, and for those whose tax figure includes the purchase, what share of that tax it was."""
     got = [r for r in rows if r["status"] in ("bought", "both") and r["amount"]]
-    share = [r["amount"] / r["tax"] for r in got if re.search(r"\binclud", r["quote"], re.I) and 0 < r["amount"] <= r["tax"]]
+    share = [r["amount"] / r["tax"] for r in got if r["taxes_paid_figure"] == "includes" and current(r) and r["tax"] and r["amount"] <= r["tax"]]
     return got, share
 
 
@@ -49,14 +53,14 @@ def findings(rows, n_all):
     got, share = calibration(rows)
     p1, p2 = store.load("runs/hubspot_pass1.json"), store.load("runs/hubspot_pass2.json")
     runs, spend = draft_runs(rows), store.load("out/spend.json", [])
-    out = [["Companies that disclosed buying", f"{n_past}", f"Claude read passages from {len(answers):,} companies' annual reports. {by['sold']} only sell their own credits and are left off every list; {by['mentions']} mention the market without a purchase. {found} and dropped {no_amount} amounts that the quote did not contain."]]
+    out = [["Companies that disclosed buying", f"{n_past}", f"Claude read passages from {len(answers):,} companies' annual reports. {by['sold']} describe selling or making their own credits and are left off every list; {by['mentions']} mention credits without a purchase of this kind. {found} and dropped {no_amount} amounts that the quote did not contain."]]
     if got:
         med = statistics.median(r["amount"] for r in got)
         out.append(["Median amount bought", f"${med:,.0f}M", f"From the {len(got)} buyers that gave a figure; {sum(r['amount'] >= 100 for r in got)} bought $100 million or more. Where the purchase sits inside the tax a company reports ({len(share)} cases), it was {statistics.median(share) * 100:.0f}% of that tax at the median. The page's default lets one deal take {C.LIMIT_SHARE * C.ONE_DEAL_SHARE * 100:.1f}%."])
     past = [r for r in rows if r["status"] in ("bought", "both")]
     fits = [r for r in past if rank.place(r, 40)]
-    missed = [r for r in fits if not rank.place({**r, "amount": None}, 40)]
-    out.append(["Buyers a tax-only list would miss", f"{len(missed)}", f"Of {len(fits)} past buyers that fit a $40M deal at the default settings, these report too little tax to make the list without the purchase itself. Comcast and L3Harris are two of them."])
+    missed = [r for r in fits if not rank.place({**r, "room": C.LIMIT_SHARE * (r["tax"] or 0)}, 40)]
+    out.append(["Buyers a tax-only list would miss", f"{len(missed)}", f"{len(fits)} past buyers could take at least $5M of a $40M deal at the default settings. These report too little tax to be found without reading what they bought."])
     if p1 and p2:
         w = p1["writes"]
         out.append(["Written to HubSpot, five deals", f"{p1['write_total']:,}", f"{w.get('deals', 0)} deals, {w.get('companies', 0)} companies, {w.get('notes', 0)} notes, {w.get('tasks', 0)} approval tasks and {w.get('links', 0)} links, in {p1['seconds'] // 60 or 1} minutes. A second pass over the same deals wrote {p2['write_total']}."])
@@ -72,16 +76,16 @@ def findings(rows, n_all):
 
 def main():
     rows, n_all = store.table(), store.load("data/taxes.json")["companies_with_taxes"]
-    keep = [r for r in rows if rank.room(r) > 0]
+    keep = [r for r in rows if r["room"] > 0]
     slim = [[(r[f] if f != "quote" or r["status"] in ("bought", "both") else "") for f in FIELDS] for r in keep]
     Path("docs/companies.json").write_text(json.dumps({"fields": FIELDS, "rows": slim}, separators=(",", ":")))
-    rec, shown = store.load("runs/drafts_final.json", {}), {}
+    rec, shown = store.load(f"runs/drafts_run{C.FINAL_RUN}.json", {}), {}
     for d in C.DEALS:
         for r in rank.shortlist(rows, d["size"]):
             k = f"{d['id']}-{r['cik']}"
             if k in rec:
                 shown[k] = {**rec[k], "problems": drafts.check(drafts.payload(d, r), rec[k])}
-    res = {"config": {k: getattr(C, k) for k in ("LIMIT_SHARE", "ONE_DEAL_SHARE", "MIN_TICKET", "SHORTLIST")}, "deals": C.DEALS, "drafts": shown, "findings": findings(rows, n_all)}
+    res = {"config": {k: getattr(C, k) for k in ("LIMIT_SHARE", "ONE_DEAL_SHARE", "MIN_TICKET", "SHORTLIST", "NEW_NAMES")}, "deals": C.DEALS, "drafts": shown, "findings": findings(rows, n_all)}
     store.dump("out/results.json", res)
     page = Path("docs/template.html").read_text().replace("/*RESULTS*/null", json.dumps(res, separators=(",", ":")).replace("</", "<\\/"))
     Path("docs/index.html").write_text(page)

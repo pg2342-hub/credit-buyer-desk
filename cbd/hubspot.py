@@ -7,10 +7,14 @@ Every pass looks for what already exists first, so running it twice writes nothi
 import collections
 import datetime as dt
 import html
+import re
 import time
 
 BASE = "https://api.hubapi.com"
 TAG = "Credit buyer desk"
+# HubSpot's fixed ids for "note on company", "note on deal", "task on company", "task on deal".
+TYPES = {("notes", "companies"): 190, ("notes", "deals"): 214, ("tasks", "companies"): 192, ("tasks", "deals"): 216}
+READY = "Approve outreach"
 
 
 class Http:
@@ -50,7 +54,7 @@ def deal_label(deal):
 class Hub:
     def __init__(self, http):
         self.h = http
-        self.writes = collections.Counter()
+        self.writes, self.seen = collections.Counter(), {}
 
     def _find(self, obj, prop, value):
         body = {"filterGroups": [{"filters": [{"propertyName": prop, "operator": "EQ", "value": value}]}], "properties": [prop], "limit": 1}
@@ -58,9 +62,12 @@ class Hub:
         return r[0]["id"] if r else None
 
 
-    def create(self, obj, props):
+    def create(self, obj, props, on=None):
+        """Create one record, already attached to its deal and company, so a run cut off half way leaves nothing loose."""
         self.writes[obj] += 1
-        return self.h("POST", f"/crm/v3/objects/{obj}", json={"properties": props})["id"]
+        links = [{"to": {"id": i}, "types": [{"associationCategory": "HUBSPOT_DEFINED", "associationTypeId": TYPES[obj, other]}]} for other, i in (on or {}).items()]
+        self.writes["links"] += len(links)
+        return self.h("POST", f"/crm/v3/objects/{obj}", json={"properties": props, "associations": links})["id"]
 
     def link(self, a, aid, b, bid):
         self.writes["links"] += 1
@@ -81,41 +88,51 @@ class Hub:
         if not did:
             did = self.create("deals", {"dealname": deal_label(deal), "amount": str(int(deal["size"] * 1e6)), "pipeline": "default", "dealstage": "qualifiedtobuy", "description": "Invented test deal in a sandbox account. No real project or seller."})
         on_deal = self.linked("deals", did, "companies")
+        noted, tasked = self.marks(did, "notes", "hs_note_body"), self.marks(did, "tasks", "hs_task_subject")
         added = 0
         for row in rows:
-            cid = self._find("companies", "name", company_label(row))
-            if cid in on_deal:
-                continue
+            label = company_label(row)
+            cid = self.seen.get(label) or self._find("companies", "name", label)
+            before = sum(self.writes.values())
             if not cid:
-                cid = self.create("companies", {"name": company_label(row), "description": f"{TAG}: public company from SEC filings, not a customer."})
-            nid = self.create("notes", {"hs_timestamp": now_ms(), "hs_note_body": note_html(deal, row)})
-            self.link("notes", nid, "companies", cid)
-            self.link("notes", nid, "deals", did)
-            tid = self.create("tasks", task_props(deal, row, drafts.get(str(row["cik"]))))
-            self.link("tasks", tid, "companies", cid)
-            self.link("tasks", tid, "deals", did)
-            self.link("deals", did, "companies", cid)  # last, so a company cut off half way is picked up again next pass
-            added += 1
+                cid = self.create("companies", {"name": label, "description": f"{TAG}: public company from SEC filings, not a customer."})
+            self.seen[label] = cid  # HubSpot's search lags a few seconds behind what was just written
+            if row["cik"] not in noted:
+                self.create("notes", {"hs_timestamp": now_ms(), "hs_note_body": note_html(deal, row)}, {"companies": cid, "deals": did})
+            if row["cik"] not in tasked:
+                self.create("tasks", task_props(deal, row, drafts.get(str(row["cik"]))), {"companies": cid, "deals": did})
+            if cid not in on_deal:
+                self.link("deals", did, "companies", cid)
+            added += sum(self.writes.values()) > before
         return {"deal": deal["id"], "companies_added": added, "already_there": len(rows) - added}
 
-    def approvals(self, deal):
-        """How many drafts a banker has approved (task marked done) and how many still wait."""
-        did = self._find("deals", "dealname", deal_label(deal))
-        ids = sorted(self.linked("deals", did, "tasks")) if did else []
-        n = collections.Counter()
+    def read(self, obj, ids, prop):
+        ids = sorted(ids)
         for i in range(0, len(ids), 100):
-            r = self.h("POST", "/crm/v3/objects/tasks/batch/read", json={"properties": ["hs_task_status"], "inputs": [{"id": x} for x in ids[i : i + 100]]})
-            n.update("approved" if x["properties"]["hs_task_status"] == "COMPLETED" else "waiting" for x in r["results"])
+            r = self.h("POST", f"/crm/v3/objects/{obj}/batch/read", json={"properties": [prop, "hs_task_status"] if obj == "tasks" else [prop], "inputs": [{"id": x} for x in ids[i : i + 100]]})
+            yield from (x["properties"] for x in r["results"])
+
+    def marks(self, did, obj, prop):
+        """The companies this deal already has a note or task for, by the CIK written in each."""
+        return {int(m[1]) for x in self.read(obj, self.linked("deals", did, obj), prop) if (m := re.search(r"CIK (\d+)", x[prop] or ""))}
+
+    def approvals(self, deal):
+        """How many drafts a banker has approved (task marked done) and how many still wait. Write-by-hand tasks do not count."""
+        did = self._find("deals", "dealname", deal_label(deal))
+        n = collections.Counter()
+        for x in self.read("tasks", self.linked("deals", did, "tasks") if did else [], "hs_task_subject"):
+            if x["hs_task_subject"].startswith(READY):
+                n["approved" if x["hs_task_status"] == "COMPLETED" else "waiting"] += 1
         return {"deal": deal["id"], "approved": n["approved"], "waiting": n["waiting"]}
 
 
 def note_html(deal, row):
     e = html.escape
     lines = [
-        f"<b>Why {e(row['name'])} is on the list for {e(deal_label(deal))}</b>",
+        f"<b>Why {e(company_label(row))} is on the list for {e(deal_label(deal))}</b>",
         e(row["why"]),
-        f"Income taxes paid, year ended {row['year_end']}: ${row['tax']:,.0f}M ({'federal' if row['basis'] == 'federal' else 'all jurisdictions, so an upper bound'}).",
-        f"Estimated room for credits in a year: ${row['room']:,.0f}M. Could take ${row['take']:,.0f}M of this deal.",
+        "Income taxes paid: not tagged in its filings." if row["tax"] is None else f"Income taxes paid, year ended {row['year_end']}: ${row['tax']:,.0f}M ({'federal' if row['basis'] == 'federal' else 'all jurisdictions, so an upper bound'}).",
+        f"Rough room for credits in a year: ${row['room']:,.0f}M. Could take ${row['take']:,.0f}M of this deal.",
     ]
     if row.get("quote"):
         lines.append(f"From its 10-K: &ldquo;{e(row['quote'])}&rdquo;")
@@ -126,11 +143,11 @@ def note_html(deal, row):
 def task_props(deal, row, draft):
     ok = draft and not draft["problems"]
     if ok:
-        subject = f"Approve outreach: {row['name']} ({deal['id']})"
+        subject = f"{READY}: {company_label(row)}, {deal['id']}"
         body = f"Read, edit and mark this task done to approve. Nothing has been sent.<br><br><b>Subject:</b> {html.escape(draft['subject'])}<br><br>" + html.escape(draft["body"]).replace("\n", "<br>")
     else:
-        why = "; ".join(draft["problems"]) if draft else "no draft"
-        subject = f"Write outreach by hand: {row['name']} ({deal['id']})"
-        body = f"The draft was held back: {html.escape(why)}"
+        why = "; ".join(draft["problems"]) if draft else "a credit it bought before went wrong. Read the note and call first" if row["went_wrong"] else "no draft"
+        subject = f"Write outreach by hand: {company_label(row)}, {deal['id']}"
+        body = f"No draft to approve: {html.escape(why)}"
     due = str(int(now_ms()) + 86400000)
     return {"hs_task_subject": subject, "hs_task_body": body, "hs_task_status": "NOT_STARTED", "hs_task_priority": "HIGH" if row["status"] in ("bought", "both") else "MEDIUM", "hs_task_type": "TODO", "hs_timestamp": due}

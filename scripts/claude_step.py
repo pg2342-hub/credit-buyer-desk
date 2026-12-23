@@ -18,6 +18,8 @@ def draft_inputs():
     rows, out = store.table(), {}
     for d in C.DEALS:
         for r in rank.shortlist(rows, d["size"]):
+            if r["went_wrong"]:  # a banker calls these; no draft
+                continue
             out[f"{d['id']}-{r['cik']}"] = drafts.payload(d, r)
     return out
 
