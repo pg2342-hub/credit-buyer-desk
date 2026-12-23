@@ -100,11 +100,11 @@ def year_long(x):
 def scale_error(r, assets):
     """Some filers tag thousands as dollars, which turns $42 million of tax into $42 billion.
 
-    Tax above half of everything the company owns, or 200 times the year before, is a tagging error. It is dropped, not guessed at.
+    Tax above half of everything the company owns, or (when assets are missing) 200 times the year before, is a tagging error. It is dropped, not guessed at.
     """
-    if r["cik"] in assets and r["total"] > 0.5 * assets[r["cik"]] and r["total"] >= FLOOR:
-        return True
-    before = r.get("total_2024")
+    if r["cik"] in assets:
+        return r["total"] >= FLOOR and r["total"] > 0.5 * assets[r["cik"]]
+    before = r.get("prior")
     return bool(before and before > 0 and r["total"] >= FLOOR and r["total"] > 200 * before)
 
 
@@ -124,8 +124,11 @@ def taxes(extra):
     for q in ("CY2025Q2I", "CY2025Q3I", "CY2025Q4I", "CY2026Q1I", "CY2026Q2I", "CY2026Q3I"):
         assets.update({x["cik"]: x["val"] for x in sec.frame("Assets", q)})
     for c, r in rows.items():
-        r["total_2024"] = before.get(c)
+        r["prior"] = before.get(c)
     wrong = sorted(r["name"] for r in rows.values() if scale_error(r, assets))
+    for r in rows.values():
+        if r["total"] >= FLOOR and (scale_error(r, assets) or r["total"] > 50 * (r["prior"] or 1e18) or r["total"] > 0.15 * assets.get(r["cik"], 1e18)):
+            print("check", r["name"], r["total"], r["prior"], assets.get(r["cik"]), scale_error(r, assets))
     print(f"{len(wrong)} dropped as tagging errors: {wrong}")
     n = len(rows)
     rows = {c: r for c, r in rows.items() if not scale_error(r, assets)}

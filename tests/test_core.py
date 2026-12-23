@@ -89,6 +89,6 @@ def test_thousands_tagged_as_dollars_are_dropped():
     spec = importlib.util.spec_from_file_location("fetch_sec", "scripts/fetch_sec.py")
     f = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(f)
-    assert f.scale_error({"cik": 1, "total": 42.4e9, "total_2024": 41e9}, {1: 1.6e9})  # both years wrong: assets catch it
-    assert f.scale_error({"cik": 2, "total": 30e9, "total_2024": 28e6}, {})
-    assert not f.scale_error({"cik": 3, "total": 19e9, "total_2024": 26e9}, {3: 360e9})
+    assert f.scale_error({"cik": 1, "total": 42.4e9, "prior": 41e9}, {1: 1.6e9})  # both years wrong: assets catch it
+    assert f.scale_error({"cik": 2, "total": 30e9, "prior": 28e6}, {})
+    assert not f.scale_error({"cik": 3, "total": 19e9, "prior": 26e9}, {3: 360e9})
