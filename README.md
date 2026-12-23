@@ -1,6 +1,6 @@
 # Credit buyer desk
 
-Enter a clean energy tax credit that is for sale, and get a ranked list of the listed companies that could buy it, with the reason each one is there.
+Enter a clean energy tax credit that is for sale, and get a ranked list of the public companies that could buy it, with the reason each one is there.
 
 **Try it:** https://pranavgudise.dev/credit-buyer-desk/
 
