@@ -63,7 +63,7 @@ def findings(rows, n_all):
     out.append(["Buyers a tax-only list would miss", f"{len(missed)}", f"{len(fits)} past buyers could take at least $5M of a $40M deal at the default settings. These report too little tax to be found without reading what they bought."])
     if p1 and p2:
         w = p1["writes"]
-        out.append(["Written to HubSpot, five deals", f"{p1['write_total']:,}", f"{w.get('deals', 0)} deals, {w.get('companies', 0)} companies, {w.get('notes', 0)} notes, {w.get('tasks', 0)} approval tasks and {w.get('links', 0)} links, in {p1['seconds'] // 60 or 1} minutes. A second pass over the same deals wrote {p2['write_total']}."])
+        out.append(["Written to HubSpot, five deals", f"{p1['write_total']:,}", f"{w.get('deals', 0)} deals, {w.get('companies', 0)} companies, {w.get('notes', 0)} notes, {w.get('tasks', 0)} tasks for a banker and {w.get('links', 0)} links, in {p1['seconds'] // 60 or 1} minutes. A second pass over the same deals wrote {p2['write_total']}."])
     if runs:
         ok = [sum(not v for v in r.values()) for r in runs]
         n = sum(len(r) for r in runs)
