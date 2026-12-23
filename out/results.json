@@ -60,12 +60,17 @@
    [
     "Companies that disclosed buying",
     "117",
-    "Claude read passages from 190 companies' annual reports. 24 only sell their own credits and are left off every list; 27 mention the market without a purchase. Code found every quote but 0 in the filing, and dropped 4 amounts that the quote did not contain."
+    "Claude read passages from 190 companies' annual reports. 24 only sell their own credits and are left off every list; 27 mention the market without a purchase. Code found every quote in the filing word for word, and dropped 4 amounts that the quote did not contain."
    ],
    [
     "Median amount bought",
     "$56M",
     "From the 79 buyers that gave a figure; 29 bought $100 million or more. Where the purchase sits inside the tax a company reports (32 cases), it was 46% of that tax at the median. The page's default lets one deal take 37.5%."
+   ],
+   [
+    "Buyers a tax-only list would miss",
+    "11",
+    "Of 104 past buyers that fit a $40M deal at the default settings, these report too little tax to make the list without the purchase itself. Their credits had already paid the bill."
    ]
   ]
  }
