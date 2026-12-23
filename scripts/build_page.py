@@ -68,7 +68,7 @@ def findings(rows, n_all):
         ok = [sum(not v for v in r.values()) for r in runs]
         n = sum(len(r) for r in runs)
         held = f" Held drafts become a write-by-hand task: {'; '.join(sorted({x.split(':')[0] for r in runs for v in r.values() for x in v}))}." if sum(ok) < n else ""
-        out.append([f"Email drafts that passed every check, {len(runs)} run{'s' if len(runs) > 1 else ''}", f"{sum(ok)} of {n}", f"{', '.join(map(str, ok))} of {len(runs[0])} a run. Code checks every number, the deal size, and that nothing promises a saving, a price or a safe credit.{held}"])
+        out.append([f"Email drafts that passed every check, {len(runs)} run{'s' if len(runs) > 1 else ''}", f"{sum(ok)} of {n}", f"{', '.join(map(str, ok))} of {len(runs[0])} a run. Code checks every number, the deal size, and that nothing promises a saving, a price or a safe credit. A past buyer whose last credit was recaptured gets no draft, only a task to call.{held}"])
     point = f"{n_all:,} companies tagged the income taxes they paid in their latest year. The desk keeps {len(rows):,} public companies that paid $10 million or more, or that mention these credits, and {fed:,} of those split out the federal part."
     note = f"Claude (claude-opus-5-5, mostly through the Message Batches API) cost ${sum(s['cost_usd'] for s in spend):.2f} in total, development included." if spend else ""
     return {"point": point, "rows": out, "note": note}

@@ -60,7 +60,7 @@
 .content section{scroll-margin-top:16px}
 .point{font-size:17px;max-width:42em;margin:0 0 20px}
 .res{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
-.rrow{display:grid;grid-template-columns:minmax(0,14em) 8em minmax(0,1fr);gap:20px;align-items:baseline;padding:18px 22px}
+.rrow{display:grid;grid-template-columns:minmax(0,13em) 150px minmax(0,1fr);gap:20px;align-items:baseline;padding:18px 22px}
 .rrow+.rrow{border-top:1px solid var(--rule-soft)}
 .rrow .what{font-weight:500;font-size:15px;line-height:1.4}
 .rrow .score{white-space:nowrap;font:300 30px/1 var(--serif);font-variant-numeric:tabular-nums}
@@ -159,7 +159,7 @@ function draw() {
   $("#sharev").textContent = `${Math.round(v.share * 100)}%`; $("#ticketv").textContent = `$${v.ticket}M`;
   const whole = all.filter(r => r.group % 2 === 0).length, past = all.filter(r => r.group < 2).length;
   $("#ttl").textContent = `$${fmt(v.size)}M ${deal ? deal.credit.toLowerCase() + ", " + deal.tech : "tax credit"}${deal ? ", " + deal.state : ""}`;
-  $("#sub").textContent = `${fmt(all.length)} companies could take part, ${fmt(whole)} of them the whole deal. ${fmt(past)} disclosed buying credits. The ${view.length} below keep ${view.filter(r => r.group > 1).length} places for companies with no purchase found.`;
+  $("#sub").textContent = `${fmt(all.length)} companies could take part, ${fmt(whole)} of them the whole deal. ${$("#who").value ? `The closest ${view.length} are below.` : `${fmt(past)} disclosed buying credits. The ${view.length} below include ${view.filter(r => r.group > 1).length} with no purchase found.`}`;
   strip(v); list();
 }
 
