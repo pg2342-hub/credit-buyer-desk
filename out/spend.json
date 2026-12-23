@@ -10,5 +10,17 @@
    "input_tokens": 180185,
    "output_tokens": 14906
   }
+ },
+ {
+  "cost_usd": 0.5239,
+  "requests": 190,
+  "run": "1",
+  "step": "filings",
+  "usage": {
+   "cache_creation_input_tokens": 699,
+   "cache_read_input_tokens": 132111,
+   "input_tokens": 180185,
+   "output_tokens": 14856
+  }
  }
 ]

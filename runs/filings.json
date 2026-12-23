@@ -1,12 +1,12 @@
 {
  "1005210": {
   "amount_musd": null,
-  "quote": "The amount recognized reflects the Partnership\u2019s estimate of credits earned based on currently available guidance, applicable carbon intensity scores, and anticipated monetization values.",
+  "quote": "The amount recognized reflects our estimate of credits earned based on currently available guidance, carbon intensity scores measured using the applicable 45ZCF GREET model provided by the DOE, and anticipated monetization values.",
   "status": "sold"
  },
  "100885": {
   "amount_musd": null,
-  "quote": "the increase was more than offset by a $115 million reduction in deferred tax expense resulting from newly enacted Kansas legislation, along with the favorable impact of purchased tax credits during the year.",
+  "quote": "While pre-tax income was higher in 2025, the increase was more than offset by a $115 million reduction in deferred tax expense resulting from newly enacted Kansas legislation, along with the favorable impact of purchased tax credits during the year.",
   "status": "bought"
  },
  "1013934": {
@@ -26,7 +26,7 @@
  },
  "1030469": {
   "amount_musd": null,
-  "quote": "Income taxes paid includes purchased transferable tax credits of $61.7 million in 2025 and $20.0 million in 2024.",
+  "quote": "(1) Income taxes paid includes purchased transferable tax credits of $61.7 million in 2025 and $20.0 million in 2024.",
   "status": "mentions"
  },
  "1035002": {
@@ -35,7 +35,7 @@
   "status": "mentions"
  },
  "1041061": {
-  "amount_musd": null,
+  "amount_musd": 46,
   "quote": "Include $46 million paid to a third party for a transferable tax credit accounted for under ASC 740.",
   "status": "bought"
  },
@@ -61,7 +61,7 @@
  },
  "1050441": {
   "amount_musd": null,
-  "quote": "Purchased transferable tax credits (3,195) 1.63 % (1,700) 5.62 % \u2014 \u2014 %",
+  "quote": "the tax benefit from the solar investment tax credits purchased at discount, low-income housing tax credit equity investment, tax-exempt interest income and tax-exempt income from the increase in the cash surrender value of BOLI.",
   "status": "bought"
  },
  "1050915": {
@@ -87,7 +87,7 @@
  "1093691": {
   "amount_musd": null,
   "quote": "As the ITC is considered a transferable tax credit, the Company accounts for it as a grant related to assets.",
-  "status": "sold"
+  "status": "mentions"
  },
  "1096343": {
   "amount_musd": 86.4,
@@ -95,13 +95,13 @@
   "status": "bought"
  },
  "1098151": {
-  "amount_musd": null,
-  "quote": "During 2025, the Company purchased renewable energy tax credits and calculated a provision for income tax discount of $296 thousand.",
+  "amount_musd": 7.2,
+  "quote": "Additionally, the Company paid $7.2 million to purchase tax credits to be utilized in future periods.",
   "status": "bought"
  },
  "1114927": {
   "amount_musd": 14.218,
-  "quote": "Purchase of tax credit (14,218 )",
+  "quote": "In 2025, tax expense decreased to $6,277,000 from $7,806,000 in 2024, due to the execution of a tax planning strategy that involved purchasing investment tax credits under the Inflation Reduction Act of 2022 tied to alternative energy projects.",
   "status": "bought"
  },
  "1120370": {
@@ -111,7 +111,7 @@
  },
  "1123852": {
   "amount_musd": null,
-  "quote": "(a)Includes proceeds from tax credit transfers.",
+  "quote": "Includes proceeds from tax credit transfers.",
   "status": "sold"
  },
  "1130464": {
@@ -125,13 +125,13 @@
   "status": "bought"
  },
  "1156039": {
-  "amount_musd": 1304,
+  "amount_musd": null,
   "quote": "During 2025 and 2024. we utilized transferable federal tax credits of $1,304 and $108, respectively, to satisfy our federal income taxes due.",
-  "status": "bought"
+  "status": "mentions"
  },
  "1161728": {
   "amount_musd": null,
-  "quote": "Changes in income taxes paid/received - includes proceeds from renewable tax credits transferred to other corporate taxpayers during 2025 and 2024 of $10.9 million and $18.5 million, respectively",
+  "quote": "includes proceeds from renewable tax credits transferred to other corporate taxpayers during 2025 and 2024 of $10.9 million and $18.5 million, respectively",
   "status": "sold"
  },
  "1166691": {
@@ -146,16 +146,16 @@
  },
  "1170010": {
   "amount_musd": null,
-  "quote": "Amounts for fiscal 2026 and fiscal 2025 include costs incurred to purchase federal tax credits.",
+  "quote": "(1) Amounts for fiscal 2026 and fiscal 2025 include costs incurred to purchase federal tax credits.",
   "status": "bought"
  },
  "1178970": {
   "amount_musd": null,
   "quote": "The US federal amount of income taxes paid during the 2025 includes the net cost of the transferrable tax credits.",
-  "status": "bought"
+  "status": "mentions"
  },
  "1179929": {
-  "amount_musd": null,
+  "amount_musd": 237,
   "quote": "Includes $237 million paid to purchase transferable tax credits during the year ended December 31, 2025.",
   "status": "bought"
  },
@@ -170,12 +170,12 @@
   "status": "bought"
  },
  "1275168": {
-  "amount_musd": null,
-  "quote": "During the year ended December 31, 2025, the Company purchased IRC 45X transferable federal tax credits from a third party under the provisions of the Inflation Reduction Act of 2022",
+  "amount_musd": 6.572,
+  "quote": "Purchase of transferable tax credits (6,572) \u2014 \u2014",
   "status": "bought"
  },
  "1276187": {
-  "amount_musd": null,
+  "amount_musd": 97,
   "quote": "Cash paid for federal tax credits purchased from non-governmental third parties $ 97 $ 47 $ \u2014",
   "status": "bought"
  },
@@ -202,7 +202,7 @@
  "1337298": {
   "amount_musd": null,
   "quote": "Accordingly, the SAPC and CFPC were recognized as a reduction in the cost of goods sold, net of estimated selling expenses when applicable.",
-  "status": "mentions"
+  "status": "sold"
  },
  "1361538": {
   "amount_musd": 45.0,
@@ -255,8 +255,8 @@
   "status": "mentions"
  },
  "14693": {
-  "amount_musd": null,
-  "quote": "1Includes $37 paid to a third party for a transferable tax credit.",
+  "amount_musd": 37,
+  "quote": "Includes $37 paid to a third party for a transferable tax credit.",
   "status": "bought"
  },
  "1473844": {
@@ -291,7 +291,7 @@
  },
  "1506307": {
   "amount_musd": null,
-  "quote": "(a)2025 tax payments include $4 million of transferrable state tax credits purchased.",
+  "quote": "2025 tax payments include $4 million of transferrable state tax credits purchased.",
   "status": "mentions"
  },
  "1507079": {
@@ -300,7 +300,7 @@
   "status": "bought"
  },
  "1510295": {
-  "amount_musd": null,
+  "amount_musd": 332,
   "quote": "Includes $332 million and $565 million in 2025 and 2024, respectively, paid to third parties and related parties for transferable tax credits.",
   "status": "bought"
  },
@@ -321,11 +321,11 @@
  },
  "1530249": {
   "amount_musd": 7.587,
-  "quote": "Purchase of tax credits\n(7,587 ) (26,217 ) \u2014",
+  "quote": "Cash paid for transferred tax credits\nFederal\n$ 7,587 $ 26,008 $ \u2014",
   "status": "bought"
  },
  "1531152": {
-  "amount_musd": null,
+  "amount_musd": 91,
   "quote": "As of January 31, 2026, we had a cash commitment of approximately $91 million, expected to be paid in the first half of fiscal year 2026, related to the purchase of transferable tax credits.",
   "status": "bought"
  },
@@ -340,7 +340,7 @@
   "status": "mentions"
  },
  "1552275": {
-  "amount_musd": null,
+  "amount_musd": 41,
   "quote": "Cash paid for federal tax credits purchased from non-governmental third parties $ 41 $ 47 $ \u2014",
   "status": "bought"
  },
@@ -381,7 +381,7 @@
  },
  "1603145": {
   "amount_musd": null,
-  "quote": "These incentives make the development of clean energy projects more competitive by providing transferable clean energy tax credits, grants and accelerated depreciation for a portion of the development costs, decreasing the costs and risks associated with developing such projects",
+  "quote": "These incentives make the development of clean energy projects more competitive by providing transferable clean energy tax credits, grants and accelerated depreciation for a portion of the development costs",
   "status": "mentions"
  },
  "1605301": {
@@ -441,11 +441,11 @@
  },
  "1750735": {
   "amount_musd": null,
-  "quote": "The decrease in rate between 2024 and 2025 was primarily related to the impact of solar related tax credits purchased at the end of 2025",
+  "quote": "the effective tax rate decreased related to the impact of solar tax credits purchased at the end of 2025.",
   "status": "bought"
  },
  "1758730": {
-  "amount_musd": null,
+  "amount_musd": 23.857,
   "quote": "Deferred tax asset as a result of transferable tax credit purchase 23,857 (23,857) \u2014",
   "status": "bought"
  },
@@ -461,11 +461,11 @@
  },
  "1805077": {
   "amount_musd": null,
-  "quote": "During the fourth quarter of 2025, the Company entered into tax credit purchase agreement to sell and transfer all of the PTCs related to the production and sale of battery cells and battery modules produced through September 30, 2025, that were eligible to be claimed on the Company\u2019s tax return.",
+  "quote": "During the fourth quarter of 2025, the Company entered into tax credit purchase agreement to sell and transfer all of the PTCs related to the production and sale of battery cells and battery modules produced through September 30, 2025",
   "status": "sold"
  },
  "1825088": {
-  "amount_musd": null,
+  "amount_musd": 54.2,
   "quote": "Includes payments for purchased tax credits of $17.6 million and $36.6 million related to 2025 and 2024 income tax expense, respectively, during the year ended December 31, 2025.",
   "status": "bought"
  },
@@ -495,7 +495,7 @@
   "status": "mentions"
  },
  "1856485": {
-  "amount_musd": null,
+  "amount_musd": 20,
   "quote": "The Company also made payments of $20 million to purchase tax credits of which $15 million were applied against our U.S. federal tax liability for 2024 and 2025.",
   "status": "bought"
  },
@@ -541,7 +541,7 @@
  },
  "1993004": {
   "amount_musd": null,
-  "quote": "The decrease in cash provided by operating activities is primarily due to merger transaction costs, lower collections of accounts receivable balances due to timing of colder weather, and an increase in our net cash outflows for energy supply costs, as shown in the table below, partly offset by the proceeds from production tax credits transferred.",
+  "quote": "partly offset by the proceeds from production tax credits transferred.",
   "status": "sold"
  },
  "2001184": {
@@ -570,13 +570,13 @@
   "status": "mentions"
  },
  "2089661": {
-  "amount_musd": null,
+  "amount_musd": 41,
   "quote": "Cash paid for federal tax credits purchased from non-governmental third parties $ 41 $ 47 $ \u2014",
   "status": "bought"
  },
  "22444": {
   "amount_musd": null,
-  "quote": "The amount awarded is a nonrefundable transferable investment tax credit allocation equal to 30% of qualified expenditures for certified projects that meet prevailing wage and apprenticeship requirements.",
+  "quote": "On January 10, 2025, the Company was awarded a Qualifying Advanced Energy Project Tax Credit in connection with the construction of the West Virginia micro mill under Section 48C of the Internal Revenue Code.",
   "status": "mentions"
  },
  "24545": {
@@ -596,7 +596,7 @@
  },
  "277948": {
   "amount_musd": 200,
-  "quote": "(a) Federal cash tax payments include tax credits purchased of $200 million.",
+  "quote": "Federal cash tax payments include tax credits purchased of $200 million.",
   "status": "bought"
  },
  "2969": {
@@ -606,7 +606,7 @@
  },
  "318300": {
   "amount_musd": null,
-  "quote": "the risk that energy tax credits purchased and used by Peoples to reduce tax liabilities will be disallowed by the Internal Revenue Service",
+  "quote": "a $0.7 million benefit relating to tax credits purchased in the fourth quarter of 2025",
   "status": "bought"
  },
  "320335": {
@@ -615,8 +615,8 @@
   "status": "bought"
  },
  "354647": {
-  "amount_musd": null,
-  "quote": "Cash paid for transferred tax credits:",
+  "amount_musd": 22.332,
+  "quote": "Cash paid for transferred tax credits: Federal 22,332 9,879",
   "status": "bought"
  },
  "39311": {
@@ -632,7 +632,7 @@
  "5513": {
   "amount_musd": null,
   "quote": "Total income taxes paid in 2025 were $93.7 million, consisting of $78.2 million in U.S. federal income taxes, which excludes payments related to transferable tax credits",
-  "status": "bought"
+  "status": "mentions"
  },
  "60667": {
   "amount_musd": 1000,
@@ -641,17 +641,17 @@
  },
  "61339": {
   "amount_musd": null,
-  "quote": "Changes in income taxes paid/received - includes proceeds from renewable tax credits transferred to other corporate taxpayers during 2025 and 2024 of $10.9 million and $18.5 million, respectively",
+  "quote": "includes proceeds from renewable tax credits transferred to other corporate taxpayers during 2025 and 2024 of $10.9 million and $18.5 million, respectively",
   "status": "sold"
  },
  "62996": {
   "amount_musd": null,
-  "quote": "Includes purchase commitments for vendor contracts and contracts for the purchase of renewable energy certificates and transferable tax credits.",
+  "quote": "We include payments for the purchase of transferable tax credits in our income tax expense and in our income taxes paid disclosure in the jurisdiction in which the credits are claimed.",
   "status": "bought"
  },
  "715072": {
   "amount_musd": 5.315,
-  "quote": "(3) Includes transferrable tax credits of $5,315 and related cost of $4,786",
+  "quote": "Includes transferrable tax credits of $5,315 and related cost of $4,786",
   "status": "bought"
  },
  "717538": {
@@ -666,7 +666,7 @@
  },
  "723254": {
   "amount_musd": 183.7,
-  "quote": "which included federal tax payments of $304.8 million (inclusive of cash payments of $183.7 million to acquire transferable tax credits, which were applied to our federal tax obligation)",
+  "quote": "inclusive of cash payments of $183.7 million to acquire transferable tax credits, which were applied to our federal tax obligation",
   "status": "bought"
  },
  "72903": {
@@ -725,7 +725,7 @@
   "status": "mentions"
  },
  "775158": {
-  "amount_musd": null,
+  "amount_musd": 10.2,
   "quote": "Cash paid for income taxes, net of refunds includes cash paid for the purchase of transferable tax credits of $10.2 million, $68.3 million and $6.8 million in 2025, 2024 and 2023, respectively.",
   "status": "bought"
  },
@@ -736,7 +736,7 @@
  },
  "784977": {
   "amount_musd": null,
-  "quote": "PGE has entered into agreements to transfer 2023 through 2025 tax credits and transferred $179 million and $112 million, net of discounts, for cash proceeds in 2025 and 2024, respectively.",
+  "quote": "PGE transferred tax credits, net of discounts, of $179 million and $112 million for cash proceeds in 2025 and 2024, respectively.",
   "status": "sold"
  },
  "798354": {
@@ -760,7 +760,7 @@
   "status": "bought"
  },
  "811589": {
-  "amount_musd": null,
+  "amount_musd": 9.337,
   "quote": "Cash paid during the period for the purchase of transferable tax credits 9,337 \u2014 \u2014",
   "status": "bought"
  },
@@ -776,7 +776,7 @@
  },
  "828944": {
   "amount_musd": 11.4,
-  "quote": "(1) Includes $11.4 million related to the purchase of renewable energy tax credits for the year ended December 31, 2025.",
+  "quote": "Includes $11.4 million related to the purchase of renewable energy tax credits for the year ended December 31, 2025.",
   "status": "bought"
  },
  "829224": {
@@ -820,12 +820,12 @@
   "status": "bought"
  },
  "876437": {
-  "amount_musd": null,
-  "quote": "Federal tax credit payable - We have purchased transferable federal tax credits from third parties.",
+  "amount_musd": 134.6,
+  "quote": "In the next twelve months we will pay approximately $134.6 million for amounts owed to third parties for our purchase of transferable federal tax credits.",
   "status": "bought"
  },
  "878927": {
-  "amount_musd": null,
+  "amount_musd": 189.1,
   "quote": "Includes payments of $189.1 million and $177.5 million in 2025 and 2024, respectively for purchased federal tax credits to offset estimated tax payments.",
   "status": "bought"
  },
@@ -836,7 +836,7 @@
  },
  "882835": {
   "amount_musd": 45.7,
-  "quote": "Includes $45.7 of cash paid for transferable tax credits purchased during the year ended December 31, 2025.",
+  "quote": "(1) Includes $45.7 of cash paid for transferable tax credits purchased during the year ended December 31, 2025.",
   "status": "bought"
  },
  "886128": {
@@ -845,7 +845,7 @@
   "status": "sold"
  },
  "887936": {
-  "amount_musd": null,
+  "amount_musd": 28.9,
   "quote": "Cash paid for income taxes and tax credits, net of tax refunds, included $28.9 million and $40.6 million of payments for the purchase of tax credits during the years ended December 31, 2025 and 2024, respectively.",
   "status": "bought"
  },
@@ -860,7 +860,7 @@
   "status": "bought"
  },
  "899051": {
-  "amount_musd": null,
+  "amount_musd": 136,
   "quote": "which includes amounts paid of $136 million and $33 million, respectively, for transferable tax credits applied to current tax liabilities",
   "status": "bought"
  },
@@ -876,7 +876,7 @@
  },
  "91440": {
   "amount_musd": null,
-  "quote": "Includes amounts paid to purchase transferable clean energy tax credits during 2025.",
+  "quote": "* Includes amounts paid to purchase transferable clean energy tax credits during 2025.",
   "status": "bought"
  },
  "916365": {
@@ -886,7 +886,7 @@
  },
  "916540": {
   "amount_musd": null,
-  "quote": "the Company\u2019s Members may elect to either (i) receive the tax credits attributable to their ownership interest to claim on their U.S. federal income tax return or (ii) have the Company sell the tax credits to third parties",
+  "quote": "the Company\u2019s Members may elect to either (i) receive the tax credits attributable to their ownership interest to claim on their U.S. federal income tax return or (ii) have the Company sell the tax credits to third parties and receive",
   "status": "sold"
  },
  "91767": {
@@ -907,7 +907,7 @@
  "92230": {
   "amount_musd": null,
   "quote": "For transferable Investment Tax Credits, Truist anticipates the expected credit transfer proceeds in the initial recognition of the tax credits.",
-  "status": "sold"
+  "status": "mentions"
  },
  "92521": {
   "amount_musd": null,
@@ -925,7 +925,7 @@
   "status": "bought"
  },
  "932696": {
-  "amount_musd": null,
+  "amount_musd": 23.138,
   "quote": "Cash payments for taxes on income, including the impact of transferable tax credits purchased from third parties during the year, were as follows (in thousands):",
   "status": "bought"
  },
