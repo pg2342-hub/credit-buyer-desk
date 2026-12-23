@@ -10,9 +10,16 @@ from cbd import industry, passages
 UP = {"USA", "US", "PLC", "LP", "LLC", "NV", "SA", "AG", "II", "III", "IV", "AES", "CBRE", "IBM", "PNC", "TJX", "CDW", "KLA", "EOG", "NRG", "ITT", "UGI", "UDR", "HCA", "CVS", "CSX", "CMS", "DTE", "PPL", "WEC", "RTX", "MSC", "MGM", "NVR", "GATX", "AMC", "BJ", "WESCO", "KKR", "TPG", "AON", "HP", "EMCOR", "MSCI", "FMC", "PPG", "RPM", "AGCO", "ITC", "CNO", "CNA", "AXIS", "RLI", "RGA", "SEI", "SLM", "TD", "UWM", "AMN", "ADT", "LPL", "PVH"}
 
 
+FIXES = {"ELI LILLY & Co": "Eli Lilly & Co", "O REILLY AUTOMOTIVE INC": "O'Reilly Automotive Inc", "LOWES COMPANIES INC": "Lowe's Companies Inc", "MCDONALDS CORP": "McDonald's Corp"}
+# Exxon Mobil's ticker moved to a new holding company's CIK; its annual report is under the old one.
+MOVED = {"34088": "XOM"}
+
+
 def pretty(name):
     """EDGAR names are often upper case with a state tag: "TRACTOR SUPPLY CO /DE/" -> "Tractor Supply Co"."""
     name = re.sub(r"\s*/[A-Za-z]{2,}/?\s*$", "", name).strip()
+    if name in FIXES:
+        return FIXES[name]
     shout = name == name.upper()
 
     def word(w):
@@ -63,7 +70,7 @@ def table():
         fed = r.get("federal")
         if r.get("form", "10-K")[:4] in ("20-F", "40-F"):  # foreign issuers: the tax is mostly not US tax
             continue
-        ticker = listed.get(str(r["cik"]))
+        ticker = listed.get(str(r["cik"])) or MOVED.get(str(r["cik"]))
         if not ticker:  # a subsidiary whose parent files the group's tax return, or bonds only
             continue
         tax = (fed if fed is not None else r["total"]) / 1e6
