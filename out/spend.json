@@ -1,0 +1,14 @@
+[
+ {
+  "cost_usd": 0.5233,
+  "requests": 190,
+  "run": "1",
+  "step": "filings",
+  "usage": {
+   "cache_creation_input_tokens": 647,
+   "cache_read_input_tokens": 122283,
+   "input_tokens": 180185,
+   "output_tokens": 14906
+  }
+ }
+]
